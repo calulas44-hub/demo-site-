@@ -4,9 +4,9 @@ English version of `saison2-episode1-prompts-45s.md`. Short version of the episo
 **Kling 4.5 in 45-second clips**. It picks up at **Soleiman's meal with the family**. Clips 1 to
 3 (Soleiman underwater, the ascent, the quay) stay as in `season2-episode1-prompts-en.md`.
 
-- **10 prompts: six of 45 s, two of 30 s and two of 25 s** = 6 min 20 (prompt 1 is 30 s because the bread
+- **11 prompts: six of 45 s, two of 30 s, two of 25 s and one of 20 s** = 6 min 40 (prompt 1 is 30 s because the bread
   scene is already generated). With clips 1 to 3 (28 s), the bread scene (12 s) and the title
-  card (5 s): **about 7 min 05**.
+  card (5 s): **about 7 min 25**.
 - **Balance:** about 2 minutes of action (the ambush, the titan, Soleiman vs Chady) and
   3 minutes of story. Every season 2 twist is kept: the poverty, Gita's death, Kudo leaving,
   the Double, the martyr, the price of the fights, Ulas's catchphrase, the Reserve and the text.
@@ -228,6 +228,32 @@ I protect the people I love." / "Then we'll save it." / "Hey… it's getting int
 
 ---
 
+## Prompt 2b — From the roof to the estate (20 s) · transition
+**Start frame (Kling, first image):** Kudo from behind and Riyad on the wrecked roof, broken
+water tower, the city at night with the hill and its lit basilica.
+**References:** Riyad, Kudo, Naël.
+**Sound:** no music, only wind, the distant city and the voices.
+**Note:** the scene leads straight into the first shot of Prompt 3 (the two children and the bowl).
+
+```
+Duration: 20 s. Format 16:9. Style: cinematic shōnen Japanese anime, high quality, crisp lines, night turning to dusk, melancholic mood.
+Setting: A) wrecked hangar roof at night (start frame): cracked concrete, broken water tower with water flowing, dust; in the background, a large Mediterranean city where whole districts are blacked out, a hill topped by a lit basilica; B) aerial view of the city; C) working-class housing estate at the end of the day: apartment blocks, unlit street, pharmacy with its shutter down, families sitting on the steps.
+Characters: RIYAD — massive build, black beard, glasses, white t-shirt, navy-blue jacket, black trousers. KUDO (from behind) — tall slender man, black hair in a low ponytail, long white hooded coat with green patterns. NAËL — very curly black hair, small round glasses, beard, bare chest covered in bruises.
+Shot by shot:
+0-4 s: setting A, static shot on the start frame; the wind lifts Kudo's coat; Riyad looks at the city, fists clenched.
+4-8 s: the camera slowly passes between the two of them and moves out over the edge of the roof, facing the city.
+8-13 s: setting B, the camera flies over the city; the rich districts stay lit, the poor districts are in darkness; the sky goes from night to dawn, then to the next day's dusk, in time-lapse.
+13-17 s: the camera comes down into a working-class estate, setting C: unlit street, closed pharmacy, silent families on the steps; Naël walks alone down the middle of the street, hands in his pockets.
+17-20 s: Naël stops in front of a building entrance and looks inside; the camera follows his gaze toward two children sitting on the floor.
+Dialogue:
+1-4 s, RIYAD (low voice): 「見ろ。街の半分が闇の中だ。」
+14-17 s, NAËL (voice-over, to himself): 「…これが、俺たちの国か。」
+No background music: only dialogue, sound effects and ambience. No blood. No on-screen text.
+```
+Subtitles: "Look. Half the city lives in the dark." / "…So this is our country?"
+
+---
+
 ## Prompt 3 — The plan and the ambush (45 s) · story then action
 **References:** Naël, Riyad, Chady, the Admiral.
 **Music (Suno, added in the CapCut edit):** "melancholic oud, soft strings" until 15 s, then "epic dark anime orchestral, taiko drums, choir, fast tempo".
@@ -354,13 +380,14 @@ don't have to believe me. But I know where the Reserve is."
 | 1d | The rooftop fight (45 s) | action |
 | 1e | "You knew": Riyad and Kudo after the fight (30 s) | story |
 | 2 | Kudo leaves and the Grand Master | story |
+| 2b | From the roof to the estate (20 s) | transition |
 | 3 | The plan and the ambush | story then action |
 | 4 | The price: the titan and the building | action |
 | 5 | The righteous thieves: the distribution, Ulas returns, 「面白い」 | story |
 | 6 | Soleiman and the text message | action then suspense |
 
-**Total:** 5 × 45 s + 30 s + 25 s (prompt 1b) + 25 s (prompt 1c) + 45 s (prompt 1d) + 30 s (prompt 1e) = 6 min 20, plus clips 1 to 3 (28 s), the already-generated bread
-scene (12 s) and the title card (5 s): **about 7 min 05**.
+**Total:** 5 × 45 s + 30 s + 25 s (prompt 1b) + 25 s (prompt 1c) + 45 s (prompt 1d) + 30 s (prompt 1e) + 20 s (prompt 2b) = 6 min 40, plus clips 1 to 3 (28 s), the already-generated bread
+scene (12 s) and the title card (5 s): **about 7 min 25**.
 
 **Cut from the long version:** the Double scene is down to 15 s, the Kudo-Elyes dialogue becomes
 a look, the poverty montage and the distribution are shorter. No twist is lost.

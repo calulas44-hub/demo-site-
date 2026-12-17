@@ -4,9 +4,9 @@ Version courte de l'épisode, pour **Kling 4.5 en clips de 45 secondes**. Elle r
 du **repas de Soleiman chez la famille**. Les clips 1 à 3 (Soleiman sous l'eau, la remontée, le
 quai) restent ceux de `saison2-episode1-prompts.md`.
 
-- **10 prompts : six de 45 s, deux de 30 s et deux de 25 s** = 6 min 20 (le prompt 1 fait 30 s car la scène du
+- **11 prompts : six de 45 s, deux de 30 s, deux de 25 s et un de 20 s** = 6 min 40 (le prompt 1 fait 30 s car la scène du
   pain est déjà générée). Avec les clips 1 à 3 (28 s), la scène du pain (12 s) et le carton
-  titre (5 s) : **environ 7 min 05**.
+  titre (5 s) : **environ 7 min 25**.
 - **Équilibre :** environ 2 minutes d'action (l'embuscade, le titan, Soleiman contre Chady)
   et 3 minutes d'histoire. Tous les rebondissements de la saison 2 sont gardés : la misère, la
   mort de Gita, le départ de Kudo, le Double, le martyr, le prix des combats, le tic d'Ulas, la
@@ -232,6 +232,32 @@ envoyé pour devenir un martyr. »
 
 ---
 
+## Prompt 2 bis — Du toit à la cité (20 s) · transition
+**Image de départ (Kling, première image) :** Kudo de dos et Riyad sur le toit ravagé, château
+d'eau brisé, la ville la nuit avec la colline et sa basilique illuminée.
+**Références :** Riyad, Kudo, Naël.
+**Son :** pas de musique, uniquement le vent, la ville au loin et les voix.
+**Note :** la scène enchaîne directement sur le premier plan du Prompt 3 (les deux enfants et le bol).
+
+```
+Durée : 20 s. Format 16:9. Style : animé japonais shōnen cinématographique, haute qualité, traits nets, nuit qui passe au crépuscule, ambiance mélancolique.
+Décor : A) toit ravagé d'un hangar la nuit (image de départ) : béton fissuré, château d'eau brisé dont l'eau coule, poussière ; en fond, une grande ville méditerranéenne dont des quartiers entiers sont plongés dans le noir, une colline surmontée d'une basilique illuminée ; B) vue aérienne de la ville ; C) cité populaire en fin de journée : barres d'immeubles, rue sans éclairage, pharmacie au rideau baissé, des familles assises sur les marches.
+Personnages : RIYAD — carrure massive, barbe noire, lunettes, t-shirt blanc, veste bleu marine, pantalon noir. KUDO (de dos) — homme grand et élancé, cheveux noirs en catogan, long manteau blanc à capuche avec motifs verts. NAËL — cheveux noirs très bouclés, petites lunettes rondes, barbe, torse nu couvert de bleus.
+Plan par plan :
+0-4 s : décor A, plan fixe sur l'image de départ ; le vent soulève le manteau de Kudo ; Riyad regarde la ville, les poings serrés.
+4-8 s : la caméra passe lentement entre eux deux et avance au-dessus du bord du toit, face à la ville.
+8-13 s : décor B, la caméra survole la ville ; les quartiers riches restent illuminés, les quartiers pauvres sont plongés dans le noir ; le ciel passe de la nuit à l'aube puis au crépuscule du lendemain, en accéléré.
+13-17 s : la caméra descend dans une cité populaire, décor C : rue sans lumière, pharmacie fermée, familles silencieuses sur les marches ; Naël marche seul au milieu de la rue, les mains dans les poches.
+17-20 s : Naël s'arrête devant un hall d'immeuble et regarde à l'intérieur ; la caméra suit son regard vers deux enfants assis par terre.
+Dialogue :
+1-4 s, RIYAD (voix basse) : 「見ろ。街の半分が闇の中だ。」
+14-17 s, NAËL (voix off, à lui-même) : 「…これが、俺たちの国か。」
+Aucune musique de fond : uniquement dialogues, bruitages et ambiance. Aucun sang. Aucun texte à l'écran.
+```
+Sous-titres : « Regarde. La moitié de la ville vit dans le noir. » / « …C'est ça, notre pays ? »
+
+---
+
 ## Prompt 3 — Le plan et l'embuscade (45 s) · histoire puis action
 **Références :** Naël, Riyad, Chady, l'Amirale.
 **Musique (Suno, ajoutée au montage dans CapCut) :** « melancholic oud, soft strings » jusqu'à 15 s, puis « epic dark anime orchestral, taiko drums, choir, fast tempo ».
@@ -358,13 +384,14 @@ Sous-titres : « C'est le chien d'Augustin ! Il a le même tic que Gita ! » / �
 | 1 quater | Le combat sur le toit (45 s) | action |
 | 1 quinquies | « Tu savais » : Riyad et Kudo après le combat (30 s) | histoire |
 | 2 | Le départ de Kudo et le Grand Maître | histoire |
+| 2 bis | Du toit à la cité (20 s) | transition |
 | 3 | Le plan et l'embuscade | histoire puis action |
 | 4 | Le prix : le titan et l'immeuble | action |
 | 5 | Les voleurs justes : la distribution, le retour d'Ulas, 「面白い」 | histoire |
 | 6 | Soleiman et le SMS | action puis suspense |
 
-**Total :** 5 × 45 s + 30 s + 25 s (prompt 1 bis) + 25 s (prompt 1 ter) + 45 s (prompt 1 quater) + 30 s (prompt 1 quinquies) = 6 min 20, plus les clips 1 à 3 (28 s), la scène du pain déjà
-générée (12 s) et le carton titre (5 s) : **environ 7 min 05**.
+**Total :** 5 × 45 s + 30 s + 25 s (prompt 1 bis) + 25 s (prompt 1 ter) + 45 s (prompt 1 quater) + 30 s (prompt 1 quinquies) + 20 s (prompt 2 bis) = 6 min 40, plus les clips 1 à 3 (28 s), la scène du pain déjà
+générée (12 s) et le carton titre (5 s) : **environ 7 min 25**.
 
 **Coupé par rapport à la version longue :** la scène du Double est réduite à 15 s, le dialogue
 Kudo-Elyes devient un regard, le montage de la misère et la distribution sont raccourcis.
