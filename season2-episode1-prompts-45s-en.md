@@ -6,7 +6,7 @@ English version of `saison2-episode1-prompts-45s.md`. Short version of the episo
 
 - **6 prompts: five of 45 s and one of 30 s** = 4 min 15 (prompt 1 is 30 s because the bread
   scene is already generated). With clips 1 to 3 (28 s), the bread scene (12 s) and the title
-  card (5 s): **about 5 min**.
+  card (5 s): **about 5 min 25**.
 - **Balance:** about 2 minutes of action (the ambush, the titan, Soleiman vs Chady) and
   3 minutes of story. Every season 2 twist is kept: the poverty, Gita's death, Kudo leaving,
   the Double, the martyr, the price of the fights, Ulas's catchphrase, the Reserve and the text.
@@ -62,6 +62,36 @@ Subtitles: "Who was he?" / "…My brother." / "Dear citizens, everything is fine
 
 **TITLE CARD (CapCut, 5 s):** insert between the already-generated bread scene and this
 prompt: black background, 「義賊」 large, "THE RIGHTEOUS THIEVES" below.
+
+---
+
+## Prompt 1b — Ulas's deal (25 s) · story
+**Start frame (Kling, first image):** the hangar screenshot with Chady, Naël, the TV and the
+President fallen with his chair. Remove the patch on Chady's gi (no flags).
+**References:** Ulas, the Doctor.
+**Sound:** no music, only sound effects and ambience.
+
+```
+Duration: 25 s. Format 16:9. Style: cinematic shōnen Japanese anime, high quality, crisp lines, half-light and cold light.
+Setting: A) inside the hangar in the morning (start frame): Chady and Naël sitting on crates in front of an old TV, the tied-up President lying on his side with his chair; B) underground laboratory in half-light, metal tables, jars of green liquid, a single flickering hanging lamp; C) behind the laboratory, a vast underground concrete hall lit by torches.
+Characters: ULAS — athletic young man, short hair, white hooded jacket. THE DOCTOR — thin elderly man in a white lab coat, face half in shadow, small round glasses reflecting the light, black gloves. THE ARMY — hundreds of shirtless soldiers, black trousers, holding sabres, machetes and spears, standing still in tight ranks.
+Shot by shot:
+0-3 s: setting A, the camera slowly pushes toward the TV screen until the face of the man in the navy-blue suit fills the frame; the picture crackles and turns black.
+3-6 s: transition in darkness; a lamp flickers on: setting B, Ulas standing opposite the Doctor across a metal table.
+6-11 s: the Doctor opens a metal case: inside, a strange dark-purple fruit covered in spiral patterns, glowing faintly; he slides it toward Ulas.
+11-15 s: close-up on Ulas, sweat on his brow, jaw clenched; he hesitates, then grabs the fruit.
+15-18 s: he bites into it; glowing purple veins crawl up his neck, his eyes light up for a moment then fade.
+18-23 s: Ulas slowly turns toward the camera; behind him a large door opens onto setting C: the army of shirtless soldiers, blades in hand, lined up as far as the eye can see; low-angle wide shot, Ulas in the foreground.
+23-25 s: close-up on Ulas, a half-smile; cut to black.
+Dialogue:
+6-9 s, THE DOCTOR (soft voice): 「これを食べれば、誰にも負けない。」
+11-13 s, ULAS (low voice): 「…妹は助かるのか。」
+13-15 s, THE DOCTOR: 「約束しよう。」
+23-25 s, ULAS: 「面白い。」
+No background music: only dialogue, sound effects and ambience. No blood. No on-screen text.
+```
+Subtitles: "Eat this, and no one will ever beat you." / "…Will my sister be saved?" /
+"I promise." / "Interesting."
 
 ---
 
@@ -218,13 +248,14 @@ don't have to believe me. But I know where the Reserve is."
 | Prompt | Sequence | Focus |
 |---|---|---|
 | 1 | The pyre and the Double (30 s) | story |
+| 1b | Ulas's deal: the fruit and the army (25 s) | story |
 | 2 | Kudo leaves and the Grand Master | story |
 | 3 | The plan and the ambush | story then action |
 | 4 | The price: the titan and the building | action |
 | 5 | The righteous thieves: the distribution, Ulas returns, 「面白い」 | story |
 | 6 | Soleiman and the text message | action then suspense |
 
-**Total:** 5 × 45 s + 30 s = 4 min 15, plus clips 1 to 3 (28 s), the already-generated bread
+**Total:** 5 × 45 s + 30 s + 25 s (prompt 1b) = 4 min 40, plus clips 1 to 3 (28 s), the already-generated bread
 scene (12 s) and the title card (5 s): **about 5 min**.
 
 **Cut from the long version:** the Double scene is down to 15 s, the Kudo-Elyes dialogue becomes

@@ -6,7 +6,7 @@ quai) restent ceux de `saison2-episode1-prompts.md`.
 
 - **6 prompts : cinq de 45 s et un de 30 s** = 4 min 15 (le prompt 1 fait 30 s car la scène du
   pain est déjà générée). Avec les clips 1 à 3 (28 s), la scène du pain (12 s) et le carton
-  titre (5 s) : **environ 5 min**.
+  titre (5 s) : **environ 5 min 25**.
 - **Équilibre :** environ 2 minutes d'action (l'embuscade, le titan, Soleiman contre Chady)
   et 3 minutes d'histoire. Tous les rebondissements de la saison 2 sont gardés : la misère, la
   mort de Gita, le départ de Kudo, le Double, le martyr, le prix des combats, le tic d'Ulas, la
@@ -65,6 +65,36 @@ Sous-titres : « C'était qui ? » / « …Mon frère. » / « Chers concitoyens
 
 **CARTON TITRE (CapCut, 5 s) :** à placer entre la scène du pain déjà générée et ce prompt :
 fond noir, 「義賊」 en grand, « LES VOLEURS JUSTES » en dessous.
+
+---
+
+## Prompt 1 bis — Le marché d'Ulas (25 s) · histoire
+**Image de départ (Kling, première image) :** la capture du hangar avec Chady, Naël, la télé et le
+Président tombé de sa chaise. Retirer l'écusson du kimono de Chady (pas de drapeau).
+**Références :** Ulas, le Docteur.
+**Son :** pas de musique, uniquement les bruitages et l'ambiance.
+
+```
+Durée : 25 s. Format 16:9. Style : animé japonais shōnen cinématographique, haute qualité, traits nets, pénombre et lumière froide.
+Décor : A) intérieur du hangar le matin (image de départ) : Chady et Naël assis sur des caisses devant un vieux téléviseur, le Président ligoté renversé avec sa chaise ; B) laboratoire souterrain dans la pénombre, tables métalliques, bocaux de liquide vert, une seule lampe suspendue qui grésille ; C) derrière le laboratoire, immense salle souterraine en béton éclairée par des torches.
+Personnages : ULAS — jeune homme athlétique, cheveux courts, veste blanche à capuche. LE DOCTEUR — homme mince et âgé en blouse blanche, visage à moitié dans l'ombre, petites lunettes rondes qui reflètent la lumière, gants noirs. L'ARMÉE — des centaines de soldats torse nu, pantalons noirs, armés de sabres, de machettes et de lances, immobiles en rangs serrés.
+Plan par plan :
+0-3 s : décor A, la caméra avance lentement vers l'écran du téléviseur jusqu'à ce que le visage de l'homme en costume bleu marine remplisse le cadre ; l'image grésille et devient noire.
+3-6 s : transition dans le noir ; une lampe s'allume en grésillant : décor B, Ulas debout face au Docteur, de part et d'autre d'une table métallique.
+6-11 s : le Docteur ouvre une mallette en métal : à l'intérieur, un fruit étrange violet sombre, couvert de motifs en spirale, qui luit faiblement ; il le pousse vers Ulas.
+11-15 s : gros plan sur Ulas, front en sueur, mâchoire serrée ; il hésite puis saisit le fruit.
+15-18 s : il croque dans le fruit ; des veines lumineuses violettes remontent le long de son cou, ses yeux s'illuminent un instant puis s'éteignent.
+18-23 s : Ulas se retourne lentement vers la caméra ; derrière lui, une grande porte s'ouvre sur le décor C : l'armée de soldats torse nu, armes blanches à la main, alignée à perte de vue ; plan large en contre-plongée, Ulas au premier plan.
+23-25 s : gros plan sur Ulas, un demi-sourire ; noir.
+Dialogue :
+6-9 s, LE DOCTEUR (voix douce) : 「これを食べれば、誰にも負けない。」
+11-13 s, ULAS (voix basse) : 「…妹は助かるのか。」
+13-15 s, LE DOCTEUR : 「約束しよう。」
+23-25 s, ULAS : 「面白い。」
+Aucune musique de fond : uniquement dialogues, bruitages et ambiance. Aucun sang. Aucun texte à l'écran.
+```
+Sous-titres : « Mange ça, et personne ne pourra te battre. » / « …Ma sœur sera sauvée ? » /
+« Je te le promets. » / « Intéressant. »
 
 ---
 
@@ -223,13 +253,14 @@ Sous-titres : « C'est le chien d'Augustin ! Il a le même tic que Gita ! » / �
 | Prompt | Séquence | Dominante |
 |---|---|---|
 | 1 | Le bûcher et le Double (30 s) | histoire |
+| 1 bis | Le marché d'Ulas : le fruit et l'armée (25 s) | histoire |
 | 2 | Le départ de Kudo et le Grand Maître | histoire |
 | 3 | Le plan et l'embuscade | histoire puis action |
 | 4 | Le prix : le titan et l'immeuble | action |
 | 5 | Les voleurs justes : la distribution, le retour d'Ulas, 「面白い」 | histoire |
 | 6 | Soleiman et le SMS | action puis suspense |
 
-**Total :** 5 × 45 s + 30 s = 4 min 15, plus les clips 1 à 3 (28 s), la scène du pain déjà
+**Total :** 5 × 45 s + 30 s + 25 s (prompt 1 bis) = 4 min 40, plus les clips 1 à 3 (28 s), la scène du pain déjà
 générée (12 s) et le carton titre (5 s) : **environ 5 min**.
 
 **Coupé par rapport à la version longue :** la scène du Double est réduite à 15 s, le dialogue
