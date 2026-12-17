@@ -240,15 +240,15 @@ d'eau brisé, la ville la nuit avec la colline et sa basilique illuminée.
 **Note :** la scène enchaîne directement sur le premier plan du Prompt 3 (les deux enfants et le bol).
 
 ```
-Durée : 20 s. Format 16:9. Style : animé japonais shōnen cinématographique, haute qualité, traits nets, nuit qui passe au crépuscule, ambiance mélancolique.
-Décor : A) toit ravagé d'un hangar la nuit (image de départ) : béton fissuré, château d'eau brisé dont l'eau coule, poussière ; en fond, une grande ville méditerranéenne dont des quartiers entiers sont plongés dans le noir, une colline surmontée d'une basilique illuminée ; B) vue aérienne de la ville ; C) cité populaire en fin de journée : barres d'immeubles, rue sans éclairage, pharmacie au rideau baissé, des familles assises sur les marches.
+Durée : 20 s. Format 16:9. Style : animé japonais shōnen cinématographique, haute qualité, traits nets, nuit du début à la fin, ambiance mélancolique.
+Décor : A) toit ravagé d'un hangar la nuit (image de départ) : béton fissuré, château d'eau brisé dont l'eau coule, poussière ; en fond, une grande ville méditerranéenne dont des quartiers entiers sont plongés dans le noir, une colline surmontée d'une basilique illuminée ; B) vue aérienne de la ville ; C) cité populaire la nuit : barres d'immeubles aux fenêtres éteintes, rue sans éclairage public, seulement la lumière de la lune et de quelques bougies aux fenêtres, pharmacie au rideau baissé, des familles assises sur les marches dans la pénombre.
 Personnages : RIYAD — carrure massive, barbe noire, lunettes, t-shirt blanc, veste bleu marine, pantalon noir. KUDO (de dos) — homme grand et élancé, cheveux noirs en catogan, long manteau blanc à capuche avec motifs verts. NAËL — cheveux noirs très bouclés, petites lunettes rondes, barbe, torse nu couvert de bleus.
 Plan par plan :
 0-4 s : décor A, plan fixe sur l'image de départ ; le vent soulève le manteau de Kudo ; Riyad regarde la ville, les poings serrés.
 4-8 s : la caméra passe lentement entre eux deux et avance au-dessus du bord du toit, face à la ville.
-8-13 s : décor B, la caméra survole la ville ; les quartiers riches restent illuminés, les quartiers pauvres sont plongés dans le noir ; le ciel passe de la nuit à l'aube puis au crépuscule du lendemain, en accéléré.
-13-17 s : la caméra descend dans une cité populaire, décor C : rue sans lumière, pharmacie fermée, familles silencieuses sur les marches ; Naël marche seul au milieu de la rue, les mains dans les poches.
-17-20 s : Naël s'arrête devant un hall d'immeuble et regarde à l'intérieur ; la caméra suit son regard vers deux enfants assis par terre.
+8-13 s : décor B, la caméra survole la ville ; les quartiers riches restent illuminés, les quartiers pauvres sont plongés dans le noir ; la caméra se dirige vers la zone la plus sombre.
+13-17 s : la caméra descend dans une cité populaire, décor C, en pleine nuit : rue éclairée seulement par la lune, pharmacie fermée, familles silencieuses sur les marches ; Naël marche seul au milieu de la rue, les mains dans les poches.
+17-20 s : Naël s'arrête devant un hall d'immeuble éclairé par une seule bougie et regarde à l'intérieur ; la caméra suit son regard vers deux enfants assis par terre.
 Dialogue :
 1-4 s, RIYAD (voix basse) : 「見ろ。街の半分が闇の中だ。」
 14-17 s, NAËL (voix off, à lui-même) : 「…これが、俺たちの国か。」
@@ -263,8 +263,8 @@ Sous-titres : « Regarde. La moitié de la ville vit dans le noir. » / « …C'
 **Musique (Suno, ajoutée au montage dans CapCut) :** « melancholic oud, soft strings » jusqu'à 15 s, puis « epic dark anime orchestral, taiko drums, choir, fast tempo ».
 
 ```
-Durée : 45 s. Format 16:9. Style : animé japonais shōnen, réaliste et triste au début, puis action épique de nuit.
-Décor : A) cité populaire en fin de journée, rue dans le noir, pharmacie vide ; B) intérieur du hangar la nuit, une carte sur des caisses sous une lampe suspendue ; C) route côtière la nuit, falaises et mer, un pont au-dessus de la route, convoi de camions blindés blancs escortés par des soldats en uniforme blanc.
+Durée : 45 s. Format 16:9. Style : animé japonais shōnen, nuit du début à la fin, réaliste et triste au début, puis action épique.
+Décor : A) cité populaire la nuit, hall d'immeuble éclairé par une seule bougie, rue dans le noir, pharmacie vide ; B) intérieur du hangar la nuit, une carte sur des caisses sous une lampe suspendue ; C) route côtière la nuit, falaises et mer, un pont au-dessus de la route, convoi de camions blindés blancs escortés par des soldats en uniforme blanc.
 Personnages : NAËL — cheveux noirs très bouclés, petites lunettes rondes, barbe, torse nu couvert de bleus. RIYAD — carrure massive, barbe noire, lunettes, t-shirt blanc, veste bleu marine. CHADY — cheveux noirs courts et bouclés, barbiche, kimono de jiu-jitsu bleu, ceinture noire. L'AMIRALE — grande femme, cheveux argentés coupés court, uniforme blanc, long manteau blanc d'amiral à épaulettes dorées, sabre courbe. Un démon géant : peau noire craquelée de lave orange, grandes cornes, ailes immenses.
 Plan par plan :
 0-6 s : décor A, un petit garçon partage un bol presque vide avec sa petite sœur ; gros plan sur le poing de Naël qui se serre, des étincelles jaunes entre ses doigts.

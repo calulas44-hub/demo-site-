@@ -236,15 +236,15 @@ water tower, the city at night with the hill and its lit basilica.
 **Note:** the scene leads straight into the first shot of Prompt 3 (the two children and the bowl).
 
 ```
-Duration: 20 s. Format 16:9. Style: cinematic shōnen Japanese anime, high quality, crisp lines, night turning to dusk, melancholic mood.
-Setting: A) wrecked hangar roof at night (start frame): cracked concrete, broken water tower with water flowing, dust; in the background, a large Mediterranean city where whole districts are blacked out, a hill topped by a lit basilica; B) aerial view of the city; C) working-class housing estate at the end of the day: apartment blocks, unlit street, pharmacy with its shutter down, families sitting on the steps.
+Duration: 20 s. Format 16:9. Style: cinematic shōnen Japanese anime, high quality, crisp lines, night from start to finish, melancholic mood.
+Setting: A) wrecked hangar roof at night (start frame): cracked concrete, broken water tower with water flowing, dust; in the background, a large Mediterranean city where whole districts are blacked out, a hill topped by a lit basilica; B) aerial view of the city; C) working-class housing estate at night: apartment blocks with dark windows, no street lights, only moonlight and a few candles in windows, pharmacy with its shutter down, families sitting on the steps in the dark.
 Characters: RIYAD — massive build, black beard, glasses, white t-shirt, navy-blue jacket, black trousers. KUDO (from behind) — tall slender man, black hair in a low ponytail, long white hooded coat with green patterns. NAËL — very curly black hair, small round glasses, beard, bare chest covered in bruises.
 Shot by shot:
 0-4 s: setting A, static shot on the start frame; the wind lifts Kudo's coat; Riyad looks at the city, fists clenched.
 4-8 s: the camera slowly passes between the two of them and moves out over the edge of the roof, facing the city.
-8-13 s: setting B, the camera flies over the city; the rich districts stay lit, the poor districts are in darkness; the sky goes from night to dawn, then to the next day's dusk, in time-lapse.
-13-17 s: the camera comes down into a working-class estate, setting C: unlit street, closed pharmacy, silent families on the steps; Naël walks alone down the middle of the street, hands in his pockets.
-17-20 s: Naël stops in front of a building entrance and looks inside; the camera follows his gaze toward two children sitting on the floor.
+8-13 s: setting B, the camera flies over the city; the rich districts stay lit, the poor districts are in darkness; the camera heads toward the darkest area.
+13-17 s: the camera comes down into a working-class estate, setting C, in the dead of night: street lit only by the moon, closed pharmacy, silent families on the steps; Naël walks alone down the middle of the street, hands in his pockets.
+17-20 s: Naël stops in front of a building entrance lit by a single candle and looks inside; the camera follows his gaze toward two children sitting on the floor.
 Dialogue:
 1-4 s, RIYAD (low voice): 「見ろ。街の半分が闇の中だ。」
 14-17 s, NAËL (voice-over, to himself): 「…これが、俺たちの国か。」
@@ -259,8 +259,8 @@ Subtitles: "Look. Half the city lives in the dark." / "…So this is our country
 **Music (Suno, added in the CapCut edit):** "melancholic oud, soft strings" until 15 s, then "epic dark anime orchestral, taiko drums, choir, fast tempo".
 
 ```
-Duration: 45 s. 16:9. Style: Japanese shōnen anime, realistic and sad at first, then epic action at night.
-Setting: A) working-class housing estate at the end of the day, dark street, empty pharmacy; B) inside the warehouse at night, a map on crates under a hanging lamp; C) coastal road at night, cliffs and sea, a bridge over the road, convoy of white armored trucks escorted by soldiers in white uniforms.
+Duration: 45 s. 16:9. Style: Japanese shōnen anime, night from start to finish, realistic and sad at first, then epic action.
+Setting: A) working-class housing estate at night, building entrance lit by a single candle, dark street, empty pharmacy; B) inside the warehouse at night, a map on crates under a hanging lamp; C) coastal road at night, cliffs and sea, a bridge over the road, convoy of white armored trucks escorted by soldiers in white uniforms.
 Characters: NAËL — very curly black hair, small round glasses, beard, bare chest covered in bruises. RIYAD — heavily built, black beard, glasses, white t-shirt, navy blue jacket. CHADY — short curly black hair, goatee, blue jiu-jitsu gi, black belt. THE ADMIRAL — tall woman, short silver hair, white uniform, long white admiral coat with gold epaulettes, curved saber. A giant demon: black skin cracked with orange lava, large horns, immense wings.
 Shot by shot:
 0-6 s: setting A, a little boy shares an almost empty bowl with his little sister; close-up on Naël's fist clenching, yellow sparks between his fingers.
