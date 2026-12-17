@@ -4,9 +4,9 @@ Version courte de l'épisode, pour **Kling 4.5 en clips de 45 secondes**. Elle r
 du **repas de Soleiman chez la famille**. Les clips 1 à 3 (Soleiman sous l'eau, la remontée, le
 quai) restent ceux de `saison2-episode1-prompts.md`.
 
-- **7 prompts : cinq de 45 s, un de 30 s et un de 25 s** = 4 min 40 (le prompt 1 fait 30 s car la scène du
+- **8 prompts : cinq de 45 s, un de 30 s et deux de 25 s** = 5 min 05 (le prompt 1 fait 30 s car la scène du
   pain est déjà générée). Avec les clips 1 à 3 (28 s), la scène du pain (12 s) et le carton
-  titre (5 s) : **environ 5 min 25**.
+  titre (5 s) : **environ 5 min 50**.
 - **Équilibre :** environ 2 minutes d'action (l'embuscade, le titan, Soleiman contre Chady)
   et 3 minutes d'histoire. Tous les rebondissements de la saison 2 sont gardés : la misère, la
   mort de Gita, le départ de Kudo, le Double, le martyr, le prix des combats, le tic d'Ulas, la
@@ -95,6 +95,35 @@ Aucune musique de fond : uniquement dialogues, bruitages et ambiance. Aucun sang
 ```
 Sous-titres : « Mange ça, et personne ne pourra te battre. » / « …Ma sœur sera sauvée ? » /
 « Je te le promets. » / « Intéressant. »
+
+---
+
+## Prompt 1 ter — Ulas contre Kudo (25 s) · action
+**Références :** Ulas, Kudo, Riyad.
+**Son :** pas de musique, uniquement les bruitages et l'ambiance.
+**Note :** la scène s'arrête juste avant le choc. Le Prompt 2 doit commencer après le combat
+(ou être adapté), puisque Riyad et Kudo y sont de nouveau calmes sur le toit.
+
+```
+Durée : 25 s. Format 16:9. Style : animé japonais shōnen cinématographique, haute qualité, traits nets, nuit, lumière froide, action intense.
+Décor : A) ruelle sombre la nuit au pied d'un hangar industriel, flaques d'eau, un lampadaire qui clignote ; B) toit du hangar la nuit, avec en fond une grande ville méditerranéenne dont des quartiers entiers sont plongés dans le noir.
+Personnages : ULAS — jeune homme athlétique, cheveux courts, veste blanche à capuche. KUDO — homme grand et élancé, cheveux noirs en catogan avec mèches blanches, long manteau blanc à motifs verts, yeux blanc-vert lumineux. RIYAD — carrure massive, barbe noire, lunettes, t-shirt blanc, veste bleu marine.
+Plan par plan :
+0-4 s : décor A, Ulas marche seul dans la ruelle, mains dans les poches, son reflet dans les flaques.
+4-7 s : il s'arrête au pied du hangar et lève les yeux ; contre-plongée : sur le toit, Riyad et Kudo de dos face à la ville éteinte.
+7-10 s : gros plan sur Ulas ; des veines lumineuses violettes s'allument dans son cou, ses yeux s'illuminent ; il fléchit les jambes.
+10-13 s : il bondit d'un coup ; le sol de la ruelle se fissure sous l'impulsion, l'eau des flaques explose en gerbe ; il remonte le long du mur du hangar à une vitesse folle.
+13-16 s : décor B, Ulas surgit au-dessus du bord du toit dans une traînée de lumière violette, le poing armé, droit sur Kudo ; Riyad se retourne, stupéfait.
+16-19 s : Kudo se retourne calmement, ses yeux blanc-vert s'allument, une aura verte enveloppe son bras levé.
+19-23 s : ralenti : le poing violet d'Ulas et la main verte de Kudo se rapprochent ; le vent souffle, les vitres de la ville tremblent, les deux auras se repoussent et font onduler l'air.
+23-25 s : très gros plan sur les deux regards face à face, juste avant l'impact ; flash blanc, puis noir.
+Dialogue :
+14-16 s, RIYAD (crie) : 「ウラス！？」
+17-19 s, KUDO (voix calme) : 「…来たか。」
+20-22 s, ULAS (voix grave) : 「悪いな、クド。」
+Aucune musique de fond : uniquement bruitages et ambiance (vent, impact, grondement). Aucun sang. Aucun texte à l'écran.
+```
+Sous-titres : « Ulas !? » / « …Te voilà. » / « Désolé, Kudo. »
 
 ---
 
@@ -254,14 +283,15 @@ Sous-titres : « C'est le chien d'Augustin ! Il a le même tic que Gita ! » / �
 |---|---|---|
 | 1 | Le bûcher et le Double (30 s) | histoire |
 | 1 bis | Le marché d'Ulas : le fruit et l'armée (25 s) | histoire |
+| 1 ter | Ulas contre Kudo, juste avant le choc (25 s) | action |
 | 2 | Le départ de Kudo et le Grand Maître | histoire |
 | 3 | Le plan et l'embuscade | histoire puis action |
 | 4 | Le prix : le titan et l'immeuble | action |
 | 5 | Les voleurs justes : la distribution, le retour d'Ulas, 「面白い」 | histoire |
 | 6 | Soleiman et le SMS | action puis suspense |
 
-**Total :** 5 × 45 s + 30 s + 25 s (prompt 1 bis) = 4 min 40, plus les clips 1 à 3 (28 s), la scène du pain déjà
-générée (12 s) et le carton titre (5 s) : **environ 5 min 25**.
+**Total :** 5 × 45 s + 30 s + 25 s (prompt 1 bis) + 25 s (prompt 1 ter) = 5 min 05, plus les clips 1 à 3 (28 s), la scène du pain déjà
+générée (12 s) et le carton titre (5 s) : **environ 5 min 50**.
 
 **Coupé par rapport à la version longue :** la scène du Double est réduite à 15 s, le dialogue
 Kudo-Elyes devient un regard, le montage de la misère et la distribution sont raccourcis.

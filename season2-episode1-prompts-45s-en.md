@@ -4,9 +4,9 @@ English version of `saison2-episode1-prompts-45s.md`. Short version of the episo
 **Kling 4.5 in 45-second clips**. It picks up at **Soleiman's meal with the family**. Clips 1 to
 3 (Soleiman underwater, the ascent, the quay) stay as in `season2-episode1-prompts-en.md`.
 
-- **7 prompts: five of 45 s, one of 30 s and one of 25 s** = 4 min 40 (prompt 1 is 30 s because the bread
+- **8 prompts: five of 45 s, one of 30 s and two of 25 s** = 5 min 05 (prompt 1 is 30 s because the bread
   scene is already generated). With clips 1 to 3 (28 s), the bread scene (12 s) and the title
-  card (5 s): **about 5 min 25**.
+  card (5 s): **about 5 min 50**.
 - **Balance:** about 2 minutes of action (the ambush, the titan, Soleiman vs Chady) and
   3 minutes of story. Every season 2 twist is kept: the poverty, Gita's death, Kudo leaving,
   the Double, the martyr, the price of the fights, Ulas's catchphrase, the Reserve and the text.
@@ -92,6 +92,35 @@ No background music: only dialogue, sound effects and ambience. No blood. No on-
 ```
 Subtitles: "Eat this, and no one will ever beat you." / "…Will my sister be saved?" /
 "I promise." / "Interesting."
+
+---
+
+## Prompt 1c — Ulas vs Kudo (25 s) · action
+**References:** Ulas, Kudo, Riyad.
+**Sound:** no music, only sound effects and ambience.
+**Note:** the scene stops right before the impact. Prompt 2 must start after the fight (or be
+adapted), since Riyad and Kudo are calm again on the roof there.
+
+```
+Duration: 25 s. Format 16:9. Style: cinematic shōnen Japanese anime, high quality, crisp lines, night, cold light, intense action.
+Setting: A) dark alley at night at the foot of an industrial hangar, puddles, a flickering street lamp; B) the hangar roof at night, with a large Mediterranean city in the background where whole districts are blacked out.
+Characters: ULAS — athletic young man, short hair, white hooded jacket. KUDO — tall slender man, black hair in a low ponytail with white streaks, long white coat with green patterns, glowing white-green eyes. RIYAD — massive build, black beard, glasses, white t-shirt, navy-blue jacket.
+Shot by shot:
+0-4 s: setting A, Ulas walks alone down the alley, hands in his pockets, his reflection in the puddles.
+4-7 s: he stops at the foot of the hangar and looks up; low angle: on the roof, Riyad and Kudo seen from behind, facing the dark city.
+7-10 s: close-up on Ulas; glowing purple veins light up on his neck, his eyes glow; he bends his knees.
+10-13 s: he leaps; the alley ground cracks under the push, the puddles burst into spray; he races up the hangar wall at insane speed.
+13-16 s: setting B, Ulas bursts over the edge of the roof in a purple light trail, fist cocked, straight at Kudo; Riyad turns around, stunned.
+16-19 s: Kudo turns calmly, his white-green eyes light up, a green aura wraps his raised arm.
+19-23 s: slow motion: Ulas's purple fist and Kudo's green hand close in; wind blows, the city's windows shake, the two auras push against each other and make the air ripple.
+23-25 s: extreme close-up on their eyes face to face, right before impact; white flash, then black.
+Dialogue:
+14-16 s, RIYAD (shouting): 「ウラス！？」
+17-19 s, KUDO (calm voice): 「…来たか。」
+20-22 s, ULAS (deep voice): 「悪いな、クド。」
+No background music: only sound effects and ambience (wind, impact, rumble). No blood. No on-screen text.
+```
+Subtitles: "Ulas!?" / "…There you are." / "Sorry, Kudo."
 
 ---
 
@@ -249,14 +278,15 @@ don't have to believe me. But I know where the Reserve is."
 |---|---|---|
 | 1 | The pyre and the Double (30 s) | story |
 | 1b | Ulas's deal: the fruit and the army (25 s) | story |
+| 1c | Ulas vs Kudo, right before impact (25 s) | action |
 | 2 | Kudo leaves and the Grand Master | story |
 | 3 | The plan and the ambush | story then action |
 | 4 | The price: the titan and the building | action |
 | 5 | The righteous thieves: the distribution, Ulas returns, 「面白い」 | story |
 | 6 | Soleiman and the text message | action then suspense |
 
-**Total:** 5 × 45 s + 30 s + 25 s (prompt 1b) = 4 min 40, plus clips 1 to 3 (28 s), the already-generated bread
-scene (12 s) and the title card (5 s): **about 5 min 25**.
+**Total:** 5 × 45 s + 30 s + 25 s (prompt 1b) + 25 s (prompt 1c) = 5 min 05, plus clips 1 to 3 (28 s), the already-generated bread
+scene (12 s) and the title card (5 s): **about 5 min 50**.
 
 **Cut from the long version:** the Double scene is down to 15 s, the Kudo-Elyes dialogue becomes
 a look, the poverty montage and the distribution are shorter. No twist is lost.
