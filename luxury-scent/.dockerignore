@@ -1,9 +1,0 @@
-node_modules
-.next
-.git
-storage
-backups
-.env
-.env.*
-!.env.example
-tests
