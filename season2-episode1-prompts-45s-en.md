@@ -4,9 +4,9 @@ English version of `saison2-episode1-prompts-45s.md`. Short version of the episo
 **Kling 4.5 in 45-second clips**. It picks up at **Soleiman's meal with the family**. Clips 1 to
 3 (Soleiman underwater, the ascent, the quay) stay as in `season2-episode1-prompts-en.md`.
 
-- **8 prompts: five of 45 s, one of 30 s and two of 25 s** = 5 min 05 (prompt 1 is 30 s because the bread
+- **9 prompts: six of 45 s, one of 30 s and two of 25 s** = 5 min 50 (prompt 1 is 30 s because the bread
   scene is already generated). With clips 1 to 3 (28 s), the bread scene (12 s) and the title
-  card (5 s): **about 5 min 50**.
+  card (5 s): **about 6 min 35**.
 - **Balance:** about 2 minutes of action (the ambush, the titan, Soleiman vs Chady) and
   3 minutes of story. Every season 2 twist is kept: the poverty, Gita's death, Kudo leaving,
   the Double, the martyr, the price of the fights, Ulas's catchphrase, the Reserve and the text.
@@ -98,8 +98,7 @@ Subtitles: "Eat this, and no one will ever beat you." / "…Will my sister be sa
 ## Prompt 1c — Ulas vs Kudo (25 s) · action
 **References:** Ulas, Kudo, Riyad.
 **Sound:** no music, only sound effects and ambience.
-**Note:** the scene stops right before the impact. Prompt 2 must start after the fight (or be
-adapted), since Riyad and Kudo are calm again on the roof there.
+**Note:** the scene stops right before the impact; the fight continues in Prompt 1d.
 
 ```
 Duration: 25 s. Format 16:9. Style: cinematic shōnen Japanese anime, high quality, crisp lines, night, cold light, intense action.
@@ -121,6 +120,44 @@ Dialogue:
 No background music: only sound effects and ambience (wind, impact, rumble). No blood. No on-screen text.
 ```
 Subtitles: "Ulas!?" / "…There you are." / "Sorry, Kudo."
+
+---
+
+## Prompt 1d — The rooftop fight (45 s) · action
+**References:** Ulas, Kudo, Riyad.
+**Sound:** no music, only sound effects (impacts, wind, cracking glass, rumble).
+**Powers:** Ulas, violet darkness: super speed, super strength, a darkness blade that cuts even the
+air, a vortex that swallows light. Kudo, mastery of space: an invisible barrier that stops everything
+one centimetre from him, a light-green sphere that pulls, a white sphere that repels, teleportation.
+
+```
+Duration: 45 s. Format 16:9. Style: cinematic shōnen Japanese anime, top-quality fight, fluid and fast animation, crisp lines, night, violet and green contrast.
+Setting: flat roof of an industrial hangar at night, a metal water tower, chimneys, an access hatch; in the background, a large Mediterranean city where whole districts are blacked out; across the street, the roof of another building.
+Characters: ULAS — athletic young man, short hair, white hooded jacket, glowing purple veins on his neck, glowing violet eyes, aura of violet darkness. KUDO — tall slender man, black hair in a low ponytail with white streaks, long white coat with green patterns, glowing white-green eyes, hands in his pockets at first. RIYAD — massive build, black beard, glasses, white t-shirt, navy-blue jacket.
+Choreography shot by shot:
+0-3 s: the white flash fades; Ulas's violet fist is stopped one centimetre from Kudo's palm; a circular shockwave cracks the concrete roof; Riyad is thrown back against the hatch.
+3-6 s: close-up: Ulas's knuckles tremble against an invisible surface rippling like glass; violet sparks crawl over it; Kudo's feet have not moved a millimetre.
+6-10 s: Ulas vanishes in a violet streak and reappears behind Kudo: a spinning kick to the neck, stopped dead in mid-air; he chains a flurry of punches from every angle, dozens of violet afterimages around Kudo; each blow freezes in the air with a small violet ripple; Kudo, hands in his pockets, does not blink.
+10-13 s: Kudo takes one hand out and raises two fingers; a small light-green sphere appears; air, gravel and tiles are sucked toward it; Ulas is pulled in, his sneakers scraping the concrete.
+13-16 s: Ulas stretches out his right arm: violet darkness coils around his forearm and forms a long black blade edged with violet; with a backhand he slices the green sphere, which splits in two and fades.
+16-20 s: Ulas slashes horizontally: a crescent of violet darkness flies across the roof, cuts the water tower in two (water gushes out) and leaves a black crack in the air itself; Kudo vanishes without moving and reappears standing on top of a chimney.
+20-24 s: Kudo points one finger: a white sphere fires as a beam and shatters the roof in a straight line; Ulas crosses his blade to block and is pushed back ten metres, his soles carving two furrows in the concrete; he stops at the edge of the roof.
+24-28 s: Ulas plants his feet; his violet aura swells; a vortex of darkness opens in his left hand and swallows the debris and the light of the street lamps; across the city, lights flicker.
+28-33 s: Ulas charges, blade raised; slow motion: the blade comes down vertically and meets the invisible barrier; the barrier cracks like a window, light-green fractures spreading through the air.
+33-36 s: extreme close-up: the blade goes through the barrier, cuts a white strand of Kudo's hair and slices the collar of his coat; no wound.
+36-40 s: Kudo's eyes widen, then he smiles; he lays his palm flat on Ulas's chest: a silent green shockwave launches him over the street.
+40-45 s: Ulas lands crouching on the roof across the street; Riyad gets up among the debris and looks at him; Ulas opens a rift of darkness behind him and lets himself fall backwards into it; the rift closes; final shot on Kudo touching the slashed collar of his coat.
+Dialogue:
+4-6 s, KUDO (calm voice): 「届かないよ。」
+14-16 s, ULAS (out of breath): 「この力…悪くない。」
+21-24 s, KUDO: 「借り物の力だな、ウラス。」
+25-28 s, ULAS (deep voice): 「借り物でも、守れるなら。」
+37-40 s, KUDO (smiling): 「…やるじゃないか。」
+41-43 s, RIYAD (shouting): 「ウラス！」
+No background music: only sound effects and ambience. No blood. No on-screen text.
+```
+Subtitles: "It can't reach me." / "This power… not bad." / "That's a borrowed power, Ulas." /
+"Borrowed or not, if it lets me protect…" / "…Not bad." / "Ulas!"
 
 ---
 
@@ -279,14 +316,15 @@ don't have to believe me. But I know where the Reserve is."
 | 1 | The pyre and the Double (30 s) | story |
 | 1b | Ulas's deal: the fruit and the army (25 s) | story |
 | 1c | Ulas vs Kudo, right before impact (25 s) | action |
+| 1d | The rooftop fight (45 s) | action |
 | 2 | Kudo leaves and the Grand Master | story |
 | 3 | The plan and the ambush | story then action |
 | 4 | The price: the titan and the building | action |
 | 5 | The righteous thieves: the distribution, Ulas returns, 「面白い」 | story |
 | 6 | Soleiman and the text message | action then suspense |
 
-**Total:** 5 × 45 s + 30 s + 25 s (prompt 1b) + 25 s (prompt 1c) = 5 min 05, plus clips 1 to 3 (28 s), the already-generated bread
-scene (12 s) and the title card (5 s): **about 5 min 50**.
+**Total:** 5 × 45 s + 30 s + 25 s (prompt 1b) + 25 s (prompt 1c) + 45 s (prompt 1d) = 5 min 50, plus clips 1 to 3 (28 s), the already-generated bread
+scene (12 s) and the title card (5 s): **about 6 min 35**.
 
 **Cut from the long version:** the Double scene is down to 15 s, the Kudo-Elyes dialogue becomes
 a look, the poverty montage and the distribution are shorter. No twist is lost.

@@ -4,9 +4,9 @@ Version courte de l'épisode, pour **Kling 4.5 en clips de 45 secondes**. Elle r
 du **repas de Soleiman chez la famille**. Les clips 1 à 3 (Soleiman sous l'eau, la remontée, le
 quai) restent ceux de `saison2-episode1-prompts.md`.
 
-- **8 prompts : cinq de 45 s, un de 30 s et deux de 25 s** = 5 min 05 (le prompt 1 fait 30 s car la scène du
+- **9 prompts : six de 45 s, un de 30 s et deux de 25 s** = 5 min 50 (le prompt 1 fait 30 s car la scène du
   pain est déjà générée). Avec les clips 1 à 3 (28 s), la scène du pain (12 s) et le carton
-  titre (5 s) : **environ 5 min 50**.
+  titre (5 s) : **environ 6 min 35**.
 - **Équilibre :** environ 2 minutes d'action (l'embuscade, le titan, Soleiman contre Chady)
   et 3 minutes d'histoire. Tous les rebondissements de la saison 2 sont gardés : la misère, la
   mort de Gita, le départ de Kudo, le Double, le martyr, le prix des combats, le tic d'Ulas, la
@@ -101,8 +101,7 @@ Sous-titres : « Mange ça, et personne ne pourra te battre. » / « …Ma sœur
 ## Prompt 1 ter — Ulas contre Kudo (25 s) · action
 **Références :** Ulas, Kudo, Riyad.
 **Son :** pas de musique, uniquement les bruitages et l'ambiance.
-**Note :** la scène s'arrête juste avant le choc. Le Prompt 2 doit commencer après le combat
-(ou être adapté), puisque Riyad et Kudo y sont de nouveau calmes sur le toit.
+**Note :** la scène s'arrête juste avant le choc ; le combat continue dans le Prompt 1 quater.
 
 ```
 Durée : 25 s. Format 16:9. Style : animé japonais shōnen cinématographique, haute qualité, traits nets, nuit, lumière froide, action intense.
@@ -124,6 +123,44 @@ Dialogue :
 Aucune musique de fond : uniquement bruitages et ambiance (vent, impact, grondement). Aucun sang. Aucun texte à l'écran.
 ```
 Sous-titres : « Ulas !? » / « …Te voilà. » / « Désolé, Kudo. »
+
+---
+
+## Prompt 1 quater — Le combat sur le toit (45 s) · action
+**Références :** Ulas, Kudo, Riyad.
+**Son :** pas de musique, uniquement les bruitages (impacts, vent, verre qui se fissure, grondement).
+**Pouvoirs :** Ulas, ténèbres violettes : super vitesse, super force, lame de ténèbres qui tranche
+même l'air, vortex qui avale la lumière. Kudo, maîtrise de l'espace : barrière invisible qui arrête
+tout à un centimètre de lui, sphère vert clair qui attire, sphère blanche qui repousse, téléportation.
+
+```
+Durée : 45 s. Format 16:9. Style : animé japonais shōnen cinématographique, combat de très haute qualité, animation fluide et rapide, traits nets, nuit, contrastes violet et vert.
+Décor : toit plat d'un hangar industriel la nuit, château d'eau métallique, cheminées, trappe d'accès ; en fond, une grande ville méditerranéenne dont des quartiers entiers sont plongés dans le noir ; en face, de l'autre côté de la rue, le toit d'un immeuble.
+Personnages : ULAS — jeune homme athlétique, cheveux courts, veste blanche à capuche, veines lumineuses violettes dans le cou, yeux violets brillants, aura de ténèbres violettes. KUDO — homme grand et élancé, cheveux noirs en catogan avec mèches blanches, long manteau blanc à motifs verts, yeux blanc-vert lumineux, mains dans les poches au début. RIYAD — carrure massive, barbe noire, lunettes, t-shirt blanc, veste bleu marine.
+Chorégraphie plan par plan :
+0-3 s : le flash blanc se dissipe ; le poing violet d'Ulas est stoppé à un centimètre de la paume de Kudo ; une onde de choc circulaire fissure le béton du toit ; Riyad est projeté en arrière contre la trappe.
+3-6 s : gros plan : les phalanges d'Ulas tremblent contre une surface invisible qui ondule comme du verre ; des éclairs violets rampent dessus ; les pieds de Kudo n'ont pas bougé d'un millimètre.
+6-10 s : Ulas disparaît dans une traînée violette et réapparaît derrière Kudo : coup de pied circulaire vers la nuque, stoppé net dans le vide ; il enchaîne une rafale de coups de poing sous tous les angles, des dizaines d'images rémanentes violettes autour de Kudo ; chaque coup se fige dans l'air avec une petite onde violette ; Kudo, les mains dans les poches, ne cligne pas des yeux.
+10-13 s : Kudo sort une main et lève deux doigts ; une petite sphère vert clair apparaît ; l'air, les graviers et les tuiles sont aspirés vers elle ; Ulas est attiré, ses baskets raclent le béton.
+13-16 s : Ulas tend le bras droit : des ténèbres violettes s'enroulent autour de son avant-bras et forment une longue lame noire bordée de violet ; d'un revers, il tranche la sphère verte, qui se coupe en deux et s'éteint.
+16-20 s : Ulas frappe à l'horizontale : un croissant de ténèbres violettes file à travers le toit, coupe le château d'eau en deux (l'eau jaillit en cascade) et laisse derrière lui une fissure noire dans l'air lui-même ; Kudo disparaît sans bouger et réapparaît debout au sommet d'une cheminée.
+20-24 s : Kudo pointe un doigt : une sphère blanche part en rayon et pulvérise le toit en ligne droite ; Ulas croise sa lame pour encaisser et recule de dix mètres, ses semelles creusant deux sillons dans le béton ; il s'arrête au bord du toit.
+24-28 s : Ulas plante ses pieds ; son aura violette grandit ; un vortex de ténèbres s'ouvre dans sa main gauche et avale les débris et la lumière des lampadaires ; dans la ville, les lumières vacillent.
+28-33 s : Ulas charge, lame levée ; ralenti : la lame descend à la verticale et rencontre la barrière invisible ; la barrière se fissure comme une vitre, des fissures vert clair se propagent dans l'air.
+33-36 s : très gros plan : la lame traverse la barrière, tranche une mèche blanche de Kudo et entaille le col de son manteau ; aucune blessure.
+36-40 s : les yeux de Kudo s'écarquillent, puis il sourit ; il pose sa paume à plat sur la poitrine d'Ulas : une onde de choc verte silencieuse le projette au-dessus de la rue.
+40-45 s : Ulas atterrit accroupi sur le toit d'en face ; Riyad se relève au milieu des débris et le regarde ; Ulas ouvre une faille de ténèbres derrière lui et s'y laisse tomber à la renverse ; la faille se referme ; plan final sur Kudo qui touche le col entaillé de son manteau.
+Dialogue :
+4-6 s, KUDO (voix calme) : 「届かないよ。」
+14-16 s, ULAS (souffle court) : 「この力…悪くない。」
+21-24 s, KUDO : 「借り物の力だな、ウラス。」
+25-28 s, ULAS (voix grave) : 「借り物でも、守れるなら。」
+37-40 s, KUDO (sourire) : 「…やるじゃないか。」
+41-43 s, RIYAD (crie) : 「ウラス！」
+Aucune musique de fond : uniquement bruitages et ambiance. Aucun sang. Aucun texte à l'écran.
+```
+Sous-titres : « Ça ne m'atteint pas. » / « Ce pouvoir… pas mal. » / « C'est un pouvoir
+emprunté, Ulas. » / « Emprunté ou pas, s'il me permet de protéger… » / « …Pas mal. » / « Ulas ! »
 
 ---
 
@@ -284,14 +321,15 @@ Sous-titres : « C'est le chien d'Augustin ! Il a le même tic que Gita ! » / �
 | 1 | Le bûcher et le Double (30 s) | histoire |
 | 1 bis | Le marché d'Ulas : le fruit et l'armée (25 s) | histoire |
 | 1 ter | Ulas contre Kudo, juste avant le choc (25 s) | action |
+| 1 quater | Le combat sur le toit (45 s) | action |
 | 2 | Le départ de Kudo et le Grand Maître | histoire |
 | 3 | Le plan et l'embuscade | histoire puis action |
 | 4 | Le prix : le titan et l'immeuble | action |
 | 5 | Les voleurs justes : la distribution, le retour d'Ulas, 「面白い」 | histoire |
 | 6 | Soleiman et le SMS | action puis suspense |
 
-**Total :** 5 × 45 s + 30 s + 25 s (prompt 1 bis) + 25 s (prompt 1 ter) = 5 min 05, plus les clips 1 à 3 (28 s), la scène du pain déjà
-générée (12 s) et le carton titre (5 s) : **environ 5 min 50**.
+**Total :** 5 × 45 s + 30 s + 25 s (prompt 1 bis) + 25 s (prompt 1 ter) + 45 s (prompt 1 quater) = 5 min 50, plus les clips 1 à 3 (28 s), la scène du pain déjà
+générée (12 s) et le carton titre (5 s) : **environ 6 min 35**.
 
 **Coupé par rapport à la version longue :** la scène du Double est réduite à 15 s, le dialogue
 Kudo-Elyes devient un regard, le montage de la misère et la distribution sont raccourcis.
