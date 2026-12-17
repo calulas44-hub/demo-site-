@@ -230,7 +230,7 @@ I protect the people I love." / "Then we'll save it." / "Hey… it's getting int
 
 ## Prompt 3 — The plan and the ambush (45 s) · story then action
 **References:** Naël, Riyad, Chady, Abdé.
-**Music (Suno):** "melancholic oud, soft strings" until 15 s, then "epic dark anime orchestral, taiko drums, choir, fast tempo".
+**Music (Suno, added in the CapCut edit):** "melancholic oud, soft strings" until 15 s, then "epic dark anime orchestral, taiko drums, choir, fast tempo".
 
 ```
 Duration: 45 s. 16:9. Style: Japanese shōnen anime, realistic and sad at first, then epic action at night.
@@ -238,21 +238,22 @@ Setting: A) working-class housing estate at the end of the day, dark street, emp
 Characters: NAËL — very curly black hair, small round glasses, beard, bare chest covered in bruises. RIYAD — heavily built, black beard, glasses, white t-shirt, navy blue jacket. CHADY — short curly black hair, goatee, blue jiu-jitsu gi, black belt. ABDÉ — black suit, glasses, long white admiral coat, saber. A giant demon: black skin cracked with orange lava, large horns, immense wings.
 Shot by shot:
 0-6 s: setting A, a little boy shares an almost empty bowl with his little sister; close-up on Naël's fist clenching, yellow sparks between his fingers.
-6-15 s: setting B, Riyad puts his finger on a coastal road on the map; Chady crosses his arms; Riyad looks up, defiant smile.
+6-15 s: setting B, Riyad puts his finger on a coastal road on the map; around the map, two empty crates where Kudo and Ulas used to sit; Chady looks at them, then crosses his arms; Riyad looks up, defiant smile.
 15-20 s: setting C, aerial view of the convoy; Riyad, alone in the middle of the road facing the headlights, takes off his glasses.
-20-24 s: extreme close-up, his irises turn red with three black comma-shaped marks, a purple aura surrounds him.
+20-24 s: extreme close-up, his irises turn ember red, his pupils narrow into slits like a wild beast's, a red-orange aura full of embers surrounds him.
 24-31 s: the giant demon rises behind him, wings spread, the lava lights up the road; the first truck skids to a stop, soldiers take aim.
 31-39 s: Chady jumps from the bridge, takes a soldier down by grabbing his leg, throws a second one over his hip and disarms him with an arm lock.
 39-45 s: Abdé jumps from his vehicle and draws his saber; tense shot / reverse shot with Riyad.
 Dialogue:
-8-11 s, RIYAD: 「海軍の輸送隊だ。今夜、奪う。」
-11-13 s, CHADY: 「盗みか。」
-13-15 s, RIYAD: 「取り返すだけだ。」
+7-10 s, RIYAD: 「海軍の輸送隊だ。今夜、奪う。」
+10-12 s, CHADY: 「クドもウラスもいないのにか。」
+12-15 s, RIYAD: 「盗むんじゃない。取り返すだけだ。」
 40-43 s, ABDÉ: 「止まれ、テロリストども。」
 43-45 s, RIYAD: 「黙れ。」
-No text on screen.
+No background music: only dialogue, sound effects and ambience. No blood. No text on screen.
 ```
-Subtitles: "A Navy convoy. Tonight, we take it." / "Stealing?" / "We're just taking it back." /
+Subtitles: "A Navy convoy. Tonight, we take it." / "Without Kudo or Ulas?" /
+"We're not stealing. We're just taking it back." /
 "Halt, terrorists." / "Shut up."
 
 ---

@@ -234,7 +234,7 @@ envoyé pour devenir un martyr. »
 
 ## Prompt 3 — Le plan et l'embuscade (45 s) · histoire puis action
 **Références :** Naël, Riyad, Chady, Abdé.
-**Musique (Suno) :** « melancholic oud, soft strings » jusqu'à 15 s, puis « epic dark anime orchestral, taiko drums, choir, fast tempo ».
+**Musique (Suno, ajoutée au montage dans CapCut) :** « melancholic oud, soft strings » jusqu'à 15 s, puis « epic dark anime orchestral, taiko drums, choir, fast tempo ».
 
 ```
 Durée : 45 s. Format 16:9. Style : animé japonais shōnen, réaliste et triste au début, puis action épique de nuit.
@@ -242,22 +242,22 @@ Décor : A) cité populaire en fin de journée, rue dans le noir, pharmacie vide
 Personnages : NAËL — cheveux noirs très bouclés, petites lunettes rondes, barbe, torse nu couvert de bleus. RIYAD — carrure massive, barbe noire, lunettes, t-shirt blanc, veste bleu marine. CHADY — cheveux noirs courts et bouclés, barbiche, kimono de jiu-jitsu bleu, ceinture noire. ABDÉ — costume noir, lunettes, long manteau blanc d'amiral, sabre. Un démon géant : peau noire craquelée de lave orange, grandes cornes, ailes immenses.
 Plan par plan :
 0-6 s : décor A, un petit garçon partage un bol presque vide avec sa petite sœur ; gros plan sur le poing de Naël qui se serre, des étincelles jaunes entre ses doigts.
-6-15 s : décor B, Riyad pose le doigt sur une route côtière de la carte ; Chady croise les bras ; Riyad relève la tête, sourire de défi.
+6-15 s : décor B, Riyad pose le doigt sur une route côtière de la carte ; autour de la carte, deux caisses vides là où s'asseyaient Kudo et Ulas ; Chady les regarde puis croise les bras ; Riyad relève la tête, sourire de défi.
 15-20 s : décor C, vue aérienne du convoi ; Riyad, seul au milieu de la route face aux phares, retire ses lunettes.
-20-24 s : très gros plan, ses iris deviennent rouges avec trois marques noires en forme de virgule, une aura violette l'enveloppe.
+20-24 s : très gros plan, ses iris virent au rouge braise, ses pupilles se fendent comme celles d'un fauve, une aura rouge orangé chargée de braises l'enveloppe.
 24-31 s : le démon géant se lève derrière lui, ailes déployées, la lave éclaire la route ; le premier camion freine en dérapant, les soldats mettent en joue.
 31-39 s : Chady saute du pont, fait tomber un soldat en l'attrapant par une jambe, en projette un deuxième par-dessus sa hanche et le désarme d'une clé de bras.
 39-45 s : Abdé saute de son véhicule et dégaine son sabre ; champ-contrechamp tendu avec Riyad.
 Dialogue :
-8-11 s, RIYAD : 「海軍の輸送隊だ。今夜、奪う。」
-11-13 s, CHADY : 「盗みか。」
-13-15 s, RIYAD : 「取り返すだけだ。」
+7-10 s, RIYAD : 「海軍の輸送隊だ。今夜、奪う。」
+10-12 s, CHADY : 「クドもウラスもいないのにか。」
+12-15 s, RIYAD : 「盗むんじゃない。取り返すだけだ。」
 40-43 s, ABDÉ : 「止まれ、テロリストども。」
 43-45 s, RIYAD : 「黙れ。」
-Aucun texte à l'écran.
+Aucune musique de fond : uniquement dialogues, bruitages et ambiance. Aucun sang. Aucun texte à l'écran.
 ```
-Sous-titres : « Un convoi de la Marine. Ce soir, on le prend. » / « Du vol ? » / « On le
-reprend, c'est tout. » / « Halte, terroristes. » / « Ta gueule. »
+Sous-titres : « Un convoi de la Marine. Ce soir, on le prend. » / « Sans Kudo ni Ulas ? » /
+« On vole rien. On le reprend, c'est tout. » / « Halte, terroristes. » / « Ta gueule. »
 
 ---
 
