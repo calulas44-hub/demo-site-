@@ -4,9 +4,9 @@ Version courte de l'épisode, pour **Kling 4.5 en clips de 45 secondes**. Elle r
 du **repas de Soleiman chez la famille**. Les clips 1 à 3 (Soleiman sous l'eau, la remontée, le
 quai) restent ceux de `saison2-episode1-prompts.md`.
 
-- **9 prompts : six de 45 s, un de 30 s et deux de 25 s** = 5 min 50 (le prompt 1 fait 30 s car la scène du
+- **10 prompts : six de 45 s, deux de 30 s et deux de 25 s** = 6 min 20 (le prompt 1 fait 30 s car la scène du
   pain est déjà générée). Avec les clips 1 à 3 (28 s), la scène du pain (12 s) et le carton
-  titre (5 s) : **environ 6 min 35**.
+  titre (5 s) : **environ 7 min 05**.
 - **Équilibre :** environ 2 minutes d'action (l'embuscade, le titan, Soleiman contre Chady)
   et 3 minutes d'histoire. Tous les rebondissements de la saison 2 sont gardés : la misère, la
   mort de Gita, le départ de Kudo, le Double, le martyr, le prix des combats, le tic d'Ulas, la
@@ -164,13 +164,47 @@ emprunté, Ulas. » / « Emprunté ou pas, s'il me permet de protéger… » / �
 
 ---
 
+## Prompt 1 quinquies — « Tu savais » (30 s) · histoire
+**Références :** Riyad, Kudo, Elyes.
+**Son :** pas de musique, uniquement le vent, l'eau qui coule et les sirènes au loin.
+**Note :** la scène s'arrête quand Elyes arrive ; le Prompt 2 enchaîne avec lui déjà sur le toit.
+
+```
+Durée : 30 s. Format 16:9. Style : animé japonais shōnen cinématographique, haute qualité, traits nets, nuit, lumière froide, ambiance lourde après la bataille.
+Décor : toit plat d'un hangar industriel la nuit, ravagé par un combat : béton fissuré en cercle, deux longs sillons creusés jusqu'au bord, château d'eau coupé en deux dont l'eau ruisselle encore, poussière en suspension, une trappe d'accès ; en fond, une grande ville méditerranéenne dont des quartiers entiers sont plongés dans le noir ; en face, le toit vide d'un immeuble.
+Personnages : RIYAD — carrure massive, barbe noire, lunettes couvertes de poussière, t-shirt blanc sali, veste bleu marine. KUDO — homme grand et élancé, cheveux noirs en catogan avec mèches blanches dont une coupée net, long manteau blanc à motifs verts avec le col entaillé, yeux blanc-vert lumineux. ELYES — jeune homme aux traits doux, cheveux châtains, tenue blanche et verte.
+Plan par plan :
+0-4 s : plan large du toit ravagé, la poussière retombe, l'eau du château d'eau ruisselle ; dans l'air, la fissure noire laissée par Ulas se referme lentement ; Riyad se relève au milieu des débris.
+4-8 s : Riyad essuie ses lunettes, marche droit sur Kudo et l'attrape à deux mains par le col entaillé.
+8-12 s : gros plan sur Kudo, qui ne résiste pas, regard calme, la mèche coupée qui flotte au vent.
+12-15 s : Riyad le secoue, le visage déformé par la colère.
+15-19 s : Kudo baisse les yeux vers les sillons noircis laissés par la lame d'Ulas.
+19-23 s : Riyad lâche le col, recule d'un pas et regarde le toit vide d'en face.
+23-27 s : Kudo se tourne vers la ville éteinte, le vent dans son manteau.
+27-30 s : la trappe grince et s'ouvre ; Elyes sort, essoufflé, découvre le château d'eau coupé en deux et se fige ; Riyad et Kudo se tournent vers lui.
+Dialogue :
+5-7 s, RIYAD (voix sourde) : 「知ってたな。」
+8-12 s, KUDO (voix calme) : 「三日前から。果実の匂いがした。」
+12-15 s, RIYAD (crie) : 「なぜ止めなかった！」
+15-19 s, KUDO : 「あれは評議会の力だ。いずれ持ち主を喰う。」
+20-22 s, RIYAD (voix brisée) : 「…なんでだ、ウラス。」
+23-27 s, KUDO : 「誰かを守るためだ。…俺と同じだ。」
+28-30 s, ELYES : 「…何があった？」
+Aucune musique de fond : uniquement bruitages et ambiance. Aucun sang. Aucun texte à l'écran.
+```
+Sous-titres : « Tu savais. » / « Depuis trois jours. Il sentait le fruit. » / « Pourquoi tu l'as
+pas arrêté ! » / « C'est un pouvoir du Conseil. Tôt ou tard, il dévore celui qui le porte. » /
+« …Pourquoi, Ulas ? » / « Pour protéger quelqu'un. …Comme moi. » / « …Qu'est-ce qui s'est passé ? »
+
+---
+
 ## Prompt 2 — Le départ et le Grand Maître (45 s) · histoire
 **Références :** Riyad, Kudo, Elyes, Augustin, Ulas, le Directeur.
 **Musique (Suno) :** « emotional anime piano, night wind » jusqu'à 20 s, puis « dark orchestral, pipe organ, low choir ».
 
 ```
 Durée : 45 s. Format 16:9. Style : animé japonais shōnen cinématographique, nuit, puis ambiance sombre et solennelle.
-Décor : A) toit d'un hangar la nuit, vue sur une grande ville méditerranéenne dont des quartiers entiers sont plongés dans le noir ; B) immense salle de pierre sombre, cinq hauts sièges en arc de cercle dont deux dans l'ombre totale, une grande fenêtre, un écran mural ; C) ruelle sombre la nuit ; D) rues de la ville.
+Décor : A) toit d'un hangar la nuit, ravagé par le combat (béton fissuré, château d'eau coupé en deux), Elyes près de la trappe, vue sur une grande ville méditerranéenne dont des quartiers entiers sont plongés dans le noir ; B) immense salle de pierre sombre, cinq hauts sièges en arc de cercle dont deux dans l'ombre totale, une grande fenêtre, un écran mural ; C) ruelle sombre la nuit ; D) rues de la ville.
 Personnages : RIYAD — carrure massive, barbe noire, lunettes, t-shirt blanc, veste bleu marine. KUDO — grand et élancé, cheveux noirs en catogan avec mèches blanches, long manteau blanc à motifs verts. ELYES — jeune homme aux traits doux, cheveux châtains, tenue blanche et verte. AUGUSTIN — vieillard très grand, longs cheveux blancs, toge noire, médaillon doré, pipe. LE DIRECTEUR — homme d'âge mûr en costume sombre. ULAS — jeune homme athlétique, cheveux courts, veste blanche à capuche.
 Plan par plan :
 0-6 s : décor A, Riyad et Kudo debout au bord du toit face à la ville éteinte ; Riyad parle, la mâchoire serrée.
@@ -322,14 +356,15 @@ Sous-titres : « C'est le chien d'Augustin ! Il a le même tic que Gita ! » / �
 | 1 bis | Le marché d'Ulas : le fruit et l'armée (25 s) | histoire |
 | 1 ter | Ulas contre Kudo, juste avant le choc (25 s) | action |
 | 1 quater | Le combat sur le toit (45 s) | action |
+| 1 quinquies | « Tu savais » : Riyad et Kudo après le combat (30 s) | histoire |
 | 2 | Le départ de Kudo et le Grand Maître | histoire |
 | 3 | Le plan et l'embuscade | histoire puis action |
 | 4 | Le prix : le titan et l'immeuble | action |
 | 5 | Les voleurs justes : la distribution, le retour d'Ulas, 「面白い」 | histoire |
 | 6 | Soleiman et le SMS | action puis suspense |
 
-**Total :** 5 × 45 s + 30 s + 25 s (prompt 1 bis) + 25 s (prompt 1 ter) + 45 s (prompt 1 quater) = 5 min 50, plus les clips 1 à 3 (28 s), la scène du pain déjà
-générée (12 s) et le carton titre (5 s) : **environ 6 min 35**.
+**Total :** 5 × 45 s + 30 s + 25 s (prompt 1 bis) + 25 s (prompt 1 ter) + 45 s (prompt 1 quater) + 30 s (prompt 1 quinquies) = 6 min 20, plus les clips 1 à 3 (28 s), la scène du pain déjà
+générée (12 s) et le carton titre (5 s) : **environ 7 min 05**.
 
 **Coupé par rapport à la version longue :** la scène du Double est réduite à 15 s, le dialogue
 Kudo-Elyes devient un regard, le montage de la misère et la distribution sont raccourcis.

@@ -4,9 +4,9 @@ English version of `saison2-episode1-prompts-45s.md`. Short version of the episo
 **Kling 4.5 in 45-second clips**. It picks up at **Soleiman's meal with the family**. Clips 1 to
 3 (Soleiman underwater, the ascent, the quay) stay as in `season2-episode1-prompts-en.md`.
 
-- **9 prompts: six of 45 s, one of 30 s and two of 25 s** = 5 min 50 (prompt 1 is 30 s because the bread
+- **10 prompts: six of 45 s, two of 30 s and two of 25 s** = 6 min 20 (prompt 1 is 30 s because the bread
   scene is already generated). With clips 1 to 3 (28 s), the bread scene (12 s) and the title
-  card (5 s): **about 6 min 35**.
+  card (5 s): **about 7 min 05**.
 - **Balance:** about 2 minutes of action (the ambush, the titan, Soleiman vs Chady) and
   3 minutes of story. Every season 2 twist is kept: the poverty, Gita's death, Kudo leaving,
   the Double, the martyr, the price of the fights, Ulas's catchphrase, the Reserve and the text.
@@ -161,13 +161,47 @@ Subtitles: "It can't reach me." / "This power… not bad." / "That's a borrowed 
 
 ---
 
+## Prompt 1e — "You knew" (30 s) · story
+**References:** Riyad, Kudo, Elyes.
+**Sound:** no music, only wind, running water and distant sirens.
+**Note:** the scene stops when Elyes arrives; Prompt 2 picks up with him already on the roof.
+
+```
+Duration: 30 s. Format 16:9. Style: cinematic shōnen Japanese anime, high quality, crisp lines, night, cold light, heavy mood after the battle.
+Setting: flat roof of an industrial hangar at night, wrecked by a fight: concrete cracked in a circle, two long furrows dug to the edge, a water tower cut in two with water still streaming, dust in the air, an access hatch; in the background, a large Mediterranean city where whole districts are blacked out; across the street, the empty roof of a building.
+Characters: RIYAD — massive build, black beard, dust-covered glasses, dirty white t-shirt, navy-blue jacket. KUDO — tall slender man, black hair in a low ponytail with white streaks, one of them cleanly cut, long white coat with green patterns and a slashed collar, glowing white-green eyes. ELYES — young man with gentle features, chestnut hair, white and green outfit.
+Shot by shot:
+0-4 s: wide shot of the wrecked roof, the dust settles, water streams from the water tower; in the air, the black crack left by Ulas slowly closes; Riyad gets up among the debris.
+4-8 s: Riyad wipes his glasses, walks straight at Kudo and grabs him with both hands by the slashed collar.
+8-12 s: close-up on Kudo, who does not resist, calm eyes, the cut strand floating in the wind.
+12-15 s: Riyad shakes him, his face twisted with anger.
+15-19 s: Kudo looks down at the blackened furrows left by Ulas's blade.
+19-23 s: Riyad lets go of the collar, steps back and looks at the empty roof across the street.
+23-27 s: Kudo turns toward the dark city, the wind in his coat.
+27-30 s: the hatch creaks open; Elyes climbs out, out of breath, sees the water tower cut in two and freezes; Riyad and Kudo turn toward him.
+Dialogue:
+5-7 s, RIYAD (low voice): 「知ってたな。」
+8-12 s, KUDO (calm voice): 「三日前から。果実の匂いがした。」
+12-15 s, RIYAD (shouting): 「なぜ止めなかった！」
+15-19 s, KUDO: 「あれは評議会の力だ。いずれ持ち主を喰う。」
+20-22 s, RIYAD (broken voice): 「…なんでだ、ウラス。」
+23-27 s, KUDO: 「誰かを守るためだ。…俺と同じだ。」
+28-30 s, ELYES: 「…何があった？」
+No background music: only sound effects and ambience. No blood. No on-screen text.
+```
+Subtitles: "You knew." / "For three days. He smelled of the fruit." / "Why didn't you stop him!" /
+"It's a power of the Council. Sooner or later, it devours whoever carries it." / "…Why, Ulas?" /
+"To protect someone. …Like me." / "…What happened?"
+
+---
+
 ## Prompt 2 — The departure and the Grand Master (45 s) · story
 **References:** Riyad, Kudo, Elyes, Augustin, Ulas, the Director.
 **Music (Suno):** "emotional anime piano, night wind" until 20 s, then "dark orchestral, pipe organ, low choir".
 
 ```
 Duration: 45 s. 16:9. Style: cinematic Japanese shōnen anime, night, then dark and solemn mood.
-Setting: A) roof of a warehouse at night, view over a large Mediterranean city with whole districts in darkness; B) huge dark stone hall, five tall seats in an arc, two of them in total shadow, a large window, a wall screen; C) dark alley at night; D) city streets.
+Setting: A) roof of a warehouse at night, wrecked by the fight (cracked concrete, water tower cut in two), Elyes near the hatch, view over a large Mediterranean city with whole districts in darkness; B) huge dark stone hall, five tall seats in an arc, two of them in total shadow, a large window, a wall screen; C) dark alley at night; D) city streets.
 Characters: RIYAD — heavily built, black beard, glasses, white t-shirt, navy blue jacket. KUDO — tall slender, black hair tied back with white streaks, long white coat with green patterns. ELYES — young man with soft features, light brown hair, white and green outfit. AUGUSTIN — very tall old man, long white hair, black robe, gold medallion, pipe. THE DIRECTOR — middle-aged man in a dark suit. ULAS — athletic young man, short hair, white hooded jacket.
 Shot by shot:
 0-6 s: setting A, Riyad and Kudo standing on the edge of the roof facing the dark city; Riyad speaks, jaw clenched.
@@ -317,14 +351,15 @@ don't have to believe me. But I know where the Reserve is."
 | 1b | Ulas's deal: the fruit and the army (25 s) | story |
 | 1c | Ulas vs Kudo, right before impact (25 s) | action |
 | 1d | The rooftop fight (45 s) | action |
+| 1e | "You knew": Riyad and Kudo after the fight (30 s) | story |
 | 2 | Kudo leaves and the Grand Master | story |
 | 3 | The plan and the ambush | story then action |
 | 4 | The price: the titan and the building | action |
 | 5 | The righteous thieves: the distribution, Ulas returns, 「面白い」 | story |
 | 6 | Soleiman and the text message | action then suspense |
 
-**Total:** 5 × 45 s + 30 s + 25 s (prompt 1b) + 25 s (prompt 1c) + 45 s (prompt 1d) = 5 min 50, plus clips 1 to 3 (28 s), the already-generated bread
-scene (12 s) and the title card (5 s): **about 6 min 35**.
+**Total:** 5 × 45 s + 30 s + 25 s (prompt 1b) + 25 s (prompt 1c) + 45 s (prompt 1d) + 30 s (prompt 1e) = 6 min 20, plus clips 1 to 3 (28 s), the already-generated bread
+scene (12 s) and the title card (5 s): **about 7 min 05**.
 
 **Cut from the long version:** the Double scene is down to 15 s, the Kudo-Elyes dialogue becomes
 a look, the poverty montage and the distribution are shorter. No twist is lost.
