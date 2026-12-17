@@ -28,7 +28,7 @@ quai) restent ceux de `saison2-episode1-prompts.md`.
 | ELYES | jeune homme aux traits doux, cheveux châtains, tenue blanche et verte |
 | ULAS | jeune homme athlétique, cheveux courts, veste blanche à capuche |
 | SOLEIMAN | homme à la peau mate, barbe courte et bouc, cheveux noirs, t-shirt noir, long manteau blanc d'amiral à épaulettes dorées sali, sans casquette |
-| ABDÉ | homme en costume noir, lunettes, long manteau blanc d'amiral, sabre |
+| L'AMIRALE | nouvelle amirale de la Marine, qui a pris la place de Soleiman : grande femme, cheveux argentés coupés court, uniforme blanc, long manteau blanc d'amiral à épaulettes dorées, sabre courbe |
 | AUGUSTIN | vieillard très grand, longs cheveux blancs, toge noire, médaillon doré, pipe |
 | LA PETITE FILLE | petite fille d'environ 8 ans, cheveux noirs en bataille, visage sali, sweat à capuche beige trop grand et déchiré, jupe en lambeaux sur un pantalon usé, baskets sales |
 | LE PRÉSIDENT | l'homme en costume bleu marine, cheveux grisonnants, ligoté sur une chaise, bâillon baissé autour du cou |
@@ -233,13 +233,13 @@ envoyé pour devenir un martyr. »
 ---
 
 ## Prompt 3 — Le plan et l'embuscade (45 s) · histoire puis action
-**Références :** Naël, Riyad, Chady, Abdé.
+**Références :** Naël, Riyad, Chady, l'Amirale.
 **Musique (Suno, ajoutée au montage dans CapCut) :** « melancholic oud, soft strings » jusqu'à 15 s, puis « epic dark anime orchestral, taiko drums, choir, fast tempo ».
 
 ```
 Durée : 45 s. Format 16:9. Style : animé japonais shōnen, réaliste et triste au début, puis action épique de nuit.
 Décor : A) cité populaire en fin de journée, rue dans le noir, pharmacie vide ; B) intérieur du hangar la nuit, une carte sur des caisses sous une lampe suspendue ; C) route côtière la nuit, falaises et mer, un pont au-dessus de la route, convoi de camions blindés blancs escortés par des soldats en uniforme blanc.
-Personnages : NAËL — cheveux noirs très bouclés, petites lunettes rondes, barbe, torse nu couvert de bleus. RIYAD — carrure massive, barbe noire, lunettes, t-shirt blanc, veste bleu marine. CHADY — cheveux noirs courts et bouclés, barbiche, kimono de jiu-jitsu bleu, ceinture noire. ABDÉ — costume noir, lunettes, long manteau blanc d'amiral, sabre. Un démon géant : peau noire craquelée de lave orange, grandes cornes, ailes immenses.
+Personnages : NAËL — cheveux noirs très bouclés, petites lunettes rondes, barbe, torse nu couvert de bleus. RIYAD — carrure massive, barbe noire, lunettes, t-shirt blanc, veste bleu marine. CHADY — cheveux noirs courts et bouclés, barbiche, kimono de jiu-jitsu bleu, ceinture noire. L'AMIRALE — grande femme, cheveux argentés coupés court, uniforme blanc, long manteau blanc d'amiral à épaulettes dorées, sabre courbe. Un démon géant : peau noire craquelée de lave orange, grandes cornes, ailes immenses.
 Plan par plan :
 0-6 s : décor A, un petit garçon partage un bol presque vide avec sa petite sœur ; gros plan sur le poing de Naël qui se serre, des étincelles jaunes entre ses doigts.
 6-15 s : décor B, Riyad pose le doigt sur une route côtière de la carte ; autour de la carte, deux caisses vides là où s'asseyaient Kudo et Ulas ; Chady les regarde puis croise les bras ; Riyad relève la tête, sourire de défi.
@@ -247,12 +247,12 @@ Plan par plan :
 20-24 s : très gros plan, ses iris virent au rouge braise, ses pupilles se fendent comme celles d'un fauve, une aura rouge orangé chargée de braises l'enveloppe.
 24-31 s : le démon géant se lève derrière lui, ailes déployées, la lave éclaire la route ; le premier camion freine en dérapant, les soldats mettent en joue.
 31-39 s : Chady saute du pont, fait tomber un soldat en l'attrapant par une jambe, en projette un deuxième par-dessus sa hanche et le désarme d'une clé de bras.
-39-45 s : Abdé saute de son véhicule et dégaine son sabre ; champ-contrechamp tendu avec Riyad.
+39-45 s : l'Amirale descend du véhicule de tête et dégaine son sabre ; champ-contrechamp tendu avec Riyad.
 Dialogue :
 7-10 s, RIYAD : 「海軍の輸送隊だ。今夜、奪う。」
 10-12 s, CHADY : 「クドもウラスもいないのにか。」
 12-15 s, RIYAD : 「盗むんじゃない。取り返すだけだ。」
-40-43 s, ABDÉ : 「止まれ、テロリストども。」
+40-43 s, L'AMIRALE : 「止まれ、テロリストども。」
 43-45 s, RIYAD : 「黙れ。」
 Aucune musique de fond : uniquement dialogues, bruitages et ambiance. Aucun sang. Aucun texte à l'écran.
 ```
@@ -262,25 +262,25 @@ Sous-titres : « Un convoi de la Marine. Ce soir, on le prend. » / « Sans Kudo
 ---
 
 ## Prompt 4 — Le prix (45 s) · action
-**Références :** Abdé, Riyad, Naël, Elyes, Chady.
+**Références :** l'Amirale, Riyad, Naël, Elyes, Chady.
 **Musique (Suno) :** « epic dark anime orchestral, taiko drums, choir », puis silence brutal à 28 s.
 
 ```
 Durée : 45 s. Format 16:9. Style : animé japonais shōnen, combat spectaculaire qui tourne au tragique, nuit.
 Décor : route côtière la nuit, à côté d'un immeuble d'habitation de cinq étages aux fenêtres allumées.
-Personnages : ABDÉ — costume noir, lunettes, long manteau blanc d'amiral, sabre. RIYAD — carrure massive, barbe noire, t-shirt blanc, veste bleu marine, yeux rouges, aura violette. Le démon géant à peau noire craquelée de lave orange, cornes, ailes. NAËL — cheveux noirs très bouclés, petites lunettes rondes, barbe, torse nu couvert de bleus. ELYES — tenue blanche et verte, aura verte. CHADY — kimono de jiu-jitsu bleu.
+Personnages : L'AMIRALE — grande femme, cheveux argentés coupés court, uniforme blanc, long manteau blanc d'amiral à épaulettes dorées, sabre courbe. RIYAD — carrure massive, barbe noire, t-shirt blanc, veste bleu marine, yeux rouge braise, aura rouge orangé. Le démon géant à peau noire craquelée de lave orange, cornes, ailes. NAËL — cheveux noirs très bouclés, petites lunettes rondes, barbe, torse nu couvert de bleus. ELYES — tenue blanche et verte, aura verte. CHADY — kimono de jiu-jitsu bleu.
 Plan par plan :
-0-7 s : Abdé fend l'air, une vague d'énergie blanche file vers Riyad ; le bras du démon la bloque, explosion d'étincelles et de lave, l'asphalte se fissure, Abdé recule en glissant.
+0-7 s : l'Amirale fend l'air, une vague d'énergie blanche file vers Riyad ; le bras du démon la bloque, explosion d'étincelles et de lave, l'asphalte se fissure, l'Amirale recule en glissant.
 7-11 s : les derniers camions font demi-tour pour fuir ; Naël retire ses lunettes, des éclairs jaunes crépitent autour de lui.
 11-17 s : explosion de lumière et de vapeur ; il devient une créature bestiale géante de 16 mètres, fourrure brun doré, veines dorées lumineuses, vapeur, il garde ses cheveux bouclés et sa barbe.
 17-22 s : la créature rattrape le dernier camion en deux enjambées et le soulève d'une main.
 22-28 s : en pivotant, son bras heurte la façade de l'immeuble ; la façade s'effondre en partie dans un énorme nuage de poussière.
 28-32 s : silence ; des habitants sortent en courant, couverts de poussière ; très gros plan sur les yeux de la créature qui s'écarquillent.
-32-36 s : Riyad crie vers elle ; Abdé disparaît dans la poussière en lançant un dernier regard.
+32-36 s : Riyad crie vers elle ; l'Amirale disparaît dans la poussière en lançant un dernier regard.
 36-45 s : Naël, redevenu humain, à genoux dans la poussière, regarde ses mains ; derrière lui, Elyes soigne des habitants et Chady porte un enfant indemne.
 Dialogue :
 32-34 s, RIYAD : 「ナエル！」
-34-36 s, ABDÉ : 「覚えておけ。」
+34-36 s, L'AMIRALE : 「覚えておけ。」
 39-44 s, NAËL (voix brisée) : 「俺が…やったのか。」
 Aucun sang. Aucun texte à l'écran.
 ```

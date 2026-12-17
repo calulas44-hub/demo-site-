@@ -25,7 +25,7 @@ English version of `saison2-episode1-prompts-45s.md`. Short version of the episo
 | ELYES | young man with soft features, light brown hair, white and green outfit |
 | ULAS | athletic young man, short hair, white hooded jacket |
 | SOLEIMAN | man with dark skin, short beard and goatee, black hair, black t-shirt, dirty long white admiral coat with gold epaulettes, no cap |
-| ABDÉ | man in a black suit, glasses, long white admiral coat, saber |
+| THE ADMIRAL | the Navy's new admiral, who took Soleiman's place: tall woman, short silver hair, white uniform, long white admiral coat with gold epaulettes, curved saber |
 | AUGUSTIN | very tall old man, long white hair, black robe, gold medallion, pipe |
 | THE LITTLE GIRL | girl about 8 years old, messy black hair, dirty face, oversized torn beige hoodie, ragged skirt over worn pants, dirty sneakers |
 | THE PRESIDENT | the man in the navy blue suit, greying hair, tied to a chair, gag pulled down around his neck |
@@ -229,13 +229,13 @@ I protect the people I love." / "Then we'll save it." / "Hey… it's getting int
 ---
 
 ## Prompt 3 — The plan and the ambush (45 s) · story then action
-**References:** Naël, Riyad, Chady, Abdé.
+**References:** Naël, Riyad, Chady, the Admiral.
 **Music (Suno, added in the CapCut edit):** "melancholic oud, soft strings" until 15 s, then "epic dark anime orchestral, taiko drums, choir, fast tempo".
 
 ```
 Duration: 45 s. 16:9. Style: Japanese shōnen anime, realistic and sad at first, then epic action at night.
 Setting: A) working-class housing estate at the end of the day, dark street, empty pharmacy; B) inside the warehouse at night, a map on crates under a hanging lamp; C) coastal road at night, cliffs and sea, a bridge over the road, convoy of white armored trucks escorted by soldiers in white uniforms.
-Characters: NAËL — very curly black hair, small round glasses, beard, bare chest covered in bruises. RIYAD — heavily built, black beard, glasses, white t-shirt, navy blue jacket. CHADY — short curly black hair, goatee, blue jiu-jitsu gi, black belt. ABDÉ — black suit, glasses, long white admiral coat, saber. A giant demon: black skin cracked with orange lava, large horns, immense wings.
+Characters: NAËL — very curly black hair, small round glasses, beard, bare chest covered in bruises. RIYAD — heavily built, black beard, glasses, white t-shirt, navy blue jacket. CHADY — short curly black hair, goatee, blue jiu-jitsu gi, black belt. THE ADMIRAL — tall woman, short silver hair, white uniform, long white admiral coat with gold epaulettes, curved saber. A giant demon: black skin cracked with orange lava, large horns, immense wings.
 Shot by shot:
 0-6 s: setting A, a little boy shares an almost empty bowl with his little sister; close-up on Naël's fist clenching, yellow sparks between his fingers.
 6-15 s: setting B, Riyad puts his finger on a coastal road on the map; around the map, two empty crates where Kudo and Ulas used to sit; Chady looks at them, then crosses his arms; Riyad looks up, defiant smile.
@@ -243,12 +243,12 @@ Shot by shot:
 20-24 s: extreme close-up, his irises turn ember red, his pupils narrow into slits like a wild beast's, a red-orange aura full of embers surrounds him.
 24-31 s: the giant demon rises behind him, wings spread, the lava lights up the road; the first truck skids to a stop, soldiers take aim.
 31-39 s: Chady jumps from the bridge, takes a soldier down by grabbing his leg, throws a second one over his hip and disarms him with an arm lock.
-39-45 s: Abdé jumps from his vehicle and draws his saber; tense shot / reverse shot with Riyad.
+39-45 s: the Admiral steps out of the lead vehicle and draws her saber; tense shot / reverse shot with Riyad.
 Dialogue:
 7-10 s, RIYAD: 「海軍の輸送隊だ。今夜、奪う。」
 10-12 s, CHADY: 「クドもウラスもいないのにか。」
 12-15 s, RIYAD: 「盗むんじゃない。取り返すだけだ。」
-40-43 s, ABDÉ: 「止まれ、テロリストども。」
+40-43 s, THE ADMIRAL: 「止まれ、テロリストども。」
 43-45 s, RIYAD: 「黙れ。」
 No background music: only dialogue, sound effects and ambience. No blood. No text on screen.
 ```
@@ -259,25 +259,25 @@ Subtitles: "A Navy convoy. Tonight, we take it." / "Without Kudo or Ulas?" /
 ---
 
 ## Prompt 4 — The price (45 s) · action
-**References:** Abdé, Riyad, Naël, Elyes, Chady.
+**References:** the Admiral, Riyad, Naël, Elyes, Chady.
 **Music (Suno):** "epic dark anime orchestral, taiko drums, choir", then sudden silence at 28 s.
 
 ```
 Duration: 45 s. 16:9. Style: Japanese shōnen anime, spectacular fight turning tragic, night.
 Setting: coastal road at night, next to a five-storey apartment building with lit windows.
-Characters: ABDÉ — black suit, glasses, long white admiral coat, saber. RIYAD — heavily built, black beard, white t-shirt, navy blue jacket, red eyes, purple aura. The giant demon with black skin cracked with orange lava, horns, wings. NAËL — very curly black hair, small round glasses, beard, bare chest covered in bruises. ELYES — white and green outfit, green aura. CHADY — blue jiu-jitsu gi.
+Characters: THE ADMIRAL — tall woman, short silver hair, white uniform, long white admiral coat with gold epaulettes, curved saber. RIYAD — heavily built, black beard, white t-shirt, navy blue jacket, ember-red eyes, red-orange aura. The giant demon with black skin cracked with orange lava, horns, wings. NAËL — very curly black hair, small round glasses, beard, bare chest covered in bruises. ELYES — white and green outfit, green aura. CHADY — blue jiu-jitsu gi.
 Shot by shot:
-0-7 s: Abdé slashes the air, a white energy wave flies toward Riyad; the demon's arm blocks it, explosion of sparks and lava, the asphalt cracks, Abdé slides backward.
+0-7 s: the Admiral slashes the air, a white energy wave flies toward Riyad; the demon's arm blocks it, explosion of sparks and lava, the asphalt cracks, the Admiral slides backward.
 7-11 s: the last trucks turn around to flee; Naël takes off his glasses, yellow lightning crackles around him.
 11-17 s: burst of light and steam; he becomes a giant beast-like creature 16 meters tall, golden-brown fur, glowing golden veins, steam, keeping his curly hair and beard.
 17-22 s: the creature catches the last truck in two strides and lifts it with one hand.
 22-28 s: as it pivots, its arm hits the building's facade; the facade partly collapses in a huge cloud of dust.
 28-32 s: silence; residents run out covered in dust; extreme close-up on the creature's eyes widening.
-32-36 s: Riyad shouts up at it; Abdé disappears into the dust with one last look.
+32-36 s: Riyad shouts up at it; the Admiral disappears into the dust with one last look.
 36-45 s: Naël, back in human form, on his knees in the dust, looks at his hands; behind him, Elyes heals residents and Chady carries an unharmed child.
 Dialogue:
 32-34 s, RIYAD: 「ナエル！」
-34-36 s, ABDÉ: 「覚えておけ。」
+34-36 s, THE ADMIRAL: 「覚えておけ。」
 39-44 s, NAËL (broken voice): 「俺が…やったのか。」
 No blood. No text on screen.
 ```
