@@ -4,8 +4,9 @@ English version of `saison2-episode1-prompts-45s.md`. Short version of the episo
 **Kling 4.5 in 45-second clips**. It picks up at **Soleiman's meal with the family**. Clips 1 to
 3 (Soleiman underwater, the ascent, the quay) stay as in `season2-episode1-prompts-en.md`.
 
-- **6 prompts of 45 s** = 4 min 30. With clips 1 to 3 (28 s) and the title card (5 s):
-  **about 5 min**.
+- **6 prompts: five of 45 s and one of 30 s** = 4 min 15 (prompt 1 is 30 s because the bread
+  scene is already generated). With clips 1 to 3 (28 s), the bread scene (12 s) and the title
+  card (5 s): **about 5 min**.
 - **Balance:** about 2 minutes of action (the ambush, the titan, Soleiman vs Chady) and
   3 minutes of story. Every season 2 twist is kept: the poverty, Gita's death, Kudo leaving,
   the Double, the martyr, the price of the fights, Ulas's catchphrase, the Reserve and the text.
@@ -31,38 +32,36 @@ English version of `saison2-episode1-prompts-45s.md`. Short version of the episo
 
 ---
 
-## Prompt 1 — The morning after (45 s) · story
-**References:** Soleiman, the little girl, Kudo, Riyad, Chady, Naël, the President.
-**Music (Suno):** "soft melancholic piano, solo cello" until 30 s, then silence for the gag.
+## Prompt 1 — The pyre and the Double (30 s) · story
+**References:** Kudo, Riyad, Chady, Naël, the President.
+**Note:** the shared-bread scene at the family's home (Soleiman, "Why me?") is already
+generated. It goes right before this prompt, followed by the title card.
+**Music (Suno):** "solo cello, slow, grief, soft wind" until 17 s, then silence for the gag.
 
 ```
-Duration: 45 s. 16:9. Style: cinematic Japanese shōnen anime, high quality, clean line art.
-Setting: A) very poor small apartment near the harbor at dawn, peeling walls, almost empty table, empty shelves, a candle; B) wasteland behind an industrial warehouse at dawn, a wooden pyre; C) inside the warehouse in the morning, crates used as a table, an old CRT television switched on.
-Characters: SOLEIMAN — man with dark skin, short beard and goatee, black hair, black t-shirt, dirty long white admiral coat with gold epaulettes, no cap. THE LITTLE GIRL — about 8 years old, messy black hair, dirty face, oversized torn beige hoodie, ragged skirt. KUDO — tall slender man, black hair tied back with white streaks, long white coat with green patterns, glowing white-green eyes. RIYAD — heavily built, black beard, glasses, white t-shirt, navy blue jacket. CHADY — short curly black hair, goatee, blue jiu-jitsu gi. NAËL — very curly black hair, small round glasses, beard, bare chest covered in bruises. THE PRESIDENT — the man in the navy blue suit, greying hair, tied to a chair, gag pulled down. THE DOUBLE (on TV) — the same man in the navy blue suit, frozen smile, empty eyes.
+Duration: 30 s. 16:9. Style: cinematic Japanese shōnen anime, high quality, clean line art.
+Setting: A) wasteland behind an industrial warehouse at dawn, grey-blue sky, dry grass, a wooden pyre; B) inside the warehouse in the morning, crates used as a table, an old CRT television switched on.
+Characters: KUDO — tall slender man, black hair tied back with white streaks, long white coat with green patterns, glowing white-green eyes. RIYAD — heavily built, black beard, glasses, white t-shirt, navy blue jacket. CHADY — short curly black hair, goatee, blue jiu-jitsu gi. NAËL — very curly black hair, small round glasses, beard, bare chest covered in bruises. THE PRESIDENT — the man in the navy blue suit, greying hair, tied to a chair, gag pulled down. THE DOUBLE (on TV) — the same man in the navy blue suit, frozen smile, empty eyes.
 Shot by shot:
-0-6 s: setting A, the little girl breaks her only piece of bread in two and holds out half to Soleiman, sitting on a mattress.
-6-12 s: close-up on Soleiman, shaken; the electric light dies, a candle lights his face and the empty shelves.
-12-18 s: setting B, wide shot, Kudo alone in front of the pyre; on it, a body entirely covered by a black cloak with gold patterns, no face visible; a green glow bursts from his hand and the pyre catches fire.
-18-24 s: close-up on his hand closing over a pair of round gold-rimmed glasses.
-24-30 s: Riyad behind him, the two silhouettes backlit by the fire and the dawn.
-30-36 s: setting C, Chady and Naël eat in front of the TV; on screen, the Double gives a calm speech behind an official lectern; the two slowly turn their heads to the President tied up in the corner.
-36-41 s: close-up on the President, eyes wide; he leans too far and falls over with his chair.
-41-45 s: Riyad walks in at the back and passes without looking at him.
+0-6 s: setting A, wide shot, Kudo alone in front of the pyre; on it, a body entirely covered by a black cloak with gold patterns, no face visible; a green glow bursts from his hand and the pyre catches fire.
+6-11 s: close-up on his hand closing over a pair of round gold-rimmed glasses.
+11-17 s: Riyad walks up behind him and stops; the two silhouettes backlit by the fire and the dawn.
+17-23 s: setting B, Chady and Naël eat in front of the TV; on screen, the Double gives a calm speech behind an official lectern; the two slowly turn their heads to the President tied up in the corner.
+23-27 s: close-up on the President, eyes wide; he leans too far and falls over with his chair.
+27-30 s: Riyad walks in at the back and passes without looking at him.
 Dialogue:
-2-6 s, SOLEIMAN (weak voice): 「…なぜ、俺を。」
-7-11 s, THE LITTLE GIRL (soft voice): 「おなか、すいてるでしょ。」
-24-27 s, RIYAD (calm voice): 「誰だったんだ。」
-27-30 s, KUDO (low voice): 「…兄弟だ。」
-31-35 s, THE DOUBLE (artificial voice): 「国民の皆さん、すべては順調です。」
-36-39 s, THE PRESIDENT: 「…あれ、誰？」
-42-44 s, RIYAD: 「座ってろ。」
+11-14 s, RIYAD (calm voice): 「誰だったんだ。」
+14-17 s, KUDO (low voice): 「…兄弟だ。」
+17-21 s, THE DOUBLE (artificial voice): 「国民の皆さん、すべては順調です。」
+23-25 s, THE PRESIDENT: 「…あれ、誰？」
+28-30 s, RIYAD: 「座ってろ。」
 No blood. No text on screen.
 ```
-Subtitles: "…Why me?" / "You're hungry, aren't you?" / "Who was he?" / "…My brother." /
-"Dear citizens, everything is fine." / "…Who is that?" / "Stay seated."
+Subtitles: "Who was he?" / "…My brother." / "Dear citizens, everything is fine." /
+"…Who is that?" / "Stay seated."
 
-**TITLE CARD (CapCut, 5 s):** insert at 12 s, between the candle and the pyre: black
-background, 「義賊」 large, "THE RIGHTEOUS THIEVES" below.
+**TITLE CARD (CapCut, 5 s):** insert between the already-generated bread scene and this
+prompt: black background, 「義賊」 large, "THE RIGHTEOUS THIEVES" below.
 
 ---
 
@@ -218,15 +217,15 @@ don't have to believe me. But I know where the Reserve is."
 
 | Prompt | Sequence | Focus |
 |---|---|---|
-| 1 | The morning after: the family, the pyre, the Double | story |
+| 1 | The pyre and the Double (30 s) | story |
 | 2 | Kudo leaves and the Grand Master | story |
 | 3 | The plan and the ambush | story then action |
 | 4 | The price: the titan and the building | action |
 | 5 | The righteous thieves: the distribution, Ulas returns, 「面白い」 | story |
 | 6 | Soleiman and the text message | action then suspense |
 
-**Total:** 6 × 45 s = 4 min 30, plus clips 1 to 3 (28 s) and the title card (5 s):
-**about 5 min**.
+**Total:** 5 × 45 s + 30 s = 4 min 15, plus clips 1 to 3 (28 s), the already-generated bread
+scene (12 s) and the title card (5 s): **about 5 min**.
 
 **Cut from the long version:** the Double scene is down to 15 s, the Kudo-Elyes dialogue becomes
 a look, the poverty montage and the distribution are shorter. No twist is lost.

@@ -4,8 +4,9 @@ Version courte de l'épisode, pour **Kling 4.5 en clips de 45 secondes**. Elle r
 du **repas de Soleiman chez la famille**. Les clips 1 à 3 (Soleiman sous l'eau, la remontée, le
 quai) restent ceux de `saison2-episode1-prompts.md`.
 
-- **6 prompts de 45 s** = 4 min 30. Avec les clips 1 à 3 (28 s) et le carton titre (5 s) :
-  **environ 5 min**.
+- **6 prompts : cinq de 45 s et un de 30 s** = 4 min 15 (le prompt 1 fait 30 s car la scène du
+  pain est déjà générée). Avec les clips 1 à 3 (28 s), la scène du pain (12 s) et le carton
+  titre (5 s) : **environ 5 min**.
 - **Équilibre :** environ 2 minutes d'action (l'embuscade, le titan, Soleiman contre Chady)
   et 3 minutes d'histoire. Tous les rebondissements de la saison 2 sont gardés : la misère, la
   mort de Gita, le départ de Kudo, le Double, le martyr, le prix des combats, le tic d'Ulas, la
@@ -34,38 +35,36 @@ quai) restent ceux de `saison2-episode1-prompts.md`.
 
 ---
 
-## Prompt 1 — Le matin d'après (45 s) · histoire
-**Références :** Soleiman, la petite fille, Kudo, Riyad, Chady, Naël, le Président.
-**Musique (Suno) :** « soft melancholic piano, solo cello » jusqu'à 30 s, puis silence pour le gag.
+## Prompt 1 — Le bûcher et le Double (30 s) · histoire
+**Références :** Kudo, Riyad, Chady, Naël, le Président.
+**Note :** la scène du pain partagé chez la famille (Soleiman, « Pourquoi moi ? ») est déjà
+générée. Elle se place juste avant ce prompt, suivie du carton titre.
+**Musique (Suno) :** « solo cello, slow, grief, soft wind » jusqu'à 17 s, puis silence pour le gag.
 
 ```
-Durée : 45 s. Format 16:9. Style : animé japonais shōnen cinématographique, haute qualité, traits nets.
-Décor : A) petit appartement très pauvre près du port à l'aube, murs écaillés, table presque vide, étagères vides, une bougie ; B) terrain vague derrière un hangar industriel à l'aube, un bûcher de bois ; C) intérieur du hangar le matin, caisses en guise de table, un vieux téléviseur cathodique allumé.
-Personnages : SOLEIMAN — homme à la peau mate, barbe courte et bouc, cheveux noirs, t-shirt noir, long manteau blanc d'amiral à épaulettes dorées sali, sans casquette. LA PETITE FILLE — environ 8 ans, cheveux noirs en bataille, visage sali, sweat à capuche beige trop grand et déchiré, jupe en lambeaux. KUDO — homme grand et élancé, cheveux noirs en catogan avec mèches blanches, long manteau blanc à motifs verts, yeux blanc-vert lumineux. RIYAD — carrure massive, barbe noire, lunettes, t-shirt blanc, veste bleu marine. CHADY — cheveux noirs courts et bouclés, barbiche, kimono de jiu-jitsu bleu. NAËL — cheveux noirs très bouclés, petites lunettes rondes, barbe, torse nu couvert de bleus. LE PRÉSIDENT — l'homme en costume bleu marine, cheveux grisonnants, ligoté sur une chaise, bâillon baissé. LE DOUBLE (à la télé) — le même homme en costume bleu marine, sourire figé, regard vide.
+Durée : 30 s. Format 16:9. Style : animé japonais shōnen cinématographique, haute qualité, traits nets.
+Décor : A) terrain vague derrière un hangar industriel à l'aube, ciel gris-bleu, herbes sèches, un bûcher de bois ; B) intérieur du hangar le matin, caisses en guise de table, un vieux téléviseur cathodique allumé.
+Personnages : KUDO — homme grand et élancé, cheveux noirs en catogan avec mèches blanches, long manteau blanc à motifs verts, yeux blanc-vert lumineux. RIYAD — carrure massive, barbe noire, lunettes, t-shirt blanc, veste bleu marine. CHADY — cheveux noirs courts et bouclés, barbiche, kimono de jiu-jitsu bleu. NAËL — cheveux noirs très bouclés, petites lunettes rondes, barbe, torse nu couvert de bleus. LE PRÉSIDENT — l'homme en costume bleu marine, cheveux grisonnants, ligoté sur une chaise, bâillon baissé. LE DOUBLE (à la télé) — le même homme en costume bleu marine, sourire figé, regard vide.
 Plan par plan :
-0-6 s : décor A, la petite fille casse son unique morceau de pain en deux et tend la moitié à Soleiman, assis sur un matelas.
-6-12 s : gros plan sur Soleiman, bouleversé ; la lumière électrique s'éteint, une bougie éclaire son visage et les étagères vides.
-12-18 s : décor B, plan large, Kudo seul devant le bûcher ; dessus, un corps entièrement recouvert d'une cape noire à motifs dorés, aucun visage visible ; une lueur verte jaillit de sa main et le bûcher s'embrase.
-18-24 s : gros plan sur sa main qui se referme sur une paire de lunettes rondes cerclées d'or.
-24-30 s : Riyad derrière lui, les deux silhouettes à contre-jour devant le feu et l'aube.
-30-36 s : décor C, Chady et Naël mangent devant la télé ; à l'écran, le Double fait un discours calme derrière un pupitre officiel ; les deux tournent lentement la tête vers le Président ligoté dans le coin.
-36-41 s : gros plan sur le Président, yeux écarquillés ; il se penche trop et tombe avec sa chaise.
-41-45 s : Riyad entre au fond et passe sans le regarder.
+0-6 s : décor A, plan large, Kudo seul devant le bûcher ; dessus, un corps entièrement recouvert d'une cape noire à motifs dorés, aucun visage visible ; une lueur verte jaillit de sa main et le bûcher s'embrase.
+6-11 s : gros plan sur sa main qui se referme sur une paire de lunettes rondes cerclées d'or.
+11-17 s : Riyad arrive derrière lui et s'arrête ; les deux silhouettes à contre-jour devant le feu et l'aube.
+17-23 s : décor B, Chady et Naël mangent devant la télé ; à l'écran, le Double fait un discours calme derrière un pupitre officiel ; les deux tournent lentement la tête vers le Président ligoté dans le coin.
+23-27 s : gros plan sur le Président, yeux écarquillés ; il se penche trop et tombe avec sa chaise.
+27-30 s : Riyad entre au fond et passe sans le regarder.
 Dialogue :
-2-6 s, SOLEIMAN (voix faible) : 「…なぜ、俺を。」
-7-11 s, LA PETITE FILLE (voix douce) : 「おなか、すいてるでしょ。」
-24-27 s, RIYAD (voix calme) : 「誰だったんだ。」
-27-30 s, KUDO (voix basse) : 「…兄弟だ。」
-31-35 s, LE DOUBLE (voix artificielle) : 「国民の皆さん、すべては順調です。」
-36-39 s, LE PRÉSIDENT : 「…あれ、誰？」
-42-44 s, RIYAD : 「座ってろ。」
+11-14 s, RIYAD (voix calme) : 「誰だったんだ。」
+14-17 s, KUDO (voix basse) : 「…兄弟だ。」
+17-21 s, LE DOUBLE (voix artificielle) : 「国民の皆さん、すべては順調です。」
+23-25 s, LE PRÉSIDENT : 「…あれ、誰？」
+28-30 s, RIYAD : 「座ってろ。」
 Aucun sang. Aucun texte à l'écran.
 ```
-Sous-titres : « …Pourquoi moi ? » / « T'as faim, non ? » / « C'était qui ? » / « …Mon frère. » /
-« Chers concitoyens, tout va bien. » / « …C'est qui, lui ? » / « Reste assis. »
+Sous-titres : « C'était qui ? » / « …Mon frère. » / « Chers concitoyens, tout va bien. » /
+« …C'est qui, lui ? » / « Reste assis. »
 
-**CARTON TITRE (CapCut, 5 s) :** à placer à 12 s, entre la bougie et le bûcher : fond noir,
-「義賊」 en grand, « LES VOLEURS JUSTES » en dessous.
+**CARTON TITRE (CapCut, 5 s) :** à placer entre la scène du pain déjà générée et ce prompt :
+fond noir, 「義賊」 en grand, « LES VOLEURS JUSTES » en dessous.
 
 ---
 
@@ -223,15 +222,15 @@ Sous-titres : « C'est le chien d'Augustin ! Il a le même tic que Gita ! » / �
 
 | Prompt | Séquence | Dominante |
 |---|---|---|
-| 1 | Le matin d'après : la famille, le bûcher, le Double | histoire |
+| 1 | Le bûcher et le Double (30 s) | histoire |
 | 2 | Le départ de Kudo et le Grand Maître | histoire |
 | 3 | Le plan et l'embuscade | histoire puis action |
 | 4 | Le prix : le titan et l'immeuble | action |
 | 5 | Les voleurs justes : la distribution, le retour d'Ulas, 「面白い」 | histoire |
 | 6 | Soleiman et le SMS | action puis suspense |
 
-**Total :** 6 × 45 s = 4 min 30, plus les clips 1 à 3 (28 s) et le carton titre (5 s) :
-**environ 5 min**.
+**Total :** 5 × 45 s + 30 s = 4 min 15, plus les clips 1 à 3 (28 s), la scène du pain déjà
+générée (12 s) et le carton titre (5 s) : **environ 5 min**.
 
 **Coupé par rapport à la version longue :** la scène du Double est réduite à 15 s, le dialogue
 Kudo-Elyes devient un regard, le montage de la misère et la distribution sont raccourcis.
