@@ -4,7 +4,7 @@ English version of `saison2-episode1-prompts-45s.md`. Short version of the episo
 **Kling 4.5 in 45-second clips**. It picks up at **Soleiman's meal with the family**. Clips 1 to
 3 (Soleiman underwater, the ascent, the quay) stay as in `season2-episode1-prompts-en.md`.
 
-- **6 prompts: five of 45 s and one of 30 s** = 4 min 15 (prompt 1 is 30 s because the bread
+- **7 prompts: five of 45 s, one of 30 s and one of 25 s** = 4 min 40 (prompt 1 is 30 s because the bread
   scene is already generated). With clips 1 to 3 (28 s), the bread scene (12 s) and the title
   card (5 s): **about 5 min 25**.
 - **Balance:** about 2 minutes of action (the ambush, the titan, Soleiman vs Chady) and
@@ -256,7 +256,7 @@ don't have to believe me. But I know where the Reserve is."
 | 6 | Soleiman and the text message | action then suspense |
 
 **Total:** 5 × 45 s + 30 s + 25 s (prompt 1b) = 4 min 40, plus clips 1 to 3 (28 s), the already-generated bread
-scene (12 s) and the title card (5 s): **about 5 min**.
+scene (12 s) and the title card (5 s): **about 5 min 25**.
 
 **Cut from the long version:** the Double scene is down to 15 s, the Kudo-Elyes dialogue becomes
 a look, the poverty montage and the distribution are shorter. No twist is lost.

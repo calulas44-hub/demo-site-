@@ -4,7 +4,7 @@ Version courte de l'épisode, pour **Kling 4.5 en clips de 45 secondes**. Elle r
 du **repas de Soleiman chez la famille**. Les clips 1 à 3 (Soleiman sous l'eau, la remontée, le
 quai) restent ceux de `saison2-episode1-prompts.md`.
 
-- **6 prompts : cinq de 45 s et un de 30 s** = 4 min 15 (le prompt 1 fait 30 s car la scène du
+- **7 prompts : cinq de 45 s, un de 30 s et un de 25 s** = 4 min 40 (le prompt 1 fait 30 s car la scène du
   pain est déjà générée). Avec les clips 1 à 3 (28 s), la scène du pain (12 s) et le carton
   titre (5 s) : **environ 5 min 25**.
 - **Équilibre :** environ 2 minutes d'action (l'embuscade, le titan, Soleiman contre Chady)
@@ -261,7 +261,7 @@ Sous-titres : « C'est le chien d'Augustin ! Il a le même tic que Gita ! » / �
 | 6 | Soleiman et le SMS | action puis suspense |
 
 **Total :** 5 × 45 s + 30 s + 25 s (prompt 1 bis) = 4 min 40, plus les clips 1 à 3 (28 s), la scène du pain déjà
-générée (12 s) et le carton titre (5 s) : **environ 5 min**.
+générée (12 s) et le carton titre (5 s) : **environ 5 min 25**.
 
 **Coupé par rapport à la version longue :** la scène du Double est réduite à 15 s, le dialogue
 Kudo-Elyes devient un regard, le montage de la misère et la distribution sont raccourcis.
