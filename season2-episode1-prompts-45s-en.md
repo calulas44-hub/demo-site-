@@ -466,7 +466,7 @@ Admiral at the moment of impact.
 
 ---
 
-## Prompt 4c — The horn, the Prism and the Doctor (30 s) · story
+## Prompt 4c — The horn, the Prism and the shot (30 s) · story then action
 **Start frame (Kling, first image):** Chady and Riyad in the open truck, the case between them,
 Riyad with his horn and red eye.
 **Reference image:** the character sheet (Chady on the left, Riyad on the right).
@@ -475,25 +475,28 @@ Riyad with his horn and red eye.
 The attached images are only references for the characters' faces and appearance. They must not appear as they are in the video: do not reuse them as a shot, a background or a still frame. No background music: only dialogue, sound effects and ambient sound.
 Start frame: Chady and Riyad at the back of the open truck, the steel case between them. Reference image: character sheet; CHADY is the character on the far left, RIYAD the character on the far right.
 Duration: 30 s. Format 16:9. Style: cinematic shōnen Japanese anime, night, blue moonlight, then red and golden glows, muted tension.
-Setting: A) back of an open armored truck at night, wooden crates, metal floor, view of the coastal road and the sea; B) underground laboratory in half-light, metal tables, jars of green liquid, a lit screen.
-Characters: CHADY — the character on the left of the sheet; torn blue jiu-jitsu gi, sweat on his brow. RIYAD — the character on the right of the sheet; a curved black horn on the left side of his forehead, one glowing ember-red eye, a scar on his cheek, torn white t-shirt, navy-blue jacket in shreds. THE DOCTOR — thin elderly man in a white lab coat, face half in shadow, small round glasses reflecting the light, black gloves. THE PRISM — fist-sized translucent black crystal with twelve faces, veins of light inside, resting in the case.
+Setting: A) back of an open armored truck at night, wooden crates, metal floor, view of the coastal road and the sea, a five-storey apartment building overlooking the road; B) underground laboratory in half-light, metal tables, jars of green liquid, a lit screen; C) roof of the building at night, antennas, wind; behind the building, a hill.
+Characters: CHADY — the character on the left of the sheet; torn blue jiu-jitsu gi, sweat on his brow. RIYAD — the character on the right of the sheet; a curved black horn on the left side of his forehead, one glowing ember-red eye, a scar on his cheek, torn white t-shirt, navy-blue jacket in shreds. THE DOCTOR — thin elderly man in a white lab coat, face half in shadow, small round glasses reflecting the light, black gloves. ULAS — athletic young man, short hair, white jacket with the hood up, glowing purple veins on his neck, violet eyes. ULAS'S ARMY — hundreds of shirtless soldiers, black trousers, armed with sabres, machetes and spears. THE SNIPER — one of Ulas's shirtless soldiers, black trousers, lying prone with a long black sniper rifle. THE PRISM — fist-sized translucent black crystal with twelve faces, veins of light inside, resting in the case.
 Shot by shot:
 0-4 s: start frame; Chady stares at Riyad without a word, worried; Riyad, hand resting on the case, catches his breath.
 4-8 s: Riyad notices his look, raises a hand to his forehead and touches the horn; he closes his eyes and clenches his teeth to make it disappear; the horn stays, his red eye pulses.
 8-12 s: Riyad jumps down from the truck and looks at the road, his back to Chady; behind him, Chady opens the case a crack.
 12-16 s: close-up on the Prism: its veins of light turn from gold to blood red and pulse in time with Riyad's eye; outside, Riyad's horn lights up, he puts a hand to his chest.
 16-18 s: Chady snaps the case shut, sweating; the red glow disappears.
-18-23 s: setting B, the Doctor in front of a screen showing a map of the coast; a red dot blinks on the road; he smiles, his glasses reflecting the red dot.
-23-27 s: setting A, a huge rumble shakes the truck, the crates slide; Riyad and Chady spin around.
-27-30 s: in the distance, behind the buildings, a gigantic silhouette rises in golden steam shot through with lightning.
+18-21 s: setting B, the Doctor in front of a screen showing a map of the coast; a red dot blinks on the road; he smiles, his glasses reflecting the red dot, and raises a phone to his ear.
+21-24 s: setting C, on the roof of the building, Ulas stands with his hood up, purple veins glowing on his neck; at his feet, the shirtless sniper aims through the scope; Ulas slowly lowers his hand to give the signal.
+24-26 s: muzzle flash; slow motion: the bullet streaks through the night leaving a violet trail.
+26-28 s: setting A, Chady, standing at the back of the truck holding the case, is shot clean through the chest; the impact throws him forward, the case falls to the floor, a dark stain spreads across his blue gi; he collapses.
+28-30 s: Riyad spins around, his red eye blazing, and looks up at the roof of the building: a small figure in a white hood turns away; behind the building, on the crest of the hill, hundreds of shirtless soldiers armed with sabres, machetes and spears stand in tight ranks by torchlight, Ulas's army seen from afar.
 Dialogue:
 4-7 s, CHADY (low voice): 「…リヤド。お前、角が…」
 8-10 s, RIYAD (doubled, deep voice): 「…消えねえ。」
-20-23 s, THE DOCTOR (soft voice): 「面白い。」
-28-30 s, RIYAD: 「…ナエル？」
+19-21 s, THE DOCTOR (soft voice, on the phone): 「ウラス。今だ。」
+22-24 s, ULAS (cold voice): 「…撃て。」
+28-30 s, RIYAD (screaming): 「チャディ！」
 No on-screen text.
 ```
-Subtitles: "…Riyad. Your horn…" / "…It won't go away." / "Interesting." / "…Naël?"
+Subtitles: "…Riyad. Your horn…" / "…It won't go away." / "Ulas. Now." / "…Fire." / "CHADY!"
 
 ---
 
@@ -506,14 +509,14 @@ Duration: 45 s. 16:9. Style: Japanese shōnen anime, spectacular fight turning t
 Setting: coastal road at night, next to a five-storey apartment building with lit windows.
 Characters: RIYAD — heavily built, black beard, white t-shirt, navy blue jacket, ember-red eyes, red-orange aura. NAËL — very curly black hair, small round glasses, beard, bare chest covered in bruises. ELYES — white and green outfit, green aura. CHADY — blue jiu-jitsu gi.
 Shot by shot:
-0-7 s: Riyad, the steel case in hand, and Chady walk away from the convoy; behind them, the last trucks start up and speed off to flee.
-7-11 s: the last trucks turn around to flee; Naël takes off his glasses, yellow lightning crackles around him.
+0-7 s: Riyad on his knees on the road, Chady unconscious in his arms, the case beside them; Naël runs up, sees Chady and freezes; the last trucks start up and speed off to flee.
+7-11 s: the last trucks turn around to flee; Naël, mad with rage, takes off his glasses, yellow lightning crackles around him.
 11-17 s: burst of light and steam; he becomes a giant beast-like creature 16 meters tall, golden-brown fur, glowing golden veins, steam, keeping his curly hair and beard.
 17-22 s: the creature catches the last truck in two strides and lifts it with one hand.
 22-28 s: as it pivots, its arm hits the building's facade; the facade partly collapses in a huge cloud of dust.
 28-32 s: silence; residents run out covered in dust; extreme close-up on the creature's eyes widening.
-32-36 s: Riyad shouts up at it, the case held tight against him; Chady stands frozen.
-36-45 s: Naël, back in human form, on his knees in the dust, looks at his hands; behind him, Elyes heals residents and Chady carries an unharmed child.
+32-36 s: Riyad shouts up at it, Chady still in his arms.
+36-45 s: Naël, back in human form, on his knees in the dust, looks at his hands; behind him, Elyes, hands wrapped in a green aura, heals the chest of Chady lying on the asphalt; Chady breathes weakly.
 Dialogue:
 32-34 s, RIYAD: 「ナエル！」
 39-44 s, NAËL (broken voice): 「俺が…やったのか。」
@@ -599,7 +602,7 @@ don't have to believe me. But I know where the Reserve is."
 | 3 | The hangar with the children, then the convoy ambush | story then action |
 | 4 | Riyad vs the Admiral: the demon, then the hybrid form | action |
 | 4b | The Admiral's end and the Prism | action then story |
-| 4c | The horn, the Prism and the Doctor (30 s) | story |
+| 4c | The horn, the Prism, the shot at Chady and Ulas's army (30 s) | story then action |
 | 4d | The price: the titan and the building | action |
 | 5 | The righteous thieves: the distribution, Ulas returns, 「面白い」 | story |
 | 6 | Soleiman and the text message | action then suspense |

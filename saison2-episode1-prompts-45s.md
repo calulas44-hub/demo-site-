@@ -469,7 +469,7 @@ l'Amirale au moment de l'impact.
 
 ---
 
-## Prompt 4 ter — La corne, le Prisme et le Docteur (30 s) · histoire
+## Prompt 4 ter — La corne, le Prisme et le tir (30 s) · histoire puis action
 **Image de départ (Kling, première image) :** Chady et Riyad dans le camion ouvert, la mallette
 entre eux, Riyad avec sa corne et son œil rouge.
 **Image de référence :** la planche de personnages (Chady à gauche, Riyad à droite).
@@ -478,25 +478,29 @@ entre eux, Riyad avec sa corne et son œil rouge.
 Les images jointes servent uniquement de référence pour le visage et l'apparence des personnages. Elles ne doivent pas apparaître telles quelles dans la vidéo : ne pas les reprendre comme plan, comme décor ou comme image fixe. Aucune musique de fond : uniquement les dialogues, les bruitages et le son d'ambiance.
 Image de départ : Chady et Riyad à l'arrière du camion ouvert, la mallette d'acier entre eux. Image de référence : planche de personnages ; CHADY est le personnage tout à gauche, RIYAD le personnage tout à droite.
 Durée : 30 s. Format 16:9. Style : animé japonais shōnen cinématographique, nuit, lumière bleue de la lune, puis lueurs rouges et dorées, tension sourde.
-Décor : A) arrière d'un camion blindé ouvert la nuit, caisses en bois, plancher en métal, vue sur la route côtière et la mer ; B) laboratoire souterrain dans la pénombre, tables métalliques, bocaux de liquide vert, un écran allumé.
-Personnages : CHADY — le personnage de gauche de la planche ; kimono de jiu-jitsu bleu déchiré, sueur sur le front. RIYAD — le personnage de droite de la planche ; une corne noire recourbée sur le côté gauche du front, un œil rouge braise lumineux, une cicatrice sur la joue, t-shirt blanc déchiré, veste bleu marine en lambeaux. LE DOCTEUR — homme mince et âgé en blouse blanche, visage à moitié dans l'ombre, petites lunettes rondes qui reflètent la lumière, gants noirs. LE PRISME — cristal noir translucide à douze faces, de la taille d'un poing, veines de lumière intérieures, posé dans la mallette.
+Décor : A) arrière d'un camion blindé ouvert la nuit, caisses en bois, plancher en métal, vue sur la route côtière et la mer, un immeuble d'habitation de cinq étages qui domine la route ; B) laboratoire souterrain dans la pénombre, tables métalliques, bocaux de liquide vert, un écran allumé ; C) toit de l'immeuble la nuit, antennes, vent ; derrière l'immeuble, une colline.
+Personnages : CHADY — le personnage de gauche de la planche ; kimono de jiu-jitsu bleu déchiré, sueur sur le front. RIYAD — le personnage de droite de la planche ; une corne noire recourbée sur le côté gauche du front, un œil rouge braise lumineux, une cicatrice sur la joue, t-shirt blanc déchiré, veste bleu marine en lambeaux. LE DOCTEUR — homme mince et âgé en blouse blanche, visage à moitié dans l'ombre, petites lunettes rondes qui reflètent la lumière, gants noirs. ULAS — jeune homme athlétique, cheveux courts, veste blanche à capuche relevée, veines lumineuses violettes dans le cou, yeux violets. L'ARMÉE D'ULAS — des centaines de soldats torse nu, pantalons noirs, armés de sabres, de machettes et de lances. LE TIREUR — soldat d'Ulas torse nu, pantalon noir, allongé avec un long fusil de précision noir. LE PRISME — cristal noir translucide à douze faces, de la taille d'un poing, veines de lumière intérieures, posé dans la mallette.
 Plan par plan :
 0-4 s : image de départ ; Chady fixe Riyad sans rien dire, inquiet ; Riyad, la main posée sur la mallette, reprend son souffle.
 4-8 s : Riyad remarque son regard, porte la main à son front et touche la corne ; il ferme les yeux et serre les dents pour la faire disparaître ; la corne reste, son œil rouge pulse.
 8-12 s : Riyad saute du camion et regarde la route, dos à Chady ; derrière lui, Chady entrouvre la mallette.
 12-16 s : gros plan sur le Prisme : ses veines de lumière passent du doré au rouge sang et pulsent au même rythme que l'œil de Riyad ; dehors, la corne de Riyad s'illumine, il porte la main à sa poitrine.
 16-18 s : Chady referme la mallette d'un coup sec, en sueur ; la lueur rouge disparaît.
-18-23 s : décor B, le Docteur devant un écran qui affiche une carte de la côte ; un point rouge clignote sur la route ; il sourit, ses lunettes reflètent le point rouge.
-23-27 s : décor A, un grondement énorme fait trembler le camion, les caisses glissent ; Riyad et Chady se retournent d'un coup.
-27-30 s : au loin, derrière les immeubles, une silhouette gigantesque se dresse dans une vapeur dorée traversée d'éclairs.
+18-21 s : décor B, le Docteur devant un écran qui affiche une carte de la côte ; un point rouge clignote sur la route ; il sourit, ses lunettes reflètent le point rouge, et il porte un téléphone à son oreille.
+21-24 s : décor C, sur le toit de l'immeuble, Ulas debout, capuche relevée, les veines violettes allumées dans le cou ; à ses pieds, le tireur torse nu vise dans la lunette ; Ulas abaisse lentement la main pour donner le signal.
+24-26 s : éclair à la bouche du canon ; ralenti : la balle file à travers la nuit en laissant une traînée violette.
+26-28 s : décor A, Chady, debout à l'arrière du camion, la mallette dans les bras, est transpercé de part en part à la poitrine ; le choc le projette en avant, la mallette tombe sur le plancher, une tache sombre s'étend sur son kimono bleu ; il s'effondre.
+28-30 s : Riyad se retourne d'un coup, l'œil rouge flamboyant, et lève les yeux vers le toit de l'immeuble : une petite silhouette à capuche blanche se détourne ; derrière l'immeuble, sur la crête de la colline, des centaines de soldats torse nu armés de sabres, de machettes et de lances se dressent en rangs serrés à la lueur des torches, l'armée d'Ulas vue de loin.
 Dialogue :
 4-7 s, CHADY (voix basse) : 「…リヤド。お前、角が…」
 8-10 s, RIYAD (voix dédoublée, grave) : 「…消えねえ。」
-20-23 s, LE DOCTEUR (voix douce) : 「面白い。」
-28-30 s, RIYAD : 「…ナエル？」
+19-21 s, LE DOCTEUR (voix douce, au téléphone) : 「ウラス。今だ。」
+22-24 s, ULAS (voix froide) : 「…撃て。」
+28-30 s, RIYAD (hurle) : 「チャディ！」
 Aucun texte à l'écran.
 ```
-Sous-titres : « …Riyad. Ta corne… » / « …Elle part pas. » / « Intéressant. » / « …Naël ? »
+Sous-titres : « …Riyad. Ta corne… » / « …Elle part pas. » / « Ulas. Maintenant. » / « …Tire. » /
+« CHADY ! »
 
 ---
 
@@ -509,14 +513,14 @@ Durée : 45 s. Format 16:9. Style : animé japonais shōnen, combat spectaculair
 Décor : route côtière la nuit, à côté d'un immeuble d'habitation de cinq étages aux fenêtres allumées.
 Personnages : RIYAD — carrure massive, barbe noire, t-shirt blanc, veste bleu marine, yeux rouge braise, aura rouge orangé. NAËL — cheveux noirs très bouclés, petites lunettes rondes, barbe, torse nu couvert de bleus. ELYES — tenue blanche et verte, aura verte. CHADY — kimono de jiu-jitsu bleu.
 Plan par plan :
-0-7 s : Riyad, la mallette d'acier à la main, et Chady s'éloignent du convoi ; derrière eux, les derniers camions démarrent en trombe pour fuir.
-7-11 s : les derniers camions font demi-tour pour fuir ; Naël retire ses lunettes, des éclairs jaunes crépitent autour de lui.
+0-7 s : Riyad à genoux sur la route, Chady inconscient dans ses bras, la mallette à côté d'eux ; Naël arrive en courant, voit Chady et se fige ; les derniers camions démarrent en trombe pour fuir.
+7-11 s : les derniers camions font demi-tour pour fuir ; Naël, fou de rage, retire ses lunettes, des éclairs jaunes crépitent autour de lui.
 11-17 s : explosion de lumière et de vapeur ; il devient une créature bestiale géante de 16 mètres, fourrure brun doré, veines dorées lumineuses, vapeur, il garde ses cheveux bouclés et sa barbe.
 17-22 s : la créature rattrape le dernier camion en deux enjambées et le soulève d'une main.
 22-28 s : en pivotant, son bras heurte la façade de l'immeuble ; la façade s'effondre en partie dans un énorme nuage de poussière.
 28-32 s : silence ; des habitants sortent en courant, couverts de poussière ; très gros plan sur les yeux de la créature qui s'écarquillent.
-32-36 s : Riyad crie vers elle, la mallette serrée contre lui ; Chady reste figé.
-36-45 s : Naël, redevenu humain, à genoux dans la poussière, regarde ses mains ; derrière lui, Elyes soigne des habitants et Chady porte un enfant indemne.
+32-36 s : Riyad crie vers elle, Chady toujours dans ses bras.
+36-45 s : Naël, redevenu humain, à genoux dans la poussière, regarde ses mains ; derrière lui, Elyes, les mains entourées d'une aura verte, soigne la poitrine de Chady allongé sur l'asphalte ; Chady respire faiblement.
 Dialogue :
 32-34 s, RIYAD : 「ナエル！」
 39-44 s, NAËL (voix brisée) : 「俺が…やったのか。」
@@ -603,7 +607,7 @@ Sous-titres : « C'est le chien d'Augustin ! Il a le même tic que Gita ! » / �
 | 3 | Le hangar avec les enfants, puis l'embuscade du convoi | histoire puis action |
 | 4 | Riyad contre l'Amirale : le démon, puis la forme hybride | action |
 | 4 bis | La fin de l'Amirale et le Prisme | action puis histoire |
-| 4 ter | La corne, le Prisme et le Docteur (30 s) | histoire |
+| 4 ter | La corne, le Prisme, le tir sur Chady et l'armée d'Ulas (30 s) | histoire puis action |
 | 4 quater | Le prix : le titan et l'immeuble | action |
 | 5 | Les voleurs justes : la distribution, le retour d'Ulas, 「面白い」 | histoire |
 | 6 | Soleiman et le SMS | action puis suspense |
