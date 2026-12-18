@@ -4,9 +4,10 @@ Version courte de l'épisode, pour **Kling 4.5 en clips de 45 secondes**. Elle r
 du **repas de Soleiman chez la famille**. Les clips 1 à 3 (Soleiman sous l'eau, la remontée, le
 quai) restent ceux de `saison2-episode1-prompts.md`.
 
-- **20 prompts : huit de 45 s, un de 27 s, un de 18 s, quatre de 30 s, un de 40 s, deux de 25 s, un de 20 s et trois de 8 s** = 10 min 59 (le prompt 1 fait 30 s car la scène du
-  pain est déjà générée). Avec les clips 1 à 3 (28 s), la scène du pain (12 s) et le carton
-  titre (5 s) : **environ 11 min 44**.
+- **Épisode 1 : 19 prompts : six de 45 s, quatre de 30 s, un de 40 s, un de 27 s, deux de 25 s, un de 20 s,
+  un de 18 s et trois de 8 s** = 9 min 29. Avec les clips 1 à 3 (28 s), la scène du pain (12 s) et le
+  carton titre (5 s) : **environ 10 min 14**, plus le générique. Les prompts 4 quinquies, 5 et 6 sont
+  mis de côté pour l'épisode 2.
 - **Équilibre :** environ 2 minutes d'action (l'embuscade, le titan, Soleiman contre Chady)
   et 3 minutes d'histoire. Tous les rebondissements de la saison 2 sont gardés : la misère, la
   mort de Gita, le départ de Kudo, le Double, le martyr, le prix des combats, le tic d'Ulas, la
@@ -634,6 +635,52 @@ donnés. » / « Comme promis, tu reverras ta sœur. »
 
 ---
 
+## Prompt FIN — Soleiman et Elyes, même camp (45 s) · action puis histoire
+**Placement :** juste après la réunion. Dernière scène de l'épisode 1, suivie du générique.
+**Image 1 (référence) :** la planche Elyes, les deux garçons, Naël, Riyad (Elyes tout à gauche).
+**Image 2 (référence) :** l'image validée de Soleiman (manteau blanc d'amiral, casquette à ancre).
+
+```
+Les images jointes servent uniquement de référence pour le visage et l'apparence des personnages. Elles ne doivent pas apparaître telles quelles dans la vidéo : ne pas les reprendre comme plan, comme décor ou comme image fixe. Aucune musique de fond : uniquement les dialogues, les bruitages et le son d'ambiance.
+Image 1 : planche de personnages ; ELYES est le personnage tout à gauche (cheveux noirs bouclés, casquette noire, survêtement noir à bandes vert foncé, aura verte). Image 2 : SOLEIMAN (peau foncée, barbe et bouc, t-shirt noir, long manteau blanc d'amiral à épaulettes dorées, casquette à ancre).
+Durée : 45 s. Format 16:9. Style : animé japonais shōnen cinématographique, nuit, phares blancs des camions contre la lumière chaude du hangar, combat nerveux puis calme solennel.
+Décor : devant le hangar la nuit, grande porte métallique entrouverte d'où sort une lumière jaune, cour en béton, conteneurs empilés, deux camions blindés blancs qui arrivent phares allumés.
+Personnages : SOLEIMAN — le personnage de l'image 2 ; une lourde chaîne de navire enroulée autour de l'avant-bras droit. ELYES — le personnage tout à gauche de l'image 1 ; ses mains s'entourent d'une aura verte. LES SOLDATS DU GOUVERNEMENT — une quinzaine d'hommes en uniforme blanc, casques blancs, fusils et matraques.
+Plan par plan :
+0-4 s : deux camions blindés blancs freinent devant le hangar ; les soldats en blanc sautent à terre et avancent en ligne vers la porte, fusils levés.
+4-7 s : dans l'encadrement de la porte, Elyes se tient seul, les mains entourées d'une aura verte, prêt à défendre l'entrée.
+7-10 s : un bruit métallique : du haut d'une pile de conteneurs, une silhouette en long manteau blanc saute et atterrit entre les soldats et le hangar ; le manteau retombe lentement autour de lui.
+10-13 s : gros plan sur Soleiman qui relève la tête sous sa casquette à ancre ; il déroule la chaîne de navire enroulée sur son avant-bras.
+13-17 s : il fait tournoyer la chaîne et balaie la première ligne : quatre soldats sont fauchés aux jambes, les fusils volent.
+17-21 s : un soldat charge avec sa matraque ; Soleiman l'esquive, l'attrape par le col et le projette contre la portière d'un camion, qui se cabosse.
+21-25 s : trois soldats l'encerclent ; il enroule la chaîne autour de deux d'entre eux d'un seul geste et les cogne l'un contre l'autre ; le troisième recule, lâche son fusil et s'enfuit avec les autres vers les camions.
+25-29 s : les camions repartent en marche arrière dans un crissement de pneus ; Soleiman enroule calmement la chaîne autour de son bras, le souffle court.
+29-33 s : Elyes s'avance lentement vers lui, l'aura verte s'éteint autour de ses mains ; ils se font face sous la lumière jaune qui sort du hangar.
+33-37 s : Soleiman ôte sa casquette et la serre dans sa main ; il parle d'une voix grave.
+37-41 s : gros plan sur leurs mains : Soleiman tend la main, Elyes la serre fermement.
+41-45 s : plan large qui recule : les deux hommes côte à côte devant la porte du hangar, la ville éteinte derrière eux ; fondu au noir.
+Dialogue :
+11-13 s, SOLEIMAN (voix grave) : 「…この子たちには、指一本触れさせない。」
+30-33 s, ELYES : 「…あんた、誰だ？」
+33-36 s, SOLEIMAN : 「元海軍提督だ。リヤドはどこにいる？」
+36-37 s, ELYES : 「…捕まった。」
+38-41 s, SOLEIMAN : 「なら、取り返す。今日から、俺もお前たちの側だ。」
+Aucun texte à l'écran.
+```
+Sous-titres : « …Personne ne touchera ces enfants. » / « …T'es qui, toi ? » / « Ancien amiral de la
+Marine. Où est Riyad ? » / « …Ils l'ont capturé. » / « Alors on va le reprendre. À partir d'aujourd'hui,
+je suis de votre côté. »
+
+**GÉNÉRIQUE (CapCut) :** après le fondu au noir, 1 s de silence, puis le générique de fin sur fond
+noir ou sur une image fixe de la ville éteinte, avec ta musique Suno de fin d'épisode.
+
+---
+
+# Réserve pour l'épisode 2 (hors épisode 1)
+
+Les trois prompts suivants ne font plus partie de l'épisode 1 depuis la capture de Riyad. Ils
+sont gardés comme base pour l'épisode 2 et devront être réécrits.
+
 ## Prompt 4 quinquies — Le prix (45 s) · action
 **À revoir :** cette scène ne colle plus depuis la capture de Riyad (prompt 4 quater).
 **Références :** Riyad, Naël, Elyes, Chady.
@@ -743,12 +790,16 @@ Sous-titres : « C'est le chien d'Augustin ! Il a le même tic que Gita ! » / �
 | 4 quater bis | La capture de Riyad, Chady téléporté par le Prisme (27 s) | action |
 | 4 quater ter | Le retour de Chady, l'appel à Imed « la Bête », Riyad face au Docteur (40 s) | histoire |
 | 4 quater ter bis | La réunion : « c'était un piège » (30 s) | histoire |
-| 4 quinquies | Le prix : le titan et l'immeuble (à revoir) | action |
-| 5 | Les voleurs justes : la distribution, le retour d'Ulas, 「面白い」 | histoire |
-| 6 | Soleiman et le SMS | action puis suspense |
+| FIN | Soleiman se bat devant le hangar et serre la main d'Elyes, générique | action puis histoire |
+| 4 quinquies | (épisode 2) Le prix : le titan et l'immeuble | action |
+| 5 | (épisode 2) Les voleurs justes : la distribution, le retour d'Ulas, 「面白い」 | histoire |
+| 6 | (épisode 2) Soleiman et le SMS | action puis suspense |
 
-**Total :** 7 × 45 s + 18 s + 27 s (prompt 4 quater et 4 quater bis) + 40 s (prompt 4 quater ter) + 30 s (prompt 4 quater ter bis) + 30 s + 30 s (prompt 4 ter) + 25 s (prompt 1 bis) + 25 s (prompt 1 ter) + 45 s (prompt 1 quater) + 30 s (prompt 1 quinquies) + 20 s (prompt 2 bis) + 8 s (prompt 2 ter) + 8 s (prompt 2 quater) + 8 s (prompt 2 quinquies) = 10 min 29, plus les clips 1 à 3 (28 s), la scène du pain déjà
-générée (12 s) et le carton titre (5 s) : **environ 11 min 14**.
+**Total de l'épisode 1 :** 6 × 45 s (prompts 1 quater, 2, 3, 4, 4 bis et FIN) + 4 × 30 s (prompts 1,
+1 quinquies, 4 ter et 4 quater ter bis) + 40 s (4 quater ter) + 27 s (4 quater bis) + 2 × 25 s (1 bis,
+1 ter) + 20 s (2 bis) + 18 s (4 quater) + 3 × 8 s (2 ter, 2 quater, 2 quinquies) = 9 min 29, plus les
+clips 1 à 3 (28 s), la scène du pain déjà générée (12 s) et le carton titre (5 s) : **environ 10 min 14**,
+plus le générique.
 
 **Coupé par rapport à la version longue :** la scène du Double est réduite à 15 s, le dialogue
 Kudo-Elyes devient un regard, le montage de la misère et la distribution sont raccourcis.

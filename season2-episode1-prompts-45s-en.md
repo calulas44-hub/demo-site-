@@ -4,9 +4,10 @@ English version of `saison2-episode1-prompts-45s.md`. Short version of the episo
 **Kling 4.5 in 45-second clips**. It picks up at **Soleiman's meal with the family**. Clips 1 to
 3 (Soleiman underwater, the ascent, the quay) stay as in `season2-episode1-prompts-en.md`.
 
-- **20 prompts: eight of 45 s, one of 27 s, one of 18 s, four of 30 s, one of 40 s, two of 25 s, one of 20 s and three of 8 s** = 10 min 59 (prompt 1 is 30 s because the bread
-  scene is already generated). With clips 1 to 3 (28 s), the bread scene (12 s) and the title
-  card (5 s): **about 11 min 44**.
+- **Episode 1: 19 prompts: six of 45 s, four of 30 s, one of 40 s, one of 27 s, two of 25 s, one of 20 s,
+  one of 18 s and three of 8 s** = 9 min 29. With clips 1 to 3 (28 s), the bread scene (12 s) and the
+  title card (5 s): **about 10 min 14**, plus the end credits. Prompts 4e, 5 and 6 are set aside for
+  episode 2.
 - **Balance:** about 2 minutes of action (the ambush, the titan, Soleiman vs Chady) and
   3 minutes of story. Every season 2 twist is kept: the poverty, Gita's death, Kudo leaving,
   the Double, the martyr, the price of the fights, Ulas's catchphrase, the Reserve and the text.
@@ -629,6 +630,51 @@ you will see your sister."
 
 ---
 
+## Prompt END — Soleiman and Elyes, same side (45 s) · action then story
+**Placement:** right after the meeting. Last scene of episode 1, followed by the end credits.
+**Image 1 (reference):** the Elyes, two boys, Naël, Riyad sheet (Elyes far left).
+**Image 2 (reference):** the approved image of Soleiman (white admiral coat, anchor cap).
+
+```
+The attached images are only references for the characters' faces and appearance. They must not appear as they are in the video: do not reuse them as a shot, a background or a still frame. No background music: only dialogue, sound effects and ambient sound.
+Image 1: character sheet; ELYES is the character on the far left (curly black hair, black cap, black tracksuit with dark green stripes, green aura). Image 2: SOLEIMAN (dark skin, beard and goatee, black t-shirt, long white admiral coat with gold epaulettes, cap with an anchor).
+Duration: 45 s. Format 16:9. Style: cinematic shōnen Japanese anime, night, white truck headlights against the hangar's warm light, sharp fight then solemn calm.
+Setting: in front of the hangar at night, a large half-open metal door letting out yellow light, a concrete yard, stacked containers, two white armored trucks arriving with their headlights on.
+Characters: SOLEIMAN — the character in image 2; a heavy ship's chain wrapped around his right forearm. ELYES — the character on the far left of image 1; his hands glow with a green aura. THE GOVERNMENT SOLDIERS — about fifteen men in white uniforms, white helmets, rifles and batons.
+Shot by shot:
+0-4 s: two white armored trucks brake in front of the hangar; the soldiers in white jump down and advance in a line toward the door, rifles raised.
+4-7 s: in the doorway, Elyes stands alone, hands wrapped in a green aura, ready to defend the entrance.
+7-10 s: a metallic clang: from the top of a stack of containers, a figure in a long white coat jumps and lands between the soldiers and the hangar; the coat slowly settles around him.
+10-13 s: close-up on Soleiman raising his head under his anchor cap; he unwinds the ship's chain from his forearm.
+13-17 s: he swings the chain and sweeps the first line: four soldiers are knocked off their feet, rifles go flying.
+17-21 s: a soldier charges with a baton; Soleiman dodges, grabs him by the collar and throws him against a truck door, which dents.
+21-25 s: three soldiers surround him; in one move he wraps the chain around two of them and knocks them into each other; the third backs away, drops his rifle and runs with the others toward the trucks.
+25-29 s: the trucks reverse away with screeching tyres; Soleiman calmly winds the chain back around his arm, out of breath.
+29-33 s: Elyes walks slowly toward him, the green aura fading around his hands; they face each other in the yellow light from the hangar.
+33-37 s: Soleiman takes off his cap and holds it in his hand; he speaks in a deep voice.
+37-41 s: close-up on their hands: Soleiman holds out his hand, Elyes shakes it firmly.
+41-45 s: wide shot pulling back: the two men side by side in front of the hangar door, the dark city behind them; fade to black.
+Dialogue:
+11-13 s, SOLEIMAN (deep voice): 「…この子たちには、指一本触れさせない。」
+30-33 s, ELYES: 「…あんた、誰だ？」
+33-36 s, SOLEIMAN: 「元海軍提督だ。リヤドはどこにいる？」
+36-37 s, ELYES: 「…捕まった。」
+38-41 s, SOLEIMAN: 「なら、取り返す。今日から、俺もお前たちの側だ。」
+No on-screen text.
+```
+Subtitles: "…No one lays a finger on these kids." / "…Who are you?" / "Former admiral of the Navy.
+Where is Riyad?" / "…They captured him." / "Then we take him back. From today, I'm on your side."
+
+**END CREDITS (CapCut):** after the fade to black, 1 s of silence, then the end credits on a black
+background or on a still image of the dark city, with your end-of-episode Suno music.
+
+---
+
+# Kept for episode 2 (not part of episode 1)
+
+The next three prompts are no longer part of episode 1 since Riyad's capture. They are kept as a
+base for episode 2 and will need rewriting.
+
 ## Prompt 4e — The price (45 s) · action
 **To be reworked:** this scene no longer fits since Riyad's capture (prompt 4d).
 **References:** Riyad, Naël, Elyes, Chady.
@@ -737,12 +783,15 @@ don't have to believe me. But I know where the Reserve is."
 | 4d2 | Riyad's capture, Chady teleported by the Prism (27 s) | action |
 | 4d3 | Chady's return, the call to Imed "the Beast", Riyad faces the Doctor (40 s) | story |
 | 4d3b | The meeting: \"it was a trap\" (30 s) | story |
-| 4e | The price: the titan and the building (to be reworked) | action |
-| 5 | The righteous thieves: the distribution, Ulas returns, 「面白い」 | story |
-| 6 | Soleiman and the text message | action then suspense |
+| END | Soleiman fights in front of the hangar and shakes Elyes's hand, end credits | action then story |
+| 4e | (episode 2) The price: the titan and the building (to be reworked) | action |
+| 5 | (episode 2) The righteous thieves: the distribution, Ulas returns, 「面白い」 | story |
+| 6 | (episode 2) Soleiman and the text message | action then suspense |
 
-**Total:** 7 × 45 s + 18 s + 27 s (prompts 4d and 4d2) + 40 s (prompt 4d3) + 30 s (prompt 4d3b) + 30 s + 30 s (prompt 4c) + 25 s (prompt 1b) + 25 s (prompt 1c) + 45 s (prompt 1d) + 30 s (prompt 1e) + 20 s (prompt 2b) + 8 s (prompt 2c) + 8 s (prompt 2d) + 8 s (prompt 2e) = 10 min 29, plus clips 1 to 3 (28 s), the already-generated bread
-scene (12 s) and the title card (5 s): **about 11 min 14**.
+**Episode 1 total:** 6 × 45 s (prompts 1d, 2, 3, 4, 4b and END) + 4 × 30 s (prompts 1, 1e, 4c and 4d3b)
++ 40 s (4d3) + 27 s (4d2) + 2 × 25 s (1b, 1c) + 20 s (2b) + 18 s (4d) + 3 × 8 s (2c, 2d, 2e) = 9 min 29,
+plus clips 1 to 3 (28 s), the already-generated bread scene (12 s) and the title card (5 s):
+**about 10 min 14**, plus the end credits.
 
 **Cut from the long version:** the Double scene is down to 15 s, the Kudo-Elyes dialogue becomes
 a look, the poverty montage and the distribution are shorter. No twist is lost.
