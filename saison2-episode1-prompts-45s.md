@@ -258,23 +258,25 @@ Sous-titres : « Regarde. La moitié de la ville vit dans le noir. » / « …C'
 
 ---
 
-## Prompt 2 ter — Le père (8 s) · histoire
+## Prompt 2 ter — Adam Mokran, le père (8 s) · histoire
 **Image de départ (Kling, première image) :** les deux garçons assis en tailleur dans le hall
 sombre, porte métallique à gauche, porte grillagée à droite.
-**Références :** Naël, le Père.
+**Références :** Naël, Adam Mokran.
+**Légende (CapCut) :** « ADAM MOKRAN » en bas de l'écran, de 3 à 7 s, police blanche sobre,
+sans fond, comme une présentation de personnage.
 **Son :** pas de musique, uniquement la porte, la voix et le silence.
 
 ```
 Durée : 8 s. Format 16:9. Style : animé japonais shōnen cinématographique, réaliste, nuit, pénombre froide, ambiance lourde.
 Décor : hall d'immeuble délabré la nuit (image de départ), murs écaillés, porte métallique à gauche, porte vitrée grillagée à droite, faible lumière.
-Personnages : LES DEUX GARÇONS — environ 7 ans, cheveux noirs courts, sweats sombres, t-shirts clairs, assis en tailleur, tête baissée. LE PÈRE — homme d'une cinquantaine d'années, mal rasé, cheveux gras en bataille, maillot de corps taché sous un gilet usé, yeux rouges et cernés, une bouteille de verre à la main, démarche titubante. NAËL — vu de dos au premier plan, cheveux noirs très bouclés, petites lunettes rondes, torse nu couvert de bleus.
+Personnages : LES DEUX GARÇONS — environ 7 ans, cheveux noirs courts, sweats sombres, t-shirts clairs, assis en tailleur, tête baissée. ADAM MOKRAN (le père) — homme d'origine maghrébine d'une cinquantaine d'années, gros et ventru, peau mate luisante de sueur, cheveux noirs bouclés gras et en bataille, bouc et moustache mal taillés, maillot de corps taché et troué tendu sur son ventre, gilet usé, mains sales, yeux rouges et cernés, une bouteille de verre à la main, démarche titubante. NAËL — vu de dos au premier plan, cheveux noirs très bouclés, petites lunettes rondes, torse nu couvert de bleus.
 Plan par plan :
 0-2 s : image de départ ; les deux garçons immobiles, tête baissée ; la silhouette de Naël de dos, floue, au premier plan.
-2-4 s : la porte métallique de gauche s'ouvre d'un coup en grinçant ; le Père apparaît en titubant, bouteille à la main ; les deux garçons sursautent et se recroquevillent l'un contre l'autre.
-4-7 s : le Père fixe Naël, pointe la bouteille vers lui et crie.
+2-4 s : la porte métallique de gauche s'ouvre d'un coup en grinçant ; Adam Mokran apparaît en titubant, son gros ventre dans l'encadrement de la porte, bouteille à la main ; les deux garçons sursautent et se recroquevillent l'un contre l'autre.
+4-7 s : Adam Mokran fixe Naël, pointe la bouteille vers lui et crie.
 7-8 s : gros plan sur le visage de Naël ; ses lunettes reflètent la faible lumière, des étincelles jaunes crépitent entre ses doigts serrés.
 Dialogue :
-4-7 s, LE PÈRE (voix pâteuse, crie) : 「何見てんだ。失せろ！」
+4-7 s, ADAM MOKRAN (voix pâteuse, crie) : 「何見てんだ。失せろ！」
 Aucune musique de fond : uniquement dialogues, bruitages et ambiance. Aucun sang. Aucune violence sur les enfants. Aucun texte à l'écran.
 ```
 Sous-titre : « Qu'est-ce que tu regardes ? Dégage ! »
@@ -408,7 +410,7 @@ Sous-titres : « C'est le chien d'Augustin ! Il a le même tic que Gita ! » / �
 | 1 quinquies | « Tu savais » : Riyad et Kudo après le combat (30 s) | histoire |
 | 2 | Le départ de Kudo et le Grand Maître | histoire |
 | 2 bis | Du toit à la cité (20 s) | transition |
-| 2 ter | Le père alcoolique chasse Naël (8 s) | histoire |
+| 2 ter | Adam Mokran, le père alcoolique, chasse Naël (8 s) | histoire |
 | 3 | Le plan et l'embuscade | histoire puis action |
 | 4 | Le prix : le titan et l'immeuble | action |
 | 5 | Les voleurs justes : la distribution, le retour d'Ulas, 「面白い」 | histoire |

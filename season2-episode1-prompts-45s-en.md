@@ -254,23 +254,25 @@ Subtitles: "Look. Half the city lives in the dark." / "…So this is our country
 
 ---
 
-## Prompt 2c — The father (8 s) · story
+## Prompt 2c — Adam Mokran, the father (8 s) · story
 **Start frame (Kling, first image):** the two boys sitting cross-legged in the dark entrance
 hall, metal door on the left, barred door on the right.
-**References:** Naël, the Father.
+**References:** Naël, Adam Mokran.
+**Caption (CapCut):** "ADAM MOKRAN" at the bottom of the screen, from 3 to 7 s, plain white
+font, no background, as a character introduction.
 **Sound:** no music, only the door, the voice and silence.
 
 ```
 Duration: 8 s. Format 16:9. Style: cinematic shōnen Japanese anime, realistic, night, cold half-light, heavy mood.
 Setting: run-down building entrance hall at night (start frame), peeling walls, metal door on the left, barred glass door on the right, dim light.
-Characters: THE TWO BOYS — about 7 years old, short black hair, dark hoodies, light t-shirts, sitting cross-legged, heads down. THE FATHER — man in his fifties, unshaven, greasy messy hair, stained vest under a worn cardigan, red-rimmed tired eyes, a glass bottle in his hand, staggering. NAËL — seen from behind in the foreground, very curly black hair, small round glasses, bare chest covered in bruises.
+Characters: THE TWO BOYS — about 7 years old, short black hair, dark hoodies, light t-shirts, sitting cross-legged, heads down. ADAM MOKRAN (the father) — North African man in his fifties, fat with a big belly, olive skin shiny with sweat, greasy messy black curly hair, untrimmed goatee and moustache, stained torn vest stretched over his belly, worn cardigan, dirty hands, red-rimmed tired eyes, a glass bottle in his hand, staggering. NAËL — seen from behind in the foreground, very curly black hair, small round glasses, bare chest covered in bruises.
 Shot by shot:
 0-2 s: start frame; the two boys still, heads down; Naël's silhouette from behind, blurred, in the foreground.
-2-4 s: the metal door on the left bangs open with a creak; the Father appears, staggering, bottle in hand; the two boys flinch and huddle against each other.
-4-7 s: the Father stares at Naël, points the bottle at him and shouts.
+2-4 s: the metal door on the left bangs open with a creak; Adam Mokran appears, staggering, his big belly filling the doorway, bottle in hand; the two boys flinch and huddle against each other.
+4-7 s: Adam Mokran stares at Naël, points the bottle at him and shouts.
 7-8 s: close-up on Naël's face; his glasses reflect the dim light, yellow sparks crackle between his clenched fingers.
 Dialogue:
-4-7 s, THE FATHER (slurred voice, shouting): 「何見てんだ。失せろ！」
+4-7 s, ADAM MOKRAN (slurred voice, shouting): 「何見てんだ。失せろ！」
 No background music: only dialogue, sound effects and ambience. No blood. No violence toward the children. No on-screen text.
 ```
 Subtitle: "What are you looking at? Get lost!"
@@ -404,7 +406,7 @@ don't have to believe me. But I know where the Reserve is."
 | 1e | "You knew": Riyad and Kudo after the fight (30 s) | story |
 | 2 | Kudo leaves and the Grand Master | story |
 | 2b | From the roof to the estate (20 s) | transition |
-| 2c | The drunk father chases Naël away (8 s) | story |
+| 2c | Adam Mokran, the drunk father, chases Naël away (8 s) | story |
 | 3 | The plan and the ambush | story then action |
 | 4 | The price: the titan and the building | action |
 | 5 | The righteous thieves: the distribution, Ulas returns, 「面白い」 | story |
