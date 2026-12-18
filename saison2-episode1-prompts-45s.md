@@ -4,9 +4,9 @@ Version courte de l'épisode, pour **Kling 4.5 en clips de 45 secondes**. Elle r
 du **repas de Soleiman chez la famille**. Les clips 1 à 3 (Soleiman sous l'eau, la remontée, le
 quai) restent ceux de `saison2-episode1-prompts.md`.
 
-- **17 prompts : huit de 45 s, trois de 30 s, deux de 25 s, un de 20 s et trois de 8 s** = 9 min 04 (le prompt 1 fait 30 s car la scène du
+- **18 prompts : neuf de 45 s, trois de 30 s, deux de 25 s, un de 20 s et trois de 8 s** = 9 min 49 (le prompt 1 fait 30 s car la scène du
   pain est déjà générée). Avec les clips 1 à 3 (28 s), la scène du pain (12 s) et le carton
-  titre (5 s) : **environ 9 min 49**.
+  titre (5 s) : **environ 10 min 34**.
 - **Équilibre :** environ 2 minutes d'action (l'embuscade, le titan, Soleiman contre Chady)
   et 3 minutes d'histoire. Tous les rebondissements de la saison 2 sont gardés : la misère, la
   mort de Gita, le départ de Kudo, le Double, le martyr, le prix des combats, le tic d'Ulas, la
@@ -504,7 +504,46 @@ Sous-titres : « …Riyad. Ta corne… » / « …Elle part pas. » / « Ulas. M
 
 ---
 
-## Prompt 4 quater — Le prix (45 s) · action
+## Prompt 4 quater — La capture de Riyad (45 s) · action
+**Image de départ (Kling, première image) :** Chady effondré au bord du camion ouvert, la mallette
+à côté de lui, la mer et la glissière en fond.
+**Image de référence :** la planche de personnages (Chady à gauche, Riyad à droite).
+
+```
+Les images jointes servent uniquement de référence pour le visage et l'apparence des personnages. Elles ne doivent pas apparaître telles quelles dans la vidéo : ne pas les reprendre comme plan, comme décor ou comme image fixe. Aucune musique de fond : uniquement les dialogues, les bruitages et le son d'ambiance.
+Image de départ : Chady effondré, face contre le plancher, au bord de l'arrière du camion ouvert, la mallette d'acier à côté de lui. Image de référence : planche de personnages ; CHADY est le personnage tout à gauche, RIYAD le personnage tout à droite.
+Durée : 45 s. Format 16:9. Style : animé japonais shōnen cinématographique, nuit, combat de masse brutal et chaotique, lueurs orange de la lave, violettes des ténèbres et dorées du Prisme.
+Décor : A) route côtière la nuit, glissière de sécurité, mer éclairée par la lune, camion blindé ouvert, colline derrière un immeuble ; B) intérieur du hangar la nuit, sol en béton, caisses, une lampe suspendue.
+Personnages : CHADY — le personnage de gauche de la planche ; kimono de jiu-jitsu bleu déchiré, une tache sombre sur la poitrine. RIYAD — le personnage de droite de la planche ; corne noire recourbée sur le côté gauche du front, œil rouge braise, fissures de lave orange sur le bras droit, t-shirt blanc déchiré. ULAS — jeune homme athlétique, cheveux courts, veste blanche à capuche, veines lumineuses violettes dans le cou, yeux violets, aura de ténèbres violettes. L'ARMÉE D'ULAS — des centaines de soldats torse nu, pantalons noirs, armés de sabres, de machettes et de lances, torches à la main. LE PRISME — cristal noir en forme de dodécaèdre, fissures de lumière dorée, arêtes argentées lumineuses, dans la mallette d'acier.
+Plan par plan :
+0-3 s : image de départ ; Chady immobile ; Riyad saute du camion et s'agenouille près de lui, l'œil rouge flamboyant.
+3-6 s : sur la colline, l'armée d'Ulas pousse un cri de guerre et dévale la pente à toute vitesse, des centaines de torches et de lames levées.
+6-9 s : Riyad se relève et se place devant le camion pour protéger Chady ; les fissures de lave s'allument sur son bras, sa corne rougeoie.
+9-14 s : la première vague s'écrase sur lui ; il frappe à travers la masse, cinq soldats volent en arrière d'un seul coup, son bras de roche balaie une douzaine d'hommes, les lames se brisent sur sa peau.
+14-18 s : ils sont trop nombreux : des soldats sautent sur son dos, ses bras, ses jambes ; une montagne de corps l'écrase ; il se redresse en les projetant, puis une nouvelle vague le cloue au sol.
+18-21 s : Ulas atterrit devant lui depuis le toit de l'immeuble dans une gerbe de ténèbres violettes ; des chaînes de ténèbres violettes s'enroulent autour des poignets de Riyad et les lient dans son dos comme des menottes ; les soldats le forcent à genoux.
+21-26 s : Ulas le frappe au visage, puis le pousse face contre l'asphalte et lui piétine la tête et le dos, encore et encore, le pied enveloppé de ténèbres ; Riyad ne crie pas, les dents serrées.
+26-30 s : vue subjective de Chady : vision floue qui se fait et se défait, sa main posée dans une flaque sombre sur le plancher du camion ; au loin, à travers le flou, Riyad au sol sous le pied d'Ulas.
+30-34 s : Riyad, la joue contre l'asphalte, aperçoit Chady qui a ouvert les yeux ; il hurle vers lui.
+34-37 s : Chady se traîne jusqu'à la mallette, l'ouvre d'une main tremblante et pose sa paume sur le Prisme.
+37-41 s : le Prisme s'embrase d'une lumière dorée aveuglante qui enveloppe Chady ; Ulas se retourne et tend la main vers lui, trop tard : Chady disparaît dans un éclair doré avec la mallette.
+41-45 s : décor B, un éclair doré illumine le hangar vide ; Chady tombe lourdement sur le béton, la mallette serrée contre lui, haletant ; la lampe suspendue se balance au-dessus de lui.
+Dialogue :
+19-21 s, ULAS (voix froide) : 「お前の負けだ、リヤド。」
+24-26 s, ULAS (entre deux coups) : 「全部…妹のためだ。」
+30-34 s, RIYAD (hurle) : 「チャディ！プリズムを持って逃げろ！」
+35-37 s, CHADY (souffle) : 「…リヤド…」
+Aucun texte à l'écran.
+```
+Sous-titres : « T'as perdu, Riyad. » / « Tout ça… c'est pour ma sœur. » / « CHADY ! Prends le
+Prisme et fuis ! » / « …Riyad… »
+**Si Kling refuse le passage à tabac :** garde les chaînes et Riyad à genoux, et remplace
+21-26 s par un seul coup de pied d'Ulas, filmé en contre-jour.
+
+---
+
+## Prompt 4 quinquies — Le prix (45 s) · action
+**À revoir :** cette scène ne colle plus depuis la capture de Riyad (prompt 4 quater).
 **Références :** Riyad, Naël, Elyes, Chady.
 **Musique (Suno) :** « epic dark anime orchestral, taiko drums, choir », puis silence brutal à 28 s.
 
@@ -608,12 +647,13 @@ Sous-titres : « C'est le chien d'Augustin ! Il a le même tic que Gita ! » / �
 | 4 | Riyad contre l'Amirale : le démon, puis la forme hybride | action |
 | 4 bis | La fin de l'Amirale et le Prisme | action puis histoire |
 | 4 ter | La corne, le Prisme, le tir sur Chady et l'armée d'Ulas (30 s) | histoire puis action |
-| 4 quater | Le prix : le titan et l'immeuble | action |
+| 4 quater | La capture de Riyad, Chady téléporté par le Prisme | action |
+| 4 quinquies | Le prix : le titan et l'immeuble (à revoir) | action |
 | 5 | Les voleurs justes : la distribution, le retour d'Ulas, 「面白い」 | histoire |
 | 6 | Soleiman et le SMS | action puis suspense |
 
-**Total :** 7 × 45 s + 30 s + 30 s (prompt 4 ter) + 25 s (prompt 1 bis) + 25 s (prompt 1 ter) + 45 s (prompt 1 quater) + 30 s (prompt 1 quinquies) + 20 s (prompt 2 bis) + 8 s (prompt 2 ter) + 8 s (prompt 2 quater) + 8 s (prompt 2 quinquies) = 9 min 04, plus les clips 1 à 3 (28 s), la scène du pain déjà
-générée (12 s) et le carton titre (5 s) : **environ 9 min 49**.
+**Total :** 8 × 45 s + 30 s + 30 s (prompt 4 ter) + 25 s (prompt 1 bis) + 25 s (prompt 1 ter) + 45 s (prompt 1 quater) + 30 s (prompt 1 quinquies) + 20 s (prompt 2 bis) + 8 s (prompt 2 ter) + 8 s (prompt 2 quater) + 8 s (prompt 2 quinquies) = 9 min 49, plus les clips 1 à 3 (28 s), la scène du pain déjà
+générée (12 s) et le carton titre (5 s) : **environ 10 min 34**.
 
 **Coupé par rapport à la version longue :** la scène du Double est réduite à 15 s, le dialogue
 Kudo-Elyes devient un regard, le montage de la misère et la distribution sont raccourcis.
