@@ -4,9 +4,9 @@ Version courte de l'épisode, pour **Kling 4.5 en clips de 45 secondes**. Elle r
 du **repas de Soleiman chez la famille**. Les clips 1 à 3 (Soleiman sous l'eau, la remontée, le
 quai) restent ceux de `saison2-episode1-prompts.md`.
 
-- **13 prompts : six de 45 s, deux de 30 s, deux de 25 s, un de 20 s et deux de 8 s** = 6 min 56 (le prompt 1 fait 30 s car la scène du
+- **14 prompts : six de 45 s, deux de 30 s, deux de 25 s, un de 20 s et trois de 8 s** = 7 min 04 (le prompt 1 fait 30 s car la scène du
   pain est déjà générée). Avec les clips 1 à 3 (28 s), la scène du pain (12 s) et le carton
-  titre (5 s) : **environ 7 min 41**.
+  titre (5 s) : **environ 7 min 49**.
 - **Équilibre :** environ 2 minutes d'action (l'embuscade, le titan, Soleiman contre Chady)
   et 3 minutes d'histoire. Tous les rebondissements de la saison 2 sont gardés : la misère, la
   mort de Gita, le départ de Kudo, le Double, le martyr, le prix des combats, le tic d'Ulas, la
@@ -313,6 +313,30 @@ Sous-titres : « T'es encore là… » / « Plus personne ne pleurera à cause d
 
 ---
 
+## Prompt 2 quinquies — La main tendue (8 s) · histoire
+**Image de départ (Kling, première image) :** gros plan de profil sur Naël, verre gauche de ses
+lunettes fêlé, gouttes de sueur.
+**Références :** Naël, les deux garçons.
+**Son :** pas de musique ; respiration de Naël, pas sur le béton, puis silence total sur le noir.
+
+```
+Durée : 8 s. Format 16:9. Style : animé japonais shōnen cinématographique, nuit, pénombre, lumière douce, ambiance grave puis tendre.
+Décor : hall d'immeuble délabré la nuit, murs écaillés, porte métallique, sol en béton, faible lumière.
+Personnages : NAËL — cheveux noirs très bouclés, barbe, petites lunettes rondes dont un verre est fêlé, t-shirt noir, gouttes de sueur sur le visage. LES DEUX GARÇONS — environ 7 ans, cheveux noirs courts, sweats sombres, t-shirts clairs, assis en tailleur contre le mur, calmes.
+Plan par plan :
+0-2 s : image de départ ; gros plan de profil sur Naël, il reprend son souffle, une goutte de sueur coule sur sa joue.
+2-4 s : il essuie lentement sa main droite sur son t-shirt, puis tourne la tête vers le fond du hall.
+4-6 s : plan large, Naël marche jusqu'aux deux garçons assis contre le mur et s'accroupit devant eux, à leur hauteur ; les garçons lèvent lentement les yeux vers lui.
+6-7 s : gros plan : Naël leur tend la main, paume ouverte, son visage s'adoucit derrière les lunettes fêlées.
+7-8 s : coupe nette au noir complet.
+Dialogue :
+6-7 s, NAËL (voix douce) : 「…行こう。」
+Pas de musique de fond. Pas de texte à l'écran.
+```
+Sous-titre : « …Venez. »
+
+---
+
 ## Prompt 3 — Le plan et l'embuscade (45 s) · histoire puis action
 **Références :** Naël, Riyad, Chady, l'Amirale.
 **Musique (Suno, ajoutée au montage dans CapCut) :** « melancholic oud, soft strings » jusqu'à 15 s, puis « epic dark anime orchestral, taiko drums, choir, fast tempo ».
@@ -442,13 +466,14 @@ Sous-titres : « C'est le chien d'Augustin ! Il a le même tic que Gita ! » / �
 | 2 bis | Du toit à la cité (20 s) | transition |
 | 2 ter | Adam Mokran, le père alcoolique, chasse Naël (8 s) | histoire |
 | 2 quater | Naël transperce Adam Mokran de son bras géant (8 s) | action |
+| 2 quinquies | Naël tend la main aux deux garçons, noir (8 s) | histoire |
 | 3 | Le plan et l'embuscade | histoire puis action |
 | 4 | Le prix : le titan et l'immeuble | action |
 | 5 | Les voleurs justes : la distribution, le retour d'Ulas, 「面白い」 | histoire |
 | 6 | Soleiman et le SMS | action puis suspense |
 
-**Total :** 5 × 45 s + 30 s + 25 s (prompt 1 bis) + 25 s (prompt 1 ter) + 45 s (prompt 1 quater) + 30 s (prompt 1 quinquies) + 20 s (prompt 2 bis) + 8 s (prompt 2 ter) + 8 s (prompt 2 quater) = 6 min 56, plus les clips 1 à 3 (28 s), la scène du pain déjà
-générée (12 s) et le carton titre (5 s) : **environ 7 min 41**.
+**Total :** 5 × 45 s + 30 s + 25 s (prompt 1 bis) + 25 s (prompt 1 ter) + 45 s (prompt 1 quater) + 30 s (prompt 1 quinquies) + 20 s (prompt 2 bis) + 8 s (prompt 2 ter) + 8 s (prompt 2 quater) + 8 s (prompt 2 quinquies) = 7 min 04, plus les clips 1 à 3 (28 s), la scène du pain déjà
+générée (12 s) et le carton titre (5 s) : **environ 7 min 49**.
 
 **Coupé par rapport à la version longue :** la scène du Double est réduite à 15 s, le dialogue
 Kudo-Elyes devient un regard, le montage de la misère et la distribution sont raccourcis.

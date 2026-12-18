@@ -4,9 +4,9 @@ English version of `saison2-episode1-prompts-45s.md`. Short version of the episo
 **Kling 4.5 in 45-second clips**. It picks up at **Soleiman's meal with the family**. Clips 1 to
 3 (Soleiman underwater, the ascent, the quay) stay as in `season2-episode1-prompts-en.md`.
 
-- **13 prompts: six of 45 s, two of 30 s, two of 25 s, one of 20 s and two of 8 s** = 6 min 56 (prompt 1 is 30 s because the bread
+- **14 prompts: six of 45 s, two of 30 s, two of 25 s, one of 20 s and three of 8 s** = 7 min 04 (prompt 1 is 30 s because the bread
   scene is already generated). With clips 1 to 3 (28 s), the bread scene (12 s) and the title
-  card (5 s): **about 7 min 41**.
+  card (5 s): **about 7 min 49**.
 - **Balance:** about 2 minutes of action (the ambush, the titan, Soleiman vs Chady) and
   3 minutes of story. Every season 2 twist is kept: the poverty, Gita's death, Kudo leaving,
   the Double, the martyr, the price of the fights, Ulas's catchphrase, the Reserve and the text.
@@ -309,6 +309,30 @@ Subtitles: "You're still here…" / "No one will ever cry because of you again."
 
 ---
 
+## Prompt 2e — The outstretched hand (8 s) · story
+**Start frame (Kling, first image):** profile close-up on Naël, left lens of his glasses cracked,
+drops of sweat.
+**References:** Naël, the two boys.
+**Sound:** no music; Naël's breathing, footsteps on concrete, then total silence on the black.
+
+```
+Duration: 8 s. Format 16:9. Style: cinematic shōnen Japanese anime, night, half-light, soft light, grave then tender mood.
+Setting: run-down building entrance hall at night, peeling walls, metal door, concrete floor, dim light.
+Characters: NAËL — very curly black hair, beard, small round glasses with one cracked lens, black t-shirt, drops of sweat on his face. THE TWO BOYS — about 7 years old, short black hair, dark hoodies, light t-shirts, sitting cross-legged against the wall, calm.
+Shot by shot:
+0-2 s: start frame; profile close-up on Naël, catching his breath, a drop of sweat runs down his cheek.
+2-4 s: he slowly wipes his right hand on his t-shirt, then turns his head toward the back of the hall.
+4-6 s: wide shot, Naël walks to the two boys sitting against the wall and crouches in front of them, at their height; the boys slowly look up at him.
+6-7 s: close-up: Naël holds out his hand, palm open, his face softens behind the cracked glasses.
+7-8 s: hard cut to full black.
+Dialogue:
+6-7 s, NAËL (soft voice): 「…行こう。」
+No background music. No on-screen text.
+```
+Subtitle: "…Come on."
+
+---
+
 ## Prompt 3 — The plan and the ambush (45 s) · story then action
 **References:** Naël, Riyad, Chady, the Admiral.
 **Music (Suno, added in the CapCut edit):** "melancholic oud, soft strings" until 15 s, then "epic dark anime orchestral, taiko drums, choir, fast tempo".
@@ -438,13 +462,14 @@ don't have to believe me. But I know where the Reserve is."
 | 2b | From the roof to the estate (20 s) | transition |
 | 2c | Adam Mokran, the drunk father, chases Naël away (8 s) | story |
 | 2d | Naël runs Adam Mokran through with his giant arm (8 s) | action |
+| 2e | Naël holds out his hand to the two boys, cut to black (8 s) | story |
 | 3 | The plan and the ambush | story then action |
 | 4 | The price: the titan and the building | action |
 | 5 | The righteous thieves: the distribution, Ulas returns, 「面白い」 | story |
 | 6 | Soleiman and the text message | action then suspense |
 
-**Total:** 5 × 45 s + 30 s + 25 s (prompt 1b) + 25 s (prompt 1c) + 45 s (prompt 1d) + 30 s (prompt 1e) + 20 s (prompt 2b) + 8 s (prompt 2c) + 8 s (prompt 2d) = 6 min 56, plus clips 1 to 3 (28 s), the already-generated bread
-scene (12 s) and the title card (5 s): **about 7 min 41**.
+**Total:** 5 × 45 s + 30 s + 25 s (prompt 1b) + 25 s (prompt 1c) + 45 s (prompt 1d) + 30 s (prompt 1e) + 20 s (prompt 2b) + 8 s (prompt 2c) + 8 s (prompt 2d) + 8 s (prompt 2e) = 7 min 04, plus clips 1 to 3 (28 s), the already-generated bread
+scene (12 s) and the title card (5 s): **about 7 min 49**.
 
 **Cut from the long version:** the Double scene is down to 15 s, the Kudo-Elyes dialogue becomes
 a look, the poverty montage and the distribution are shorter. No twist is lost.
