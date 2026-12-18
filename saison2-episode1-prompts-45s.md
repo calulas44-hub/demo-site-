@@ -438,7 +438,7 @@ Les images jointes servent uniquement de référence pour le visage et l'apparen
 Image de départ : l'Amirale à genoux devant le camion de tête défoncé, Riyad debout face à elle. Image de référence : planche de personnages ; CHADY est le personnage tout à gauche (kimono de jiu-jitsu bleu), RIYAD le personnage tout à droite (barbe noire, t-shirt blanc, pantalon noir).
 Durée : 45 s. Format 16:9. Style : animé japonais shōnen cinématographique, nuit, phares blancs des camions, contraste avec l'orange de la lave, ambiance lourde puis tension feutrée.
 Décor : route côtière la nuit, glissière de sécurité, mer en contrebas, convoi de camions blindés blancs arrêtés et cabossés, un camion couché sur le flanc qui fume, phares allumés.
-Personnages : RIYAD — le personnage de droite de la planche ; t-shirt déchiré, fissures de lave orange qui parcourent encore son bras droit. L'AMIRALE — grande femme, cheveux argentés mi-longs, uniforme blanc, long manteau blanc d'amiral à épaulettes dorées, manteau déchiré, la garde de son sabre brisé à la main. CHADY — le personnage de gauche de la planche ; kimono de jiu-jitsu bleu un peu débraillé. LES SOLDATS — une douzaine d'hommes en uniforme blanc et casque blanc, assommés. LE PRISME — un cristal noir translucide de la taille d'un poing, taillé en polyèdre à douze faces, parcouru de veines de lumière dorée qui tournent lentement à l'intérieur ; il flotte à un centimètre au-dessus d'un coussin de velours sombre, entouré de minuscules arcs d'éclairs dorés.
+Personnages : RIYAD — le personnage de droite de la planche ; t-shirt déchiré, fissures de lave orange qui parcourent encore son bras droit. L'AMIRALE — grande femme, cheveux argentés mi-longs, uniforme blanc, long manteau blanc d'amiral à épaulettes dorées, manteau déchiré, la garde de son sabre brisé à la main. CHADY — le personnage de gauche de la planche ; kimono de jiu-jitsu bleu un peu débraillé. LES SOLDATS — une douzaine d'hommes en uniforme blanc et casque blanc, assommés. LE PRISME — cristal de la taille d'un poing, en forme de dodécaèdre à faces pentagonales ; matière noire et polie comme de l'obsidienne, avec des marbrures grises et fumées à l'intérieur ; de fines fissures de lumière dorée courent sur chaque face comme des éclairs figés ; toutes les arêtes sont soulignées d'un liseré blanc argenté lumineux ; un halo doré l'entoure, et de minuscules arcs électriques dorés crépitent autour de sa base ; il repose sur un coussin de velours gris foncé capitonné, dans une mallette d'acier.
 Plan par plan :
 0-3 s : image de départ ; l'Amirale à genoux, tête baissée ; Riyad fait un pas vers elle, les fissures de lave de son bras pulsent.
 3-6 s : l'Amirale relève la tête vers lui, calme, un léger sourire.
@@ -449,7 +449,7 @@ Plan par plan :
 19-22 s : Riyad regarde Chady par-dessus l'épaule, sans un mot, puis se tourne vers le camion de tête.
 22-26 s : Riyad attrape la porte blindée arrière du camion à une main et l'arrache dans un hurlement de métal ; il la jette sur le côté.
 26-30 s : à l'intérieur, des caisses et une mallette d'acier renforcée ; Chady l'ouvre ; une lumière dorée inonde leurs deux visages.
-30-35 s : gros plan sur le Prisme qui flotte au-dessus du velours, ses veines dorées tournent, de petits éclairs crépitent autour ; leurs deux visages se reflètent dans ses faces.
+30-35 s : gros plan sur le Prisme posé sur le velours, ses fissures dorées pulsent, de petits éclairs crépitent autour ; leurs deux visages se reflètent dans ses faces.
 35-39 s : Chady siffle et tend la main vers le Prisme ; Riyad lui saisit le poignet pour l'arrêter.
 39-43 s : Riyad referme la mallette d'un coup sec et la soulève.
 43-45 s : plan large : Riyad et Chady s'éloignent du convoi détruit, la mallette à la main, le tas de soldats et le camion qui fume derrière eux.
@@ -479,12 +479,12 @@ Les images jointes servent uniquement de référence pour le visage et l'apparen
 Image de départ : Chady et Riyad à l'arrière du camion ouvert, la mallette d'acier entre eux. Image de référence : planche de personnages ; CHADY est le personnage tout à gauche, RIYAD le personnage tout à droite.
 Durée : 30 s. Format 16:9. Style : animé japonais shōnen cinématographique, nuit, lumière bleue de la lune, puis lueurs rouges et dorées, tension sourde.
 Décor : A) arrière d'un camion blindé ouvert la nuit, caisses en bois, plancher en métal, vue sur la route côtière et la mer, un immeuble d'habitation de cinq étages qui domine la route ; B) laboratoire souterrain dans la pénombre, tables métalliques, bocaux de liquide vert, un écran allumé ; C) toit de l'immeuble la nuit, antennes, vent ; derrière l'immeuble, une colline.
-Personnages : CHADY — le personnage de gauche de la planche ; kimono de jiu-jitsu bleu déchiré, sueur sur le front. RIYAD — le personnage de droite de la planche ; une corne noire recourbée sur le côté gauche du front, un œil rouge braise lumineux, une cicatrice sur la joue, t-shirt blanc déchiré, veste bleu marine en lambeaux. LE DOCTEUR — homme mince et âgé en blouse blanche, visage à moitié dans l'ombre, petites lunettes rondes qui reflètent la lumière, gants noirs. ULAS — jeune homme athlétique, cheveux courts, veste blanche à capuche relevée, veines lumineuses violettes dans le cou, yeux violets. L'ARMÉE D'ULAS — des centaines de soldats torse nu, pantalons noirs, armés de sabres, de machettes et de lances. LE TIREUR — soldat d'Ulas torse nu, pantalon noir, allongé avec un long fusil de précision noir. LE PRISME — cristal noir translucide à douze faces, de la taille d'un poing, veines de lumière intérieures, posé dans la mallette.
+Personnages : CHADY — le personnage de gauche de la planche ; kimono de jiu-jitsu bleu déchiré, sueur sur le front. RIYAD — le personnage de droite de la planche ; une corne noire recourbée sur le côté gauche du front, un œil rouge braise lumineux, une cicatrice sur la joue, t-shirt blanc déchiré, veste bleu marine en lambeaux. LE DOCTEUR — homme mince et âgé en blouse blanche, visage à moitié dans l'ombre, petites lunettes rondes qui reflètent la lumière, gants noirs. ULAS — jeune homme athlétique, cheveux courts, veste blanche à capuche relevée, veines lumineuses violettes dans le cou, yeux violets. L'ARMÉE D'ULAS — des centaines de soldats torse nu, pantalons noirs, armés de sabres, de machettes et de lances. LE TIREUR — soldat d'Ulas torse nu, pantalon noir, allongé avec un long fusil de précision noir. LE PRISME — cristal de la taille d'un poing, en forme de dodécaèdre à faces pentagonales ; matière noire et polie comme de l'obsidienne, avec des marbrures grises et fumées à l'intérieur ; de fines fissures de lumière dorée courent sur chaque face comme des éclairs figés ; toutes les arêtes sont soulignées d'un liseré blanc argenté lumineux ; un halo doré l'entoure, et de minuscules arcs électriques dorés crépitent autour de sa base ; il repose sur un coussin de velours gris foncé capitonné, dans une mallette d'acier.
 Plan par plan :
 0-4 s : image de départ ; Chady fixe Riyad sans rien dire, inquiet ; Riyad, la main posée sur la mallette, reprend son souffle.
 4-8 s : Riyad remarque son regard, porte la main à son front et touche la corne ; il ferme les yeux et serre les dents pour la faire disparaître ; la corne reste, son œil rouge pulse.
 8-12 s : Riyad saute du camion et regarde la route, dos à Chady ; derrière lui, Chady entrouvre la mallette.
-12-16 s : gros plan sur le Prisme : ses veines de lumière passent du doré au rouge sang et pulsent au même rythme que l'œil de Riyad ; dehors, la corne de Riyad s'illumine, il porte la main à sa poitrine.
+12-16 s : gros plan sur le Prisme : ses fissures de lumière et son halo passent du doré au rouge sang et pulsent au même rythme que l'œil de Riyad ; dehors, la corne de Riyad s'illumine, il porte la main à sa poitrine.
 16-18 s : Chady referme la mallette d'un coup sec, en sueur ; la lueur rouge disparaît.
 18-21 s : décor B, le Docteur devant un écran qui affiche une carte de la côte ; un point rouge clignote sur la route ; il sourit, ses lunettes reflètent le point rouge, et il porte un téléphone à son oreille.
 21-24 s : décor C, sur le toit de l'immeuble, Ulas debout, capuche relevée, les veines violettes allumées dans le cou ; à ses pieds, le tireur torse nu vise dans la lunette ; Ulas abaisse lentement la main pour donner le signal.
@@ -636,3 +636,15 @@ LE DÉMON DE RIYAD — créature géante de 15 mètres, toujours derrière Riyad
   reflets chauds.
 - **Son :** grondement grave et continu, crépitement de lave, battements d'ailes lourds.
 - **Pour la saison 3 :** il ne parle jamais. Le jour où il dit 「面白い」, ce sera un choc.
+
+---
+
+## Fiche : le Prisme
+
+```
+LE PRISME — cristal de la taille d'un poing, en forme de dodécaèdre à faces pentagonales ; matière noire et polie comme de l'obsidienne, avec des marbrures grises et fumées à l'intérieur ; de fines fissures de lumière dorée courent sur chaque face comme des éclairs figés ; toutes les arêtes sont soulignées d'un liseré blanc argenté lumineux ; un halo doré l'entoure, et de minuscules arcs électriques dorés crépitent autour de sa base ; il repose sur un coussin de velours gris foncé capitonné, dans une mallette d'acier.
+```
+
+- **Nom :** le Prisme (「プリズム」). Ne pas écrire « tesseract » dans les prompts.
+- **Lien avec Riyad :** près de son démon, les fissures et le halo passent du doré au rouge sang
+  et pulsent au rythme de son œil.

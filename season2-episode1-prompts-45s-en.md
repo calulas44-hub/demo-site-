@@ -435,7 +435,7 @@ The attached images are only references for the characters' faces and appearance
 Start frame: the Admiral on her knees in front of the crushed lead truck, Riyad standing facing her. Reference image: character sheet; CHADY is the character on the far left (blue jiu-jitsu gi), RIYAD the character on the far right (black beard, white t-shirt, black trousers).
 Duration: 45 s. Format 16:9. Style: cinematic shōnen Japanese anime, night, white truck headlights, contrast with the orange of the lava, heavy mood then hushed tension.
 Setting: coastal road at night, guardrail, sea below, convoy of stopped and dented white armored trucks, one truck lying on its side and smoking, headlights on.
-Characters: RIYAD — the character on the right of the sheet; torn t-shirt, orange lava fissures still running along his right arm. THE ADMIRAL — tall woman, chin-length silver hair, white uniform, long white admiral coat with gold epaulettes, torn coat, the hilt of her broken saber in her hand. CHADY — the character on the left of the sheet; slightly dishevelled blue jiu-jitsu gi. THE SOLDIERS — a dozen men in white uniforms and white helmets, knocked out. THE PRISM — a fist-sized translucent black crystal cut as a twelve-sided polyhedron, with veins of golden light slowly turning inside; it floats one centimetre above a dark velvet cushion, surrounded by tiny arcs of golden lightning.
+Characters: RIYAD — the character on the right of the sheet; torn t-shirt, orange lava fissures still running along his right arm. THE ADMIRAL — tall woman, chin-length silver hair, white uniform, long white admiral coat with gold epaulettes, torn coat, the hilt of her broken saber in her hand. CHADY — the character on the left of the sheet; slightly dishevelled blue jiu-jitsu gi. THE SOLDIERS — a dozen men in white uniforms and white helmets, knocked out. THE PRISM — a fist-sized crystal shaped like a dodecahedron with pentagonal faces; black material polished like obsidian, with grey smoky marbling inside; thin cracks of golden light run across every face like frozen lightning; every edge is outlined with a glowing silvery-white line; a golden halo surrounds it, and tiny golden electric arcs crackle around its base; it rests on a padded dark grey velvet cushion, inside a steel case.
 Shot by shot:
 0-3 s: start frame; the Admiral on her knees, head down; Riyad takes a step toward her, the lava fissures on his arm pulsing.
 3-6 s: the Admiral looks up at him, calm, with a slight smile.
@@ -446,7 +446,7 @@ Shot by shot:
 19-22 s: Riyad glances at Chady over his shoulder without a word, then turns toward the lead truck.
 22-26 s: Riyad grabs the truck's armored rear door with one hand and rips it off with a scream of metal; he throws it aside.
 26-30 s: inside, crates and a reinforced steel case; Chady opens it; golden light floods both their faces.
-30-35 s: close-up on the Prism floating above the velvet, its golden veins turning, small lightning arcs crackling around it; both their faces reflected in its facets.
+30-35 s: close-up on the Prism resting on the velvet, its golden cracks pulsing, small lightning arcs crackling around it; both their faces reflected in its facets.
 35-39 s: Chady whistles and reaches for the Prism; Riyad grabs his wrist to stop him.
 39-43 s: Riyad snaps the case shut and lifts it.
 43-45 s: wide shot: Riyad and Chady walk away from the wrecked convoy, case in hand, the pile of soldiers and the smoking truck behind them.
@@ -476,12 +476,12 @@ The attached images are only references for the characters' faces and appearance
 Start frame: Chady and Riyad at the back of the open truck, the steel case between them. Reference image: character sheet; CHADY is the character on the far left, RIYAD the character on the far right.
 Duration: 30 s. Format 16:9. Style: cinematic shōnen Japanese anime, night, blue moonlight, then red and golden glows, muted tension.
 Setting: A) back of an open armored truck at night, wooden crates, metal floor, view of the coastal road and the sea, a five-storey apartment building overlooking the road; B) underground laboratory in half-light, metal tables, jars of green liquid, a lit screen; C) roof of the building at night, antennas, wind; behind the building, a hill.
-Characters: CHADY — the character on the left of the sheet; torn blue jiu-jitsu gi, sweat on his brow. RIYAD — the character on the right of the sheet; a curved black horn on the left side of his forehead, one glowing ember-red eye, a scar on his cheek, torn white t-shirt, navy-blue jacket in shreds. THE DOCTOR — thin elderly man in a white lab coat, face half in shadow, small round glasses reflecting the light, black gloves. ULAS — athletic young man, short hair, white jacket with the hood up, glowing purple veins on his neck, violet eyes. ULAS'S ARMY — hundreds of shirtless soldiers, black trousers, armed with sabres, machetes and spears. THE SNIPER — one of Ulas's shirtless soldiers, black trousers, lying prone with a long black sniper rifle. THE PRISM — fist-sized translucent black crystal with twelve faces, veins of light inside, resting in the case.
+Characters: CHADY — the character on the left of the sheet; torn blue jiu-jitsu gi, sweat on his brow. RIYAD — the character on the right of the sheet; a curved black horn on the left side of his forehead, one glowing ember-red eye, a scar on his cheek, torn white t-shirt, navy-blue jacket in shreds. THE DOCTOR — thin elderly man in a white lab coat, face half in shadow, small round glasses reflecting the light, black gloves. ULAS — athletic young man, short hair, white jacket with the hood up, glowing purple veins on his neck, violet eyes. ULAS'S ARMY — hundreds of shirtless soldiers, black trousers, armed with sabres, machetes and spears. THE SNIPER — one of Ulas's shirtless soldiers, black trousers, lying prone with a long black sniper rifle. THE PRISM — a fist-sized crystal shaped like a dodecahedron with pentagonal faces; black material polished like obsidian, with grey smoky marbling inside; thin cracks of golden light run across every face like frozen lightning; every edge is outlined with a glowing silvery-white line; a golden halo surrounds it, and tiny golden electric arcs crackle around its base; it rests on a padded dark grey velvet cushion, inside a steel case.
 Shot by shot:
 0-4 s: start frame; Chady stares at Riyad without a word, worried; Riyad, hand resting on the case, catches his breath.
 4-8 s: Riyad notices his look, raises a hand to his forehead and touches the horn; he closes his eyes and clenches his teeth to make it disappear; the horn stays, his red eye pulses.
 8-12 s: Riyad jumps down from the truck and looks at the road, his back to Chady; behind him, Chady opens the case a crack.
-12-16 s: close-up on the Prism: its veins of light turn from gold to blood red and pulse in time with Riyad's eye; outside, Riyad's horn lights up, he puts a hand to his chest.
+12-16 s: close-up on the Prism: its cracks of light and its halo turn from gold to blood red and pulse in time with Riyad's eye; outside, Riyad's horn lights up, he puts a hand to his chest.
 16-18 s: Chady snaps the case shut, sweating; the red glow disappears.
 18-21 s: setting B, the Doctor in front of a screen showing a map of the coast; a red dot blinks on the road; he smiles, his glasses reflecting the red dot, and raises a phone to his ear.
 21-24 s: setting C, on the roof of the building, Ulas stands with his hood up, purple veins glowing on his neck; at his feet, the shirtless sniper aims through the scope; Ulas slowly lowers his hand to give the signal.
@@ -629,3 +629,15 @@ RIYAD'S DEMON — a 15-metre giant creature, always behind Riyad, like a shadow 
 - **Light:** it lights the scene from below, in orange; faces around it catch warm reflections.
 - **Sound:** a deep, constant rumble, crackling lava, heavy wingbeats.
 - **For season 3:** it never speaks. The day it says 「面白い」, it will be a shock.
+
+---
+
+## Sheet: the Prism
+
+```
+THE PRISM — a fist-sized crystal shaped like a dodecahedron with pentagonal faces; black material polished like obsidian, with grey smoky marbling inside; thin cracks of golden light run across every face like frozen lightning; every edge is outlined with a glowing silvery-white line; a golden halo surrounds it, and tiny golden electric arcs crackle around its base; it rests on a padded dark grey velvet cushion, inside a steel case.
+```
+
+- **Name:** the Prism (「プリズム」). Do not write "tesseract" in prompts.
+- **Link with Riyad:** near his demon, the cracks and the halo turn from gold to blood red and
+  pulse in time with his eye.
