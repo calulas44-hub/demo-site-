@@ -527,18 +527,18 @@ Subtitle: "CHADY!"
 
 ## Prompt 4d2 — The capture and the Prism (27 s) · action
 **Start frame (Kling, first image):** the last frame of the "Riyad overwhelmed" clip.
-**Reference image:** the character sheet (Chady on the left, Riyad on the right).
+**Reference image:** the new sheet (Riyad on the left, Chady in the centre, Ulas on the right).
 
 ```
 The attached images are only references for the characters' faces and appearance. They must not appear as they are in the video: do not reuse them as a shot, a background or a still frame. No background music: only dialogue, sound effects and ambient sound.
-Start frame: the last frame of the previous clip, Riyad pinned to the ground under a mountain of soldiers. Reference image: character sheet; CHADY is the character on the far left, RIYAD the character on the far right.
+Start frame: the last frame of the previous clip, Riyad pinned to the ground under a mountain of soldiers. Reference image: character sheet, from left to right: 1) far left, RIYAD (curved black horn on his forehead, glowing red eyes, black beard, torn white t-shirt, shredded navy-blue jacket draped over his shoulders, ripped black trousers, boots); 2) centre, CHADY (short curly black hair, blue jiu-jitsu gi, black belt, sandals); 3) far right, ULAS (white-grey jacket with the hood up, glowing violet eyes, violet glow at his neck, short beard, black cargo trousers, boots).
 Duration: 27 s. Format 16:9. Style: cinematic shōnen Japanese anime, night, brutal and chaotic mass brawl, orange glow of lava, violet of darkness and gold of the Prism.
 Setting: A) coastal road at night, guardrail, moonlit sea, open armored truck, a hill behind a building; B) inside the hangar at night, concrete floor, crates, a hanging lamp.
-Characters: CHADY — the character on the left of the sheet; torn blue jiu-jitsu gi, a dark stain spreading across his back. RIYAD — the character on the right of the sheet; curved black horn on the left side of his forehead, ember-red eye, orange lava fissures on his right arm, torn white t-shirt. ULAS — athletic young man, short hair, white hooded jacket, glowing purple veins on his neck, violet eyes, aura of violet darkness. ULAS'S ARMY — hundreds of shirtless soldiers, black trousers, armed with sabres, machetes and spears, torches in hand. THE PRISM — black dodecahedron crystal, cracks of golden light, glowing silver edges, in the steel case.
+Characters: RIYAD — the character on the left of the sheet; orange lava fissures on his right arm. CHADY — the character in the centre of the sheet; a dark stain spreading across the back of his gi. ULAS — the character on the right of the sheet; aura of violet darkness. ULAS'S ARMY — hundreds of shirtless soldiers, black trousers, armed with sabres, machetes and spears, torches in hand. THE PRISM — black dodecahedron crystal, cracks of golden light, glowing silver edges, in the steel case.
 Shot by shot:
-0-3 s: Ulas lands in front of him from the roof of the building in a burst of violet darkness; chains of violet darkness wrap around Riyad's wrists and bind them behind his back like handcuffs; the soldiers force him to his knees.
+0-3 s: Ulas (character on the right of the sheet) lands in front of him from the roof of the building in a burst of violet darkness; chains of violet darkness wrap around the wrists of Riyad (character on the left of the sheet) and bind them behind his back like handcuffs; the soldiers force him to his knees.
 3-8 s: Ulas punches him in the face, then shoves him face down onto the asphalt and stomps on his head and back, again and again, his foot wrapped in darkness; Riyad does not scream, teeth clenched.
-8-12 s: Chady's point of view: blurred vision going in and out of focus, his hand resting in a dark puddle on the truck floor; in the distance, through the blur, Riyad on the ground under Ulas's foot.
+8-12 s: Chady's point of view (character in the centre of the sheet): blurred vision going in and out of focus, his hand resting in a dark puddle on the truck floor; in the distance, through the blur, Riyad on the ground under Ulas's foot.
 12-16 s: Riyad, cheek against the asphalt, sees that Chady has opened his eyes; he shouts at him.
 16-19 s: Chady drags himself to the case, opens it with a trembling hand and lays his palm on the Prism.
 19-23 s: the Prism flares with a blinding golden light that wraps around Chady; Ulas turns and reaches out toward him, too late: Chady vanishes in a golden flash with the case.
