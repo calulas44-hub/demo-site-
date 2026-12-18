@@ -4,7 +4,7 @@ English version of `saison2-episode1-prompts-45s.md`. Short version of the episo
 **Kling 4.5 in 45-second clips**. It picks up at **Soleiman's meal with the family**. Clips 1 to
 3 (Soleiman underwater, the ascent, the quay) stay as in `season2-episode1-prompts-en.md`.
 
-- **18 prompts: nine of 45 s, three of 30 s, two of 25 s, one of 20 s and three of 8 s** = 9 min 49 (prompt 1 is 30 s because the bread
+- **19 prompts: eight of 45 s, one of 27 s, one of 18 s, three of 30 s, two of 25 s, one of 20 s and three of 8 s** = 9 min 49 (prompt 1 is 30 s because the bread
   scene is already generated). With clips 1 to 3 (28 s), the bread scene (12 s) and the title
   card (5 s): **about 10 min 34**.
 - **Balance:** about 2 minutes of action (the ambush, the titan, Soleiman vs Chady) and
@@ -500,17 +500,16 @@ Subtitles: "…Riyad. Your horn…" / "…It won't go away." / "Ulas. Now." / "�
 
 ---
 
-## Prompt 4d — Riyad's capture (45 s) · action
-**Start frame (Kling, first image):** Chady collapsed at the edge of the open truck, the case
-beside him, the sea and the guardrail in the background.
+## Prompt 4d — Riyad overwhelmed (18 s) · action
+**Start frame (Kling, first image):** Chady lying in the open truck, shot in the back.
 **Reference image:** the character sheet (Chady on the left, Riyad on the right).
 
 ```
 The attached images are only references for the characters' faces and appearance. They must not appear as they are in the video: do not reuse them as a shot, a background or a still frame. No background music: only dialogue, sound effects and ambient sound.
 Start frame: Chady lying face down on the floor at the edge of the open truck, shot in the back, the steel case beside him. Reference image: character sheet; CHADY is the character on the far left, RIYAD the character on the far right.
-Duration: 45 s. Format 16:9. Style: cinematic shōnen Japanese anime, night, brutal and chaotic mass brawl, orange glow of lava, violet of darkness and gold of the Prism.
-Setting: A) coastal road at night, guardrail, moonlit sea, open armored truck, a hill behind a building; B) inside the hangar at night, concrete floor, crates, a hanging lamp.
-Characters: CHADY — the character on the left of the sheet; torn blue jiu-jitsu gi, a dark stain spreading across his back. RIYAD — the character on the right of the sheet; curved black horn on the left side of his forehead, ember-red eye, orange lava fissures on his right arm, torn white t-shirt. ULAS — athletic young man, short hair, white hooded jacket, glowing purple veins on his neck, violet eyes, aura of violet darkness. ULAS'S ARMY — hundreds of shirtless soldiers, black trousers, armed with sabres, machetes and spears, torches in hand. THE PRISM — black dodecahedron crystal, cracks of golden light, glowing silver edges, in the steel case.
+Duration: 18 s. Format 16:9. Style: cinematic shōnen Japanese anime, night, brutal and chaotic mass brawl, orange glow of lava and torches.
+Setting: A) coastal road at night, guardrail, moonlit sea, open armored truck, a hill behind a building.
+Characters: CHADY — the character on the left of the sheet; torn blue jiu-jitsu gi, a dark stain spreading across his back. RIYAD — the character on the right of the sheet; curved black horn on the left side of his forehead, ember-red eye, orange lava fissures on his right arm, torn white t-shirt. ULAS'S ARMY — hundreds of shirtless soldiers, black trousers, armed with sabres, machetes and spears, torches in hand.
 Shot by shot:
 0-3 s: start frame; Chady motionless, lying on the truck floor, the dark stain spreading across his back; Riyad, already on the road, runs into frame toward the truck.
 3-5 s: Riyad stops dead in front of the truck, sees Chady and screams his name, his red eye blazing.
@@ -518,24 +517,42 @@ Shot by shot:
 7-9 s: war cry; they charge at Riyad from every side; Riyad turns his back to the truck to protect Chady, the lava fissures light up on his arm, his horn glows red.
 9-14 s: the first wave crashes into him; he punches through the mass, five soldiers fly back from a single blow, his rock arm sweeps away a dozen men, blades break on his skin.
 14-18 s: there are too many: soldiers jump on his back, his arms, his legs; a mountain of bodies crushes him; he stands up throwing them off, then a new wave pins him to the ground.
-18-21 s: Ulas lands in front of him from the roof of the building in a burst of violet darkness; chains of violet darkness wrap around Riyad's wrists and bind them behind his back like handcuffs; the soldiers force him to his knees.
-21-26 s: Ulas punches him in the face, then shoves him face down onto the asphalt and stomps on his head and back, again and again, his foot wrapped in darkness; Riyad does not scream, teeth clenched.
-26-30 s: Chady's point of view: blurred vision going in and out of focus, his hand resting in a dark puddle on the truck floor; in the distance, through the blur, Riyad on the ground under Ulas's foot.
-30-34 s: Riyad, cheek against the asphalt, sees that Chady has opened his eyes; he shouts at him.
-34-37 s: Chady drags himself to the case, opens it with a trembling hand and lays his palm on the Prism.
-37-41 s: the Prism flares with a blinding golden light that wraps around Chady; Ulas turns and reaches out toward him, too late: Chady vanishes in a golden flash with the case.
-41-45 s: setting B, a golden flash lights up the empty hangar; Chady falls heavily onto the concrete, the case clutched to him, gasping; the hanging lamp swings above him.
 Dialogue:
 3-5 s, RIYAD (screaming): 「チャディ！」
-19-21 s, ULAS (cold voice): 「お前の負けだ、リヤド。」
-24-26 s, ULAS (between blows): 「全部…妹のためだ。」
-30-34 s, RIYAD (shouting): 「チャディ！プリズムを持って逃げろ！」
-35-37 s, CHADY (breathless): 「…リヤド…」
 No on-screen text.
 ```
-Subtitles: "CHADY!" / "You lost, Riyad." / "All of this… is for my sister." / "CHADY! Take the Prism and
+Subtitle: "CHADY!"
+
+---
+
+## Prompt 4d2 — The capture and the Prism (27 s) · action
+**Start frame (Kling, first image):** the last frame of the "Riyad overwhelmed" clip.
+**Reference image:** the character sheet (Chady on the left, Riyad on the right).
+
+```
+The attached images are only references for the characters' faces and appearance. They must not appear as they are in the video: do not reuse them as a shot, a background or a still frame. No background music: only dialogue, sound effects and ambient sound.
+Start frame: the last frame of the previous clip, Riyad pinned to the ground under a mountain of soldiers. Reference image: character sheet; CHADY is the character on the far left, RIYAD the character on the far right.
+Duration: 27 s. Format 16:9. Style: cinematic shōnen Japanese anime, night, brutal and chaotic mass brawl, orange glow of lava, violet of darkness and gold of the Prism.
+Setting: A) coastal road at night, guardrail, moonlit sea, open armored truck, a hill behind a building; B) inside the hangar at night, concrete floor, crates, a hanging lamp.
+Characters: CHADY — the character on the left of the sheet; torn blue jiu-jitsu gi, a dark stain spreading across his back. RIYAD — the character on the right of the sheet; curved black horn on the left side of his forehead, ember-red eye, orange lava fissures on his right arm, torn white t-shirt. ULAS — athletic young man, short hair, white hooded jacket, glowing purple veins on his neck, violet eyes, aura of violet darkness. ULAS'S ARMY — hundreds of shirtless soldiers, black trousers, armed with sabres, machetes and spears, torches in hand. THE PRISM — black dodecahedron crystal, cracks of golden light, glowing silver edges, in the steel case.
+Shot by shot:
+0-3 s: Ulas lands in front of him from the roof of the building in a burst of violet darkness; chains of violet darkness wrap around Riyad's wrists and bind them behind his back like handcuffs; the soldiers force him to his knees.
+3-8 s: Ulas punches him in the face, then shoves him face down onto the asphalt and stomps on his head and back, again and again, his foot wrapped in darkness; Riyad does not scream, teeth clenched.
+8-12 s: Chady's point of view: blurred vision going in and out of focus, his hand resting in a dark puddle on the truck floor; in the distance, through the blur, Riyad on the ground under Ulas's foot.
+12-16 s: Riyad, cheek against the asphalt, sees that Chady has opened his eyes; he shouts at him.
+16-19 s: Chady drags himself to the case, opens it with a trembling hand and lays his palm on the Prism.
+19-23 s: the Prism flares with a blinding golden light that wraps around Chady; Ulas turns and reaches out toward him, too late: Chady vanishes in a golden flash with the case.
+23-27 s: setting B, a golden flash lights up the empty hangar; Chady falls heavily onto the concrete, the case clutched to him, gasping; the hanging lamp swings above him.
+Dialogue:
+1-3 s, ULAS (cold voice): 「お前の負けだ、リヤド。」
+6-8 s, ULAS (between blows): 「全部…妹のためだ。」
+12-16 s, RIYAD (shouting): 「チャディ！プリズムを持って逃げろ！」
+17-19 s, CHADY (breathless): 「…リヤド…」
+No on-screen text.
+```
+Subtitles: "You lost, Riyad." / "All of this… is for my sister." / "CHADY! Take the Prism and
 run!" / "…Riyad…"
-**If Kling refuses the beating:** keep the chains and Riyad on his knees, and replace 21-26 s with a
+**If Kling refuses the beating:** keep the chains and Riyad on his knees, and replace 3-8 s with a
 single kick from Ulas, shot against the light.
 
 ---
@@ -644,12 +661,13 @@ don't have to believe me. But I know where the Reserve is."
 | 4 | Riyad vs the Admiral: the demon, then the hybrid form | action |
 | 4b | The Admiral's end and the Prism | action then story |
 | 4c | The horn, the Prism, the shot at Chady and Ulas's army (30 s) | story then action |
-| 4d | Riyad's capture, Chady teleported by the Prism | action |
+| 4d | Riyad overwhelmed by Ulas's army (18 s) | action |
+| 4d2 | Riyad's capture, Chady teleported by the Prism (27 s) | action |
 | 4e | The price: the titan and the building (to be reworked) | action |
 | 5 | The righteous thieves: the distribution, Ulas returns, 「面白い」 | story |
 | 6 | Soleiman and the text message | action then suspense |
 
-**Total:** 8 × 45 s + 30 s + 30 s (prompt 4c) + 25 s (prompt 1b) + 25 s (prompt 1c) + 45 s (prompt 1d) + 30 s (prompt 1e) + 20 s (prompt 2b) + 8 s (prompt 2c) + 8 s (prompt 2d) + 8 s (prompt 2e) = 9 min 49, plus clips 1 to 3 (28 s), the already-generated bread
+**Total:** 7 × 45 s + 18 s + 27 s (prompts 4d and 4d2) + 30 s + 30 s (prompt 4c) + 25 s (prompt 1b) + 25 s (prompt 1c) + 45 s (prompt 1d) + 30 s (prompt 1e) + 20 s (prompt 2b) + 8 s (prompt 2c) + 8 s (prompt 2d) + 8 s (prompt 2e) = 9 min 49, plus clips 1 to 3 (28 s), the already-generated bread
 scene (12 s) and the title card (5 s): **about 10 min 34**.
 
 **Cut from the long version:** the Double scene is down to 15 s, the Kudo-Elyes dialogue becomes
