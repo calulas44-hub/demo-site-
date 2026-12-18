@@ -4,9 +4,9 @@ Version courte de l'épisode, pour **Kling 4.5 en clips de 45 secondes**. Elle r
 du **repas de Soleiman chez la famille**. Les clips 1 à 3 (Soleiman sous l'eau, la remontée, le
 quai) restent ceux de `saison2-episode1-prompts.md`.
 
-- **12 prompts : six de 45 s, deux de 30 s, deux de 25 s, un de 20 s et un de 8 s** = 6 min 48 (le prompt 1 fait 30 s car la scène du
+- **13 prompts : six de 45 s, deux de 30 s, deux de 25 s, un de 20 s et deux de 8 s** = 6 min 56 (le prompt 1 fait 30 s car la scène du
   pain est déjà générée). Avec les clips 1 à 3 (28 s), la scène du pain (12 s) et le carton
-  titre (5 s) : **environ 7 min 33**.
+  titre (5 s) : **environ 7 min 41**.
 - **Équilibre :** environ 2 minutes d'action (l'embuscade, le titan, Soleiman contre Chady)
   et 3 minutes d'histoire. Tous les rebondissements de la saison 2 sont gardés : la misère, la
   mort de Gita, le départ de Kudo, le Double, le martyr, le prix des combats, le tic d'Ulas, la
@@ -286,6 +286,32 @@ Sous-titre : « Qu'est-ce que tu regardes ? Rentre chez toi. »
 
 ---
 
+## Prompt 2 quater — Le bras de Naël (8 s) · action
+**Image de départ (Kling, première image) :** la dernière image du clip d'Adam Mokran (Naël de dos,
+Adam face à lui dans l'encadrement de la porte).
+**Références :** Naël, Adam Mokran.
+**Son :** pas de musique ; craquement de muscles, souffle de vapeur, impact sourd, puis silence.
+**Si Kling refuse :** remplace le plan 4-6 s par : « on ne voit que leurs ombres projetées sur le
+mur du couloir ; l'ombre du bras géant traverse celle d'Adam ; flash jaune ».
+
+```
+Durée : 8 s. Format 16:9. Style : animé japonais shōnen cinématographique, action intense, nuit, pénombre, éclairs jaunes.
+Décor : hall d'immeuble délabré la nuit, porte d'appartement ouverte, murs écaillés, faible lumière.
+Personnages : NAËL — de dos puis de profil, cheveux noirs très bouclés, petites lunettes rondes, barbe, t-shirt noir. ADAM MOKRAN — homme d'une cinquantaine d'années, corpulent, gros ventre, peau mate, cheveux noirs bouclés en bataille, bouc et moustache, débardeur blanc taché, gilet sans manches sombre.
+Plan par plan :
+0-2 s : image de départ ; Adam Mokran dans l'encadrement de la porte fait un pas vers Naël en grognant.
+2-4 s : le bras droit de Naël se transforme d'un coup : il gonfle et s'allonge jusqu'à trois fois sa taille, la peau laisse place à des muscles rouge sombre striés comme ceux d'un géant, une vapeur blanche brûlante s'en échappe, des étincelles jaunes crépitent autour.
+4-6 s : le poing géant file droit devant et traverse le ventre d'Adam Mokran ; un flash de lumière jaune et un nuage de vapeur masquent l'impact ; Adam est projeté contre le mur du fond, le regard figé.
+6-8 s : silence ; la vapeur se dissipe ; Naël retire lentement son bras, qui reprend sa taille normale en fumant ; gros plan sur son visage dans l'ombre, un verre de ses lunettes fêlé.
+Dialogue :
+0-2 s, ADAM MOKRAN (voix pâteuse) : 「まだいるのか…」
+6-8 s, NAËL (murmure) : 「お前のせいで、もう誰も泣かない。」
+Pas de musique de fond. Aucun sang. Pas d'enfant à l'image. Pas de texte à l'écran.
+```
+Sous-titres : « T'es encore là… » / « Plus personne ne pleurera à cause de toi. »
+
+---
+
 ## Prompt 3 — Le plan et l'embuscade (45 s) · histoire puis action
 **Références :** Naël, Riyad, Chady, l'Amirale.
 **Musique (Suno, ajoutée au montage dans CapCut) :** « melancholic oud, soft strings » jusqu'à 15 s, puis « epic dark anime orchestral, taiko drums, choir, fast tempo ».
@@ -414,13 +440,14 @@ Sous-titres : « C'est le chien d'Augustin ! Il a le même tic que Gita ! » / �
 | 2 | Le départ de Kudo et le Grand Maître | histoire |
 | 2 bis | Du toit à la cité (20 s) | transition |
 | 2 ter | Adam Mokran, le père alcoolique, chasse Naël (8 s) | histoire |
+| 2 quater | Naël transperce Adam Mokran de son bras géant (8 s) | action |
 | 3 | Le plan et l'embuscade | histoire puis action |
 | 4 | Le prix : le titan et l'immeuble | action |
 | 5 | Les voleurs justes : la distribution, le retour d'Ulas, 「面白い」 | histoire |
 | 6 | Soleiman et le SMS | action puis suspense |
 
-**Total :** 5 × 45 s + 30 s + 25 s (prompt 1 bis) + 25 s (prompt 1 ter) + 45 s (prompt 1 quater) + 30 s (prompt 1 quinquies) + 20 s (prompt 2 bis) + 8 s (prompt 2 ter) = 6 min 48, plus les clips 1 à 3 (28 s), la scène du pain déjà
-générée (12 s) et le carton titre (5 s) : **environ 7 min 33**.
+**Total :** 5 × 45 s + 30 s + 25 s (prompt 1 bis) + 25 s (prompt 1 ter) + 45 s (prompt 1 quater) + 30 s (prompt 1 quinquies) + 20 s (prompt 2 bis) + 8 s (prompt 2 ter) + 8 s (prompt 2 quater) = 6 min 56, plus les clips 1 à 3 (28 s), la scène du pain déjà
+générée (12 s) et le carton titre (5 s) : **environ 7 min 41**.
 
 **Coupé par rapport à la version longue :** la scène du Double est réduite à 15 s, le dialogue
 Kudo-Elyes devient un regard, le montage de la misère et la distribution sont raccourcis.
