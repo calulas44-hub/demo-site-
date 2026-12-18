@@ -491,3 +491,21 @@ générée (12 s) et le carton titre (5 s) : **environ 7 min 49**.
 **Coupé par rapport à la version longue :** la scène du Double est réduite à 15 s, le dialogue
 Kudo-Elyes devient un regard, le montage de la misère et la distribution sont raccourcis.
 Aucun rebondissement n'est perdu.
+
+---
+
+## Fiche : le démon de Riyad
+
+**Bloc à coller dans les prompts :**
+```
+LE DÉMON DE RIYAD — créature géante de 15 mètres, toujours derrière Riyad, comme une ombre qui se relève ; silhouette humanoïde massive aux épaules énormes et à la taille fine ; peau noire comme de la roche volcanique refroidie, craquelée de fissures de lave orange vif qui pulsent au rythme d'un cœur ; deux grandes cornes noires recourbées vers l'avant, aux pointes rougeoyantes ; visage sans nez ni bouche visibles, seulement deux yeux rouge braise aux pupilles fendues, identiques à ceux de Riyad ; immenses ailes membraneuses noires, déchirées sur les bords, dont les nervures brillent de lave ; mains à quatre doigts griffus ; des braises et une fumée noire s'échappent en permanence de son dos ; quand il bouge, la lave goutte de ses fissures et fait fumer le sol.
+```
+
+**Règles de mise en scène :**
+- **Lien avec Riyad :** il apparaît quand Riyad retire ses lunettes et que ses yeux virent au rouge
+  braise. Il bouge en même temps que lui : si Riyad lève le bras, le démon lève le sien.
+- **Couleurs :** noir, orange lave, rouge braise. Jamais de violet (Ulas) ni de vert (Kudo, Elyes).
+- **Lumière :** il éclaire la scène par en dessous, en orange ; les visages autour prennent des
+  reflets chauds.
+- **Son :** grondement grave et continu, crépitement de lave, battements d'ailes lourds.
+- **Pour la saison 3 :** il ne parle jamais. Le jour où il dit 「面白い」, ce sera un choc.

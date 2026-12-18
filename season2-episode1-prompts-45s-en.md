@@ -486,3 +486,20 @@ scene (12 s) and the title card (5 s): **about 7 min 49**.
 
 **Cut from the long version:** the Double scene is down to 15 s, the Kudo-Elyes dialogue becomes
 a look, the poverty montage and the distribution are shorter. No twist is lost.
+
+---
+
+## Sheet: Riyad's demon
+
+**Block to paste into prompts:**
+```
+RIYAD'S DEMON — a 15-metre giant creature, always behind Riyad, like a shadow rising up; massive humanoid silhouette with huge shoulders and a narrow waist; skin black like cooled volcanic rock, cracked with bright orange lava fissures that pulse like a heartbeat; two large black horns curving forward, with glowing tips; a face with no visible nose or mouth, only two ember-red eyes with slit pupils, identical to Riyad's; immense black membranous wings, torn at the edges, their veins glowing with lava; four-fingered clawed hands; embers and black smoke constantly rise from its back; when it moves, lava drips from its cracks and makes the ground smoke.
+```
+
+**Staging rules:**
+- **Link with Riyad:** it appears when Riyad takes off his glasses and his eyes turn ember red.
+  It moves with him: if Riyad raises his arm, the demon raises its own.
+- **Colours:** black, lava orange, ember red. Never violet (Ulas) or green (Kudo, Elyes).
+- **Light:** it lights the scene from below, in orange; faces around it catch warm reflections.
+- **Sound:** a deep, constant rumble, crackling lava, heavy wingbeats.
+- **For season 3:** it never speaks. The day it says 「面白い」, it will be a shock.
