@@ -264,22 +264,25 @@ sombre, porte métallique à gauche, porte grillagée à droite.
 **Références :** Naël, Adam Mokran.
 **Légende (CapCut) :** « ADAM MOKRAN » en bas de l'écran, de 3 à 7 s, police blanche sobre,
 sans fond, comme une présentation de personnage.
-**Son :** pas de musique, uniquement la porte, la voix et le silence.
+**Son :** pas de musique ; bruitage de bouteilles vides qui s'entrechoquent quand la porte s'ouvre (ajouté dans CapCut).
 
 ```
-Durée : 8 s. Format 16:9. Style : animé japonais shōnen cinématographique, réaliste, nuit, pénombre froide, ambiance lourde.
-Décor : hall d'immeuble délabré la nuit (image de départ), murs écaillés, porte métallique à gauche, porte vitrée grillagée à droite, faible lumière.
-Personnages : LES DEUX GARÇONS — environ 7 ans, cheveux noirs courts, sweats sombres, t-shirts clairs, assis en tailleur, tête baissée. ADAM MOKRAN (le père) — homme d'origine maghrébine d'une cinquantaine d'années, gros et ventru, peau mate luisante de sueur, cheveux noirs bouclés gras et en bataille, bouc et moustache mal taillés, maillot de corps taché et troué tendu sur son ventre, gilet usé, mains sales, yeux rouges et cernés, une bouteille de verre à la main, démarche titubante. NAËL — vu de dos au premier plan, cheveux noirs très bouclés, petites lunettes rondes, torse nu couvert de bleus.
+Durée : 8 s. Format 16:9. Style : dessin animé japonais, nuit, lumière bleutée douce, ambiance calme et mélancolique.
+Décor : hall d'immeuble ancien la nuit (image de départ), murs écaillés, porte métallique à gauche, porte vitrée à droite, faible lumière.
+Personnages : DEUX GARÇONS — cheveux noirs courts, sweats sombres, assis en tailleur, calmes, ils regardent le sol. ADAM MOKRAN — homme d'une cinquantaine d'années, corpulent, gros ventre, peau mate, cheveux noirs bouclés en bataille, bouc et moustache, maillot de corps froissé et taché sous un vieux gilet, air fatigué et grognon, yeux cernés. NAËL — vu de dos au premier plan, cheveux noirs très bouclés, petites lunettes rondes, t-shirt noir.
 Plan par plan :
-0-2 s : image de départ ; les deux garçons immobiles, tête baissée ; la silhouette de Naël de dos, floue, au premier plan.
-2-4 s : la porte métallique de gauche s'ouvre d'un coup en grinçant ; Adam Mokran apparaît en titubant, son gros ventre dans l'encadrement de la porte, bouteille à la main ; les deux garçons sursautent et se recroquevillent l'un contre l'autre.
-4-7 s : Adam Mokran fixe Naël, pointe la bouteille vers lui et crie.
-7-8 s : gros plan sur le visage de Naël ; ses lunettes reflètent la faible lumière, des étincelles jaunes crépitent entre ses doigts serrés.
+0-2 s : image de départ ; les deux garçons assis calmement ; la silhouette de Naël de dos, floue, au premier plan.
+2-4 s : la porte métallique de gauche s'ouvre lentement ; Adam Mokran apparaît dans l'encadrement, son gros ventre remplit la porte, derrière lui un appartement en désordre.
+4-7 s : il regarde Naël d'un air grognon et lui fait signe de partir d'un geste de la main.
+7-8 s : gros plan sur le visage de Naël ; ses lunettes reflètent la lumière, il serre le poing.
 Dialogue :
-4-7 s, ADAM MOKRAN (voix pâteuse, crie) : 「何見てんだ。失せろ！」
-Aucune musique de fond : uniquement dialogues, bruitages et ambiance. Aucun sang. Aucune violence sur les enfants. Aucun texte à l'écran.
+4-7 s, ADAM MOKRAN (voix grave et fatiguée) : 「何見てんだ。帰れ。」
+Pas de musique de fond. Pas de texte à l'écran.
 ```
-Sous-titre : « Qu'est-ce que tu regardes ? Dégage ! »
+**Si Kling refuse encore :** génère Adam Mokran seul (porte qui s'ouvre, geste de la main, sans
+les enfants à l'image), puis monte-le dans CapCut entre ton image des garçons et le gros plan sur
+Naël. L'alcool passe par le bruitage : bouteilles qui s'entrechoquent quand la porte s'ouvre.
+Sous-titre : « Qu'est-ce que tu regardes ? Rentre chez toi. »
 
 ---
 

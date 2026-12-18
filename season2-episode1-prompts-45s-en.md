@@ -260,22 +260,25 @@ hall, metal door on the left, barred door on the right.
 **References:** Naël, Adam Mokran.
 **Caption (CapCut):** "ADAM MOKRAN" at the bottom of the screen, from 3 to 7 s, plain white
 font, no background, as a character introduction.
-**Sound:** no music, only the door, the voice and silence.
+**Sound:** no music; sound of empty bottles clinking as the door opens (added in CapCut).
 
 ```
-Duration: 8 s. Format 16:9. Style: cinematic shōnen Japanese anime, realistic, night, cold half-light, heavy mood.
-Setting: run-down building entrance hall at night (start frame), peeling walls, metal door on the left, barred glass door on the right, dim light.
-Characters: THE TWO BOYS — about 7 years old, short black hair, dark hoodies, light t-shirts, sitting cross-legged, heads down. ADAM MOKRAN (the father) — North African man in his fifties, fat with a big belly, olive skin shiny with sweat, greasy messy black curly hair, untrimmed goatee and moustache, stained torn vest stretched over his belly, worn cardigan, dirty hands, red-rimmed tired eyes, a glass bottle in his hand, staggering. NAËL — seen from behind in the foreground, very curly black hair, small round glasses, bare chest covered in bruises.
+Duration: 8 s. Format 16:9. Style: Japanese animation, night, soft bluish light, calm and melancholic mood.
+Setting: old building entrance hall at night (start frame), peeling walls, metal door on the left, glass door on the right, dim light.
+Characters: TWO BOYS — short black hair, dark hoodies, sitting cross-legged, calm, looking at the floor. ADAM MOKRAN — man in his fifties, heavyset, big belly, olive skin, messy curly black hair, goatee and moustache, wrinkled stained vest under an old cardigan, tired and grumpy look, dark circles under his eyes. NAËL — seen from behind in the foreground, very curly black hair, small round glasses, black t-shirt.
 Shot by shot:
-0-2 s: start frame; the two boys still, heads down; Naël's silhouette from behind, blurred, in the foreground.
-2-4 s: the metal door on the left bangs open with a creak; Adam Mokran appears, staggering, his big belly filling the doorway, bottle in hand; the two boys flinch and huddle against each other.
-4-7 s: Adam Mokran stares at Naël, points the bottle at him and shouts.
-7-8 s: close-up on Naël's face; his glasses reflect the dim light, yellow sparks crackle between his clenched fingers.
+0-2 s: start frame; the two boys sitting calmly; Naël's silhouette from behind, blurred, in the foreground.
+2-4 s: the metal door on the left slowly opens; Adam Mokran appears in the doorway, his big belly filling the frame, a messy apartment behind him.
+4-7 s: he looks at Naël grumpily and waves him away with his hand.
+7-8 s: close-up on Naël's face; his glasses reflect the light, he clenches his fist.
 Dialogue:
-4-7 s, ADAM MOKRAN (slurred voice, shouting): 「何見てんだ。失せろ！」
-No background music: only dialogue, sound effects and ambience. No blood. No violence toward the children. No on-screen text.
+4-7 s, ADAM MOKRAN (deep, tired voice): 「何見てんだ。帰れ。」
+No background music. No on-screen text.
 ```
-Subtitle: "What are you looking at? Get lost!"
+**If Kling still refuses:** generate Adam Mokran alone (door opening, hand gesture, no children in
+frame), then cut him in CapCut between your image of the boys and the close-up on Naël. The
+drinking comes through sound: empty bottles clinking as the door opens.
+Subtitle: "What are you looking at? Go home."
 
 ---
 
