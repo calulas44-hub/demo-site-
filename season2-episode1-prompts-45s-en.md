@@ -381,7 +381,7 @@ we take it." / "…Come on." / "Halt, terrorists." / "Shut up."
 the demon towering behind him in front of the trucks.
 **Reference image:** the character sheet (Riyad far right).
 **Music (Suno, added in the CapCut edit):** "epic dark anime orchestral, taiko drums, choir, fast
-tempo", cut dead at 34 s for the impact of the breaking saber.
+tempo", cut dead at 37 s for the impact of the breaking saber.
 
 ```
 The attached images are only references for the characters' faces and appearance. They must not appear as they are in the video: do not reuse them as a shot, a background or a still frame. No background music: only dialogue, sound effects and ambient sound.
@@ -390,25 +390,36 @@ Duration: 45 s. Format 16:9. Style: cinematic shōnen Japanese anime, top-qualit
 Setting: coastal road at night, cliffs and sea, convoy of stopped white armored trucks, headlights on, asphalt cracking as the fight goes on.
 Characters: RIYAD — the character on the right of the sheet; ember-red eyes with slit pupils, red-orange aura full of embers. THE ADMIRAL — tall woman, chin-length silver bob, white uniform, long white admiral coat with gold epaulettes, curved saber; her saber strikes send out blades of white energy; she moves so fast she leaves white afterimages. RIYAD'S DEMON — a 15-metre giant creature, massive humanoid silhouette with huge shoulders and a narrow waist; skin black like cooled volcanic rock, cracked with bright orange lava fissures that pulse like a heartbeat; two large black horns curving forward, with glowing tips; a face with no visible nose or mouth, only two ember-red eyes with slit pupils; immense black membranous wings, torn at the edges, their veins glowing with lava; four-fingered clawed hands. RIYAD IN HYBRID FORM — same face and build, but orange lava fissures run across his skin from his neck to his hands; a curved black horn grows on the left side of his forehead; his right arm is covered in black volcanic rock up to the shoulder, ending in a four-clawed hand; two small torn black wings veined with lava on his back; his jacket has burned away, his white t-shirt is torn.
 Choreography shot by shot:
-0-3 s: start frame; the Admiral, from behind, slowly raises her saber; the demon lowers its head toward her, the lava in its fissures pulsing harder.
-3-7 s: the Admiral vanishes in a white flash and slashes diagonally at Riyad; the demon's giant hand slams down in front of him and takes the blow; a burst of white sparks and lava, the asphalt splits under their feet.
-7-11 s: Riyad charges, fist cocked; the demon makes exactly the same move at the same moment and its giant fist crushes the road where the Admiral stood; she has already leapt and is running along the demon's arm.
-11-15 s: reaching the demon's shoulder, she slashes once: a long white gash opens, lava gushes out; a deep rumble; at the same moment, Riyad winces and clutches his own shoulder.
-15-19 s: she lands behind Riyad, saber toward his neck; he spins and catches the blade bare-handed, lava sizzling on the steel; she kicks him away in the chest, he slides ten metres and drops to one knee.
-19-23 s: the Admiral walks forward slowly, saber lowered; Riyad, on one knee, looks up and smiles.
-23-29 s: the demon collapses into a whirlwind of fire and lava that pours into Riyad's back; Riyad stands up in a column of orange light; he takes his hybrid form: lava fissures on his skin, black horn on his forehead, clawed volcanic-rock right arm, small lava wings; his jacket burns to ash.
-29-34 s: very high-speed exchange: saber against rock arm, each clash releases a shockwave that blows out the trucks' windows; white and orange sparks alternate; the camera circles the two fighters.
-34-38 s: sudden silence; slow motion: the saber hits the rock arm head-on, cracks, then shatters into shards of steel spinning in the headlights.
-38-42 s: Riyad's clawed fist hits the Admiral square in the stomach; she is thrown against the grille of the lead truck, which buckles under the impact; she falls to her knees, coat torn, the hilt of her broken saber in her hand.
+0-2 s: start frame; the Admiral, from behind, raises her saber; the demon lowers its head toward her, the lava in its fissures pulsing harder.
+2-4 s: the Admiral vanishes in a white flash; three crossed blades of white energy fly toward Riyad; the demon's giant hand slams down in front of him and takes them in a burst of sparks and lava.
+4-6 s: she reappears to the side and slashes horizontally: a white blade cuts the truck behind Riyad in two; Riyad ducks, half the truck slides off and explodes in sparks.
+6-8 s: Riyad punches; the demon makes the same move at the same instant; its giant fist crushes the road, a crater opens, chunks of asphalt are flung into the air.
+8-10 s: the Admiral leaps from chunk to chunk in mid-air, among the falling debris, her saber glowing white.
+10-12 s: the demon's other hand sweeps the air to catch her; she spins and slices off the tips of its claws, lava splashes.
+12-14 s: she runs along the demon's arm up to the shoulder and cuts it deeply: lava gushes out; at the same instant, Riyad winces and clutches his own shoulder.
+14-16 s: the demon spreads its wings in one beat; the gust knocks two trucks onto their sides and throws the Admiral high into the sky.
+16-18 s: in mid-air, upside down, she unleashes a volley of dozens of white crescents toward the ground; the road is shredded around Riyad.
+18-20 s: Riyad charges through the volley, the crescents graze his arms and tear his jacket; he leaps at her and strikes; she parries with the flat of her blade; the shockwave sends them flying apart; she lands crouching on a truck roof.
+20-22 s: she launches herself from the roof, saber toward his neck; he catches the blade bare-handed, lava sizzling on the steel; she kicks him in the chest, he slides ten metres and drops to one knee.
+22-24 s: the Admiral walks forward, saber lowered; Riyad, on one knee, looks up and smiles.
+24-28 s: the demon collapses into a whirlwind of fire and lava that pours into Riyad's back; he stands up in a column of orange light, in hybrid form: lava fissures on his skin, black horn on his forehead, clawed volcanic-rock right arm, small lava wings; his jacket burns to ash.
+28-30 s: Riyad vanishes and reappears in front of her: clawed uppercut; she blocks just in time, the shockwave blows out every truck window.
+30-33 s: very high-speed exchange, the camera circling them: a dozen clashes of saber against rock arm in three seconds, white afterimages and orange trails crisscrossing.
+33-35 s: she counterattacks with a spinning slash and cuts off one of Riyad's small wings; he grabs her wrist and throws her over a truck.
+35-37 s: she lands on her feet, sliding, then raises her saber with both hands: a gigantic twenty-metre blade of white energy forms around the steel; facing her, Riyad's rock arm swells and spits lava.
+37-39 s: they charge at each other; collision in the middle of the road; slow motion: the white blade cracks against the rock fist, then the saber shatters into shards of steel spinning in the headlights.
+39-42 s: Riyad's clawed fist hits the Admiral square in the stomach; she is thrown against the grille of the lead truck, which buckles under the impact; she falls to her knees, coat torn, the hilt of her broken saber in her hand.
 42-45 s: Riyad stands over her, steam rising from his lava fissures, his hybrid form flickering; the Admiral looks up at him and gives a faint smile.
 Dialogue:
-19-22 s, THE ADMIRAL (calm voice): 「その悪魔は、お前の弱点だ。」
-27-29 s, RIYAD (deep voice, doubled): 「違う。俺たちは一つだ。」
+22-24 s, THE ADMIRAL (calm voice): 「その悪魔は、お前の弱点だ。」
+26-28 s, RIYAD (deep voice, doubled): 「違う。俺たちは一つだ。」
+35-37 s, THE ADMIRAL (shouting): 「終わりだ！」
+37-38 s, RIYAD (roaring): 「うおおおっ！」
 43-45 s, THE ADMIRAL (out of breath): 「…ソレイマンの言った通りだ。」
 No on-screen text.
 ```
 Subtitles: "That demon is your weakness." / "No. He and I are one." /
-"…Just as Soleiman said."
+"It's over!" / "RAAAH!" / "…Just as Soleiman said."
 
 ---
 

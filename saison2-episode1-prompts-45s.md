@@ -384,7 +384,7 @@ Marine. Ce soir, on le prend. » / « …Approchez. » / « Halte, terroristes. 
 le démon dressé derrière lui devant les camions.
 **Image de référence :** la planche de personnages (Riyad tout à droite).
 **Musique (Suno, ajoutée au montage dans CapCut) :** « epic dark anime orchestral, taiko drums,
-choir, fast tempo », coupée net à 34 s pour l'impact du sabre qui se brise.
+choir, fast tempo », coupée net à 37 s pour l'impact du sabre qui se brise.
 
 ```
 Les images jointes servent uniquement de référence pour le visage et l'apparence des personnages. Elles ne doivent pas apparaître telles quelles dans la vidéo : ne pas les reprendre comme plan, comme décor ou comme image fixe. Aucune musique de fond : uniquement les dialogues, les bruitages et le son d'ambiance.
@@ -393,25 +393,36 @@ Durée : 45 s. Format 16:9. Style : animé japonais shōnen cinématographique, 
 Décor : route côtière la nuit, falaises et mer, convoi de camions blindés blancs arrêtés, phares allumés, asphalte qui se fissure au fil du combat.
 Personnages : RIYAD — le personnage de droite de la planche ; yeux rouge braise aux pupilles fendues, aura rouge orangé chargée de braises. L'AMIRALE — grande femme, cheveux argentés mi-longs au carré, uniforme blanc, long manteau blanc d'amiral à épaulettes dorées, sabre courbe ; ses coups de sabre projettent des lames d'énergie blanche ; elle se déplace si vite qu'elle laisse des images rémanentes blanches. LE DÉMON DE RIYAD — créature géante de 15 mètres, silhouette humanoïde massive aux épaules énormes et à la taille fine ; peau noire comme de la roche volcanique refroidie, craquelée de fissures de lave orange vif qui pulsent au rythme d'un cœur ; deux grandes cornes noires recourbées vers l'avant, aux pointes rougeoyantes ; visage sans nez ni bouche visibles, seulement deux yeux rouge braise aux pupilles fendues ; immenses ailes membraneuses noires, déchirées sur les bords, dont les nervures brillent de lave ; mains à quatre doigts griffus. RIYAD EN FORME HYBRIDE — même visage et même carrure, mais des fissures de lave orange lui parcourent la peau du cou jusqu'aux mains ; une corne noire recourbée pousse sur le côté gauche de son front ; son bras droit est recouvert de roche volcanique noire jusqu'à l'épaule, terminé par une main à quatre griffes ; deux petites ailes noires déchirées, veinées de lave, dans son dos ; sa veste a brûlé, son t-shirt blanc est déchiré.
 Chorégraphie plan par plan :
-0-3 s : image de départ ; l'Amirale, de dos, lève lentement son sabre ; le démon baisse la tête vers elle, la lave de ses fissures pulse plus fort.
-3-7 s : l'Amirale disparaît dans un éclair blanc et frappe Riyad en diagonale ; la main géante du démon s'abat devant lui et encaisse le coup ; gerbe d'étincelles blanches et de lave, l'asphalte se fend sous leurs pieds.
-7-11 s : Riyad charge, poing armé ; le démon fait exactement le même geste au même instant et son poing géant écrase la route là où se tenait l'Amirale ; elle a déjà bondi et court le long du bras du démon.
-11-15 s : arrivée à l'épaule du démon, elle tranche d'un coup : une longue entaille blanche s'ouvre, la lave jaillit ; grondement sourd ; au même instant, Riyad grimace et se tient l'épaule.
-15-19 s : elle retombe derrière Riyad, sabre vers sa nuque ; il se retourne et attrape la lame à mains nues, la lave grésille sur l'acier ; elle le repousse d'un coup de pied à la poitrine, il glisse sur dix mètres et pose un genou à terre.
-19-23 s : l'Amirale s'avance lentement, sabre baissé ; Riyad, un genou au sol, relève la tête et sourit.
-23-29 s : le démon s'effondre en un tourbillon de feu et de lave qui s'engouffre dans le dos de Riyad ; Riyad se relève dans une colonne de lumière orange ; il prend sa forme hybride : fissures de lave sur la peau, corne noire sur le front, bras droit de roche volcanique griffu, petites ailes de lave ; sa veste part en cendres.
-29-34 s : échange à très grande vitesse : sabre contre bras de roche, chaque choc libère une onde de choc qui fait exploser les vitres des camions ; étincelles blanches et orange en alternance ; la caméra tourne autour des deux combattants.
-34-38 s : silence brutal ; ralenti : le sabre frappe le bras de roche de face, se fissure, puis vole en éclats d'acier qui tournoient dans la lumière des phares.
-38-42 s : le poing griffu de Riyad frappe l'Amirale en plein ventre ; elle est projetée contre la calandre du camion de tête, qui se plie sous l'impact ; elle tombe à genoux, le manteau déchiré, la garde du sabre brisé à la main.
+0-2 s : image de départ ; l'Amirale, de dos, lève son sabre ; le démon baisse la tête vers elle, la lave de ses fissures pulse plus fort.
+2-4 s : l'Amirale disparaît dans un éclair blanc ; trois lames d'énergie blanche croisées filent vers Riyad ; la main géante du démon s'abat devant lui et les encaisse dans une gerbe d'étincelles et de lave.
+4-6 s : elle réapparaît sur le côté et frappe à l'horizontale : une lame blanche coupe en deux le camion derrière Riyad ; Riyad se baisse, la moitié du camion glisse et explose en étincelles.
+6-8 s : Riyad frappe du poing ; le démon fait le même geste au même instant ; son poing géant écrase la route, un cratère s'ouvre, des blocs d'asphalte sont projetés en l'air.
+8-10 s : l'Amirale bondit de bloc en bloc dans les airs, au milieu des débris qui retombent, son sabre brillant de blanc.
+10-12 s : l'autre main du démon balaie l'air pour l'attraper ; elle tourne sur elle-même et tranche le bout de ses griffes, la lave gicle.
+12-14 s : elle court le long du bras du démon jusqu'à l'épaule et l'entaille profondément : la lave jaillit ; au même instant, Riyad grimace et se tient l'épaule.
+14-16 s : le démon déploie ses ailes d'un coup ; la bourrasque renverse deux camions sur le côté et projette l'Amirale haut dans le ciel.
+16-18 s : en plein vol, tête en bas, elle déchaîne une rafale de dizaines de croissants blancs vers le sol ; la route est hachée autour de Riyad.
+18-20 s : Riyad fonce à travers la rafale, les croissants frôlent ses bras et déchirent sa veste ; il saute vers elle et frappe ; elle pare avec le plat de sa lame ; l'onde de choc les envoie chacun d'un côté ; elle atterrit accroupie sur le toit d'un camion.
+20-22 s : elle se jette du toit, sabre vers sa nuque ; il attrape la lame à mains nues, la lave grésille sur l'acier ; elle le frappe d'un coup de pied à la poitrine, il glisse sur dix mètres et pose un genou à terre.
+22-24 s : l'Amirale s'avance, sabre baissé ; Riyad, un genou au sol, relève la tête et sourit.
+24-28 s : le démon s'effondre en un tourbillon de feu et de lave qui s'engouffre dans le dos de Riyad ; il se relève dans une colonne de lumière orange, en forme hybride : fissures de lave sur la peau, corne noire sur le front, bras droit de roche volcanique griffu, petites ailes de lave ; sa veste part en cendres.
+28-30 s : Riyad disparaît et réapparaît devant elle : uppercut griffu ; elle bloque de justesse, l'onde de choc fait exploser toutes les vitres des camions.
+30-33 s : échange à très grande vitesse, la caméra tourne autour d'eux : une dizaine de chocs sabre contre bras de roche en trois secondes, images rémanentes blanches et traînées orange qui s'entrecroisent.
+33-35 s : elle contre-attaque en tournoyant et tranche une des petites ailes de Riyad ; il lui attrape le poignet et la projette par-dessus un camion.
+35-37 s : elle retombe sur ses pieds en glissant, puis lève son sabre à deux mains : une gigantesque lame d'énergie blanche de vingt mètres se forme autour de l'acier ; en face, le bras de roche de Riyad gonfle et crache de la lave.
+37-39 s : ils chargent l'un vers l'autre ; collision au centre de la route ; ralenti : la lame blanche se fissure contre le poing de roche, puis le sabre vole en éclats d'acier qui tournoient dans la lumière des phares.
+39-42 s : le poing griffu de Riyad frappe l'Amirale en plein ventre ; elle est projetée contre la calandre du camion de tête, qui se plie sous l'impact ; elle tombe à genoux, le manteau déchiré, la garde du sabre brisé à la main.
 42-45 s : Riyad se tient au-dessus d'elle, la vapeur s'échappe de ses fissures de lave, sa forme hybride vacille ; l'Amirale relève la tête vers lui et esquisse un sourire.
 Dialogue :
-19-22 s, L'AMIRALE (voix calme) : 「その悪魔は、お前の弱点だ。」
-27-29 s, RIYAD (voix grave, double voix) : 「違う。俺たちは一つだ。」
+22-24 s, L'AMIRALE (voix calme) : 「その悪魔は、お前の弱点だ。」
+26-28 s, RIYAD (voix grave, double voix) : 「違う。俺たちは一つだ。」
+35-37 s, L'AMIRALE (crie) : 「終わりだ！」
+37-38 s, RIYAD (rugit) : 「うおおおっ！」
 43-45 s, L'AMIRALE (souffle court) : 「…ソレイマンの言った通りだ。」
 Aucun texte à l'écran.
 ```
 Sous-titres : « Ce démon, c'est ta faiblesse. » / « Non. Lui et moi, on ne fait qu'un. » /
-« …C'est bien ce que disait Soleiman. »
+« C'est fini ! » / « RAAAH ! » / « …C'est bien ce que disait Soleiman. »
 
 ---
 
