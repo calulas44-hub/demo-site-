@@ -4,9 +4,9 @@ English version of `saison2-episode1-prompts-45s.md`. Short version of the episo
 **Kling 4.5 in 45-second clips**. It picks up at **Soleiman's meal with the family**. Clips 1 to
 3 (Soleiman underwater, the ascent, the quay) stay as in `season2-episode1-prompts-en.md`.
 
-- **15 prompts: five of 45 s, three of 30 s, two of 25 s, one of 20 s, one of 15 s and three of 8 s** = 7 min 04 (prompt 1 is 30 s because the bread
+- **16 prompts: five of 45 s, two of 30 s, two of 25 s, one of 20 s, two of 15 s, one of 10 s and three of 8 s** = 6 min 59 (prompt 1 is 30 s because the bread
   scene is already generated). With clips 1 to 3 (28 s), the bread scene (12 s) and the title
-  card (5 s): **about 7 min 49**.
+  card (5 s): **about 7 min 44**.
 - **Balance:** about 2 minutes of action (the ambush, the titan, Soleiman vs Chady) and
   3 minutes of story. Every season 2 twist is kept: the poverty, Gita's death, Kudo leaving,
   the Double, the martyr, the price of the fights, Ulas's catchphrase, the Reserve and the text.
@@ -358,24 +358,42 @@ Subtitles: "You brought kids here?" / "Their father's not coming back." /
 
 ---
 
-## Prompt 3b — The ambush (30 s) · action
-**References:** Riyad, Chady, the Admiral.
+## Prompt 3b — Riyad faces the convoy (15 s) · action
+**References:** Riyad.
 **Music (Suno, added in the CapCut edit):** "epic dark anime orchestral, taiko drums, choir, fast tempo".
 
 ```
-Duration: 30 s. Format 16:9. Style: Japanese shōnen anime, night, epic action.
+Duration: 15 s. Format 16:9. Style: Japanese shōnen anime, night, epic action.
 Setting: coastal road at night, cliffs and sea, a bridge over the road, convoy of white armored trucks escorted by soldiers in white uniforms.
-Characters: RIYAD — massive build, black beard, glasses, white t-shirt, navy-blue jacket. CHADY — short curly black hair, goatee, blue jiu-jitsu gi, black belt. THE ADMIRAL — tall woman, short silver hair, white uniform, long white admiral coat with gold epaulettes, curved saber. A giant demon: black skin cracked with orange lava, large horns, immense wings.
+Characters: RIYAD — massive build, black beard, glasses, white t-shirt, navy-blue jacket. A giant demon: black skin cracked with orange lava, large horns, immense wings. Soldiers in white uniforms.
 Shot by shot:
-0-5 s: aerial view of the convoy; Riyad, alone in the middle of the road facing the headlights, takes off his glasses.
-5-9 s: extreme close-up, his irises turn ember red, his pupils narrow into slits like a wild beast's, a red-orange aura full of embers surrounds him.
-9-16 s: the giant demon rises behind him, wings spread, the lava lights up the road; the first truck skids to a stop, soldiers take aim.
-16-24 s: Chady jumps from the bridge, takes a soldier down by grabbing his leg, throws a second one over his hip and disarms him with an arm lock.
-24-30 s: the Admiral steps out of the lead vehicle and draws her saber; tense shot / reverse shot with Riyad.
+0-4 s: aerial view of the convoy speeding along the coastal road; Riyad, alone in the middle of the road facing the headlights, takes off his glasses.
+4-7 s: extreme close-up, his irises turn ember red, his pupils narrow into slits like a wild beast's, a red-orange aura full of embers surrounds him.
+7-12 s: the giant demon rises behind him, wings spread, the lava lights up the whole road.
+12-15 s: the first truck skids to a stop in a shower of sparks; soldiers jump out of the vehicles and take aim.
 Dialogue:
-25-28 s, THE ADMIRAL: 「止まれ、テロリストども。」
-28-30 s, RIYAD: 「黙れ。」
-No background music: only dialogue, sound effects and ambience. No blood. No text on screen.
+5-7 s, RIYAD (deep voice): 「…来い。」
+No background music: only dialogue, sound effects and ambience. No on-screen text.
+```
+Subtitle: "…Come on."
+
+---
+
+## Prompt 3c — Chady and the Admiral (10 s) · action
+**References:** Chady, Riyad, the Admiral.
+
+```
+Duration: 10 s. Format 16:9. Style: Japanese shōnen anime, night, fast and crisp action.
+Setting: coastal road at night, bridge over the road, stopped white armored trucks, headlights, orange glow of the demon.
+Characters: CHADY — short curly black hair, goatee, blue jiu-jitsu gi, black belt. RIYAD — massive build, black beard, white t-shirt, navy-blue jacket, ember-red eyes, red-orange aura. THE ADMIRAL — tall woman, short silver hair, white uniform, long white admiral coat with gold epaulettes, curved saber. Soldiers in white uniforms.
+Shot by shot:
+0-4 s: Chady jumps from the bridge, lands on a soldier by grabbing his leg and takes him to the ground, then throws a second soldier over his hip.
+4-6 s: he disarms that soldier with an arm lock; the rifle slides across the asphalt.
+6-10 s: the door of the lead vehicle opens; the Admiral steps out and slowly draws her curved saber; tense shot / reverse shot with Riyad.
+Dialogue:
+7-9 s, THE ADMIRAL: 「止まれ、テロリストども。」
+9-10 s, RIYAD: 「黙れ。」
+No background music: only dialogue, sound effects and ambience. No on-screen text.
 ```
 Subtitles: "Halt, terrorists." / "Shut up."
 
@@ -482,13 +500,14 @@ don't have to believe me. But I know where the Reserve is."
 | 2d | Naël runs Adam Mokran through with his giant arm (8 s) | action |
 | 2e | Naël holds out his hand to the two boys, cut to black (8 s) | story |
 | 3 | Back at the hangar with the children (15 s) | story |
-| 3b | The convoy ambush (30 s) | action |
+| 3b | Riyad faces the convoy (15 s) | action |
+| 3c | Chady and the Admiral (10 s) | action |
 | 4 | The price: the titan and the building | action |
 | 5 | The righteous thieves: the distribution, Ulas returns, 「面白い」 | story |
 | 6 | Soleiman and the text message | action then suspense |
 
-**Total:** 4 × 45 s + 15 s (prompt 3) + 30 s (prompt 3b) + 30 s + 25 s (prompt 1b) + 25 s (prompt 1c) + 45 s (prompt 1d) + 30 s (prompt 1e) + 20 s (prompt 2b) + 8 s (prompt 2c) + 8 s (prompt 2d) + 8 s (prompt 2e) = 7 min 04, plus clips 1 to 3 (28 s), the already-generated bread
-scene (12 s) and the title card (5 s): **about 7 min 49**.
+**Total:** 4 × 45 s + 15 s (prompt 3) + 15 s (prompt 3b) + 10 s (prompt 3c) + 30 s + 25 s (prompt 1b) + 25 s (prompt 1c) + 45 s (prompt 1d) + 30 s (prompt 1e) + 20 s (prompt 2b) + 8 s (prompt 2c) + 8 s (prompt 2d) + 8 s (prompt 2e) = 6 min 59, plus clips 1 to 3 (28 s), the already-generated bread
+scene (12 s) and the title card (5 s): **about 7 min 44**.
 
 **Cut from the long version:** the Double scene is down to 15 s, the Kudo-Elyes dialogue becomes
 a look, the poverty montage and the distribution are shorter. No twist is lost.
