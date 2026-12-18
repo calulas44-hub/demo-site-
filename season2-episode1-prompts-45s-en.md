@@ -4,9 +4,9 @@ English version of `saison2-episode1-prompts-45s.md`. Short version of the episo
 **Kling 4.5 in 45-second clips**. It picks up at **Soleiman's meal with the family**. Clips 1 to
 3 (Soleiman underwater, the ascent, the quay) stay as in `season2-episode1-prompts-en.md`.
 
-- **11 prompts: six of 45 s, two of 30 s, two of 25 s and one of 20 s** = 6 min 40 (prompt 1 is 30 s because the bread
+- **12 prompts: six of 45 s, two of 30 s, two of 25 s, one of 20 s and one of 8 s** = 6 min 48 (prompt 1 is 30 s because the bread
   scene is already generated). With clips 1 to 3 (28 s), the bread scene (12 s) and the title
-  card (5 s): **about 7 min 25**.
+  card (5 s): **about 7 min 33**.
 - **Balance:** about 2 minutes of action (the ambush, the titan, Soleiman vs Chady) and
   3 minutes of story. Every season 2 twist is kept: the poverty, Gita's death, Kudo leaving,
   the Double, the martyr, the price of the fights, Ulas's catchphrase, the Reserve and the text.
@@ -254,6 +254,29 @@ Subtitles: "Look. Half the city lives in the dark." / "…So this is our country
 
 ---
 
+## Prompt 2c — The father (8 s) · story
+**Start frame (Kling, first image):** the two boys sitting cross-legged in the dark entrance
+hall, metal door on the left, barred door on the right.
+**References:** Naël, the Father.
+**Sound:** no music, only the door, the voice and silence.
+
+```
+Duration: 8 s. Format 16:9. Style: cinematic shōnen Japanese anime, realistic, night, cold half-light, heavy mood.
+Setting: run-down building entrance hall at night (start frame), peeling walls, metal door on the left, barred glass door on the right, dim light.
+Characters: THE TWO BOYS — about 7 years old, short black hair, dark hoodies, light t-shirts, sitting cross-legged, heads down. THE FATHER — man in his fifties, unshaven, greasy messy hair, stained vest under a worn cardigan, red-rimmed tired eyes, a glass bottle in his hand, staggering. NAËL — seen from behind in the foreground, very curly black hair, small round glasses, bare chest covered in bruises.
+Shot by shot:
+0-2 s: start frame; the two boys still, heads down; Naël's silhouette from behind, blurred, in the foreground.
+2-4 s: the metal door on the left bangs open with a creak; the Father appears, staggering, bottle in hand; the two boys flinch and huddle against each other.
+4-7 s: the Father stares at Naël, points the bottle at him and shouts.
+7-8 s: close-up on Naël's face; his glasses reflect the dim light, yellow sparks crackle between his clenched fingers.
+Dialogue:
+4-7 s, THE FATHER (slurred voice, shouting): 「何見てんだ。失せろ！」
+No background music: only dialogue, sound effects and ambience. No blood. No violence toward the children. No on-screen text.
+```
+Subtitle: "What are you looking at? Get lost!"
+
+---
+
 ## Prompt 3 — The plan and the ambush (45 s) · story then action
 **References:** Naël, Riyad, Chady, the Admiral.
 **Music (Suno, added in the CapCut edit):** "melancholic oud, soft strings" until 15 s, then "epic dark anime orchestral, taiko drums, choir, fast tempo".
@@ -381,13 +404,14 @@ don't have to believe me. But I know where the Reserve is."
 | 1e | "You knew": Riyad and Kudo after the fight (30 s) | story |
 | 2 | Kudo leaves and the Grand Master | story |
 | 2b | From the roof to the estate (20 s) | transition |
+| 2c | The drunk father chases Naël away (8 s) | story |
 | 3 | The plan and the ambush | story then action |
 | 4 | The price: the titan and the building | action |
 | 5 | The righteous thieves: the distribution, Ulas returns, 「面白い」 | story |
 | 6 | Soleiman and the text message | action then suspense |
 
-**Total:** 5 × 45 s + 30 s + 25 s (prompt 1b) + 25 s (prompt 1c) + 45 s (prompt 1d) + 30 s (prompt 1e) + 20 s (prompt 2b) = 6 min 40, plus clips 1 to 3 (28 s), the already-generated bread
-scene (12 s) and the title card (5 s): **about 7 min 25**.
+**Total:** 5 × 45 s + 30 s + 25 s (prompt 1b) + 25 s (prompt 1c) + 45 s (prompt 1d) + 30 s (prompt 1e) + 20 s (prompt 2b) + 8 s (prompt 2c) = 6 min 48, plus clips 1 to 3 (28 s), the already-generated bread
+scene (12 s) and the title card (5 s): **about 7 min 33**.
 
 **Cut from the long version:** the Double scene is down to 15 s, the Kudo-Elyes dialogue becomes
 a look, the poverty montage and the distribution are shorter. No twist is lost.

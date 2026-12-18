@@ -4,9 +4,9 @@ Version courte de l'épisode, pour **Kling 4.5 en clips de 45 secondes**. Elle r
 du **repas de Soleiman chez la famille**. Les clips 1 à 3 (Soleiman sous l'eau, la remontée, le
 quai) restent ceux de `saison2-episode1-prompts.md`.
 
-- **11 prompts : six de 45 s, deux de 30 s, deux de 25 s et un de 20 s** = 6 min 40 (le prompt 1 fait 30 s car la scène du
+- **12 prompts : six de 45 s, deux de 30 s, deux de 25 s, un de 20 s et un de 8 s** = 6 min 48 (le prompt 1 fait 30 s car la scène du
   pain est déjà générée). Avec les clips 1 à 3 (28 s), la scène du pain (12 s) et le carton
-  titre (5 s) : **environ 7 min 25**.
+  titre (5 s) : **environ 7 min 33**.
 - **Équilibre :** environ 2 minutes d'action (l'embuscade, le titan, Soleiman contre Chady)
   et 3 minutes d'histoire. Tous les rebondissements de la saison 2 sont gardés : la misère, la
   mort de Gita, le départ de Kudo, le Double, le martyr, le prix des combats, le tic d'Ulas, la
@@ -258,6 +258,29 @@ Sous-titres : « Regarde. La moitié de la ville vit dans le noir. » / « …C'
 
 ---
 
+## Prompt 2 ter — Le père (8 s) · histoire
+**Image de départ (Kling, première image) :** les deux garçons assis en tailleur dans le hall
+sombre, porte métallique à gauche, porte grillagée à droite.
+**Références :** Naël, le Père.
+**Son :** pas de musique, uniquement la porte, la voix et le silence.
+
+```
+Durée : 8 s. Format 16:9. Style : animé japonais shōnen cinématographique, réaliste, nuit, pénombre froide, ambiance lourde.
+Décor : hall d'immeuble délabré la nuit (image de départ), murs écaillés, porte métallique à gauche, porte vitrée grillagée à droite, faible lumière.
+Personnages : LES DEUX GARÇONS — environ 7 ans, cheveux noirs courts, sweats sombres, t-shirts clairs, assis en tailleur, tête baissée. LE PÈRE — homme d'une cinquantaine d'années, mal rasé, cheveux gras en bataille, maillot de corps taché sous un gilet usé, yeux rouges et cernés, une bouteille de verre à la main, démarche titubante. NAËL — vu de dos au premier plan, cheveux noirs très bouclés, petites lunettes rondes, torse nu couvert de bleus.
+Plan par plan :
+0-2 s : image de départ ; les deux garçons immobiles, tête baissée ; la silhouette de Naël de dos, floue, au premier plan.
+2-4 s : la porte métallique de gauche s'ouvre d'un coup en grinçant ; le Père apparaît en titubant, bouteille à la main ; les deux garçons sursautent et se recroquevillent l'un contre l'autre.
+4-7 s : le Père fixe Naël, pointe la bouteille vers lui et crie.
+7-8 s : gros plan sur le visage de Naël ; ses lunettes reflètent la faible lumière, des étincelles jaunes crépitent entre ses doigts serrés.
+Dialogue :
+4-7 s, LE PÈRE (voix pâteuse, crie) : 「何見てんだ。失せろ！」
+Aucune musique de fond : uniquement dialogues, bruitages et ambiance. Aucun sang. Aucune violence sur les enfants. Aucun texte à l'écran.
+```
+Sous-titre : « Qu'est-ce que tu regardes ? Dégage ! »
+
+---
+
 ## Prompt 3 — Le plan et l'embuscade (45 s) · histoire puis action
 **Références :** Naël, Riyad, Chady, l'Amirale.
 **Musique (Suno, ajoutée au montage dans CapCut) :** « melancholic oud, soft strings » jusqu'à 15 s, puis « epic dark anime orchestral, taiko drums, choir, fast tempo ».
@@ -385,13 +408,14 @@ Sous-titres : « C'est le chien d'Augustin ! Il a le même tic que Gita ! » / �
 | 1 quinquies | « Tu savais » : Riyad et Kudo après le combat (30 s) | histoire |
 | 2 | Le départ de Kudo et le Grand Maître | histoire |
 | 2 bis | Du toit à la cité (20 s) | transition |
+| 2 ter | Le père alcoolique chasse Naël (8 s) | histoire |
 | 3 | Le plan et l'embuscade | histoire puis action |
 | 4 | Le prix : le titan et l'immeuble | action |
 | 5 | Les voleurs justes : la distribution, le retour d'Ulas, 「面白い」 | histoire |
 | 6 | Soleiman et le SMS | action puis suspense |
 
-**Total :** 5 × 45 s + 30 s + 25 s (prompt 1 bis) + 25 s (prompt 1 ter) + 45 s (prompt 1 quater) + 30 s (prompt 1 quinquies) + 20 s (prompt 2 bis) = 6 min 40, plus les clips 1 à 3 (28 s), la scène du pain déjà
-générée (12 s) et le carton titre (5 s) : **environ 7 min 25**.
+**Total :** 5 × 45 s + 30 s + 25 s (prompt 1 bis) + 25 s (prompt 1 ter) + 45 s (prompt 1 quater) + 30 s (prompt 1 quinquies) + 20 s (prompt 2 bis) + 8 s (prompt 2 ter) = 6 min 48, plus les clips 1 à 3 (28 s), la scène du pain déjà
+générée (12 s) et le carton titre (5 s) : **environ 7 min 33**.
 
 **Coupé par rapport à la version longue :** la scène du Double est réduite à 15 s, le dialogue
 Kudo-Elyes devient un regard, le montage de la misère et la distribution sont raccourcis.
