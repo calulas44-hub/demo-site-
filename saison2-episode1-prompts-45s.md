@@ -4,9 +4,9 @@ Version courte de l'épisode, pour **Kling 4.5 en clips de 45 secondes**. Elle r
 du **repas de Soleiman chez la famille**. Les clips 1 à 3 (Soleiman sous l'eau, la remontée, le
 quai) restent ceux de `saison2-episode1-prompts.md`.
 
-- **15 prompts : sept de 45 s, deux de 30 s, deux de 25 s, un de 20 s et trois de 8 s** = 7 min 49 (le prompt 1 fait 30 s car la scène du
+- **16 prompts : huit de 45 s, deux de 30 s, deux de 25 s, un de 20 s et trois de 8 s** = 8 min 34 (le prompt 1 fait 30 s car la scène du
   pain est déjà générée). Avec les clips 1 à 3 (28 s), la scène du pain (12 s) et le carton
-  titre (5 s) : **environ 8 min 34**.
+  titre (5 s) : **environ 9 min 19**.
 - **Équilibre :** environ 2 minutes d'action (l'embuscade, le titan, Soleiman contre Chady)
   et 3 minutes d'histoire. Tous les rebondissements de la saison 2 sont gardés : la misère, la
   mort de Gita, le départ de Kudo, le Double, le martyr, le prix des combats, le tic d'Ulas, la
@@ -426,22 +426,65 @@ Sous-titres : « Ce démon, c'est ta faiblesse. » / « Non. Lui et moi, on ne f
 
 ---
 
-## Prompt 4 bis — Le prix (45 s) · action
-**Références :** l'Amirale, Riyad, Naël, Elyes, Chady.
+## Prompt 4 bis — La fin de l'Amirale et le Prisme (45 s) · action puis histoire
+**Image de départ (Kling, première image) :** l'Amirale à genoux devant le camion défoncé, Riyad
+debout face à elle, le bras parcouru de lave.
+**Image de référence :** la planche de personnages (Chady à gauche, Riyad à droite).
+**Note :** l'artefact s'appelle **le Prisme** (「プリズム」). Ne pas écrire « tesseract » dans le
+prompt : c'est le nom d'un objet d'une autre œuvre, et Kling copierait son cube bleu.
+
+```
+Les images jointes servent uniquement de référence pour le visage et l'apparence des personnages. Elles ne doivent pas apparaître telles quelles dans la vidéo : ne pas les reprendre comme plan, comme décor ou comme image fixe. Aucune musique de fond : uniquement les dialogues, les bruitages et le son d'ambiance.
+Image de départ : l'Amirale à genoux devant le camion de tête défoncé, Riyad debout face à elle. Image de référence : planche de personnages ; CHADY est le personnage tout à gauche (kimono de jiu-jitsu bleu), RIYAD le personnage tout à droite (barbe noire, t-shirt blanc, pantalon noir).
+Durée : 45 s. Format 16:9. Style : animé japonais shōnen cinématographique, nuit, phares blancs des camions, contraste avec l'orange de la lave, ambiance lourde puis tension feutrée.
+Décor : route côtière la nuit, glissière de sécurité, mer en contrebas, convoi de camions blindés blancs arrêtés et cabossés, un camion couché sur le flanc qui fume, phares allumés.
+Personnages : RIYAD — le personnage de droite de la planche ; t-shirt déchiré, fissures de lave orange qui parcourent encore son bras droit. L'AMIRALE — grande femme, cheveux argentés mi-longs, uniforme blanc, long manteau blanc d'amiral à épaulettes dorées, manteau déchiré, la garde de son sabre brisé à la main. CHADY — le personnage de gauche de la planche ; kimono de jiu-jitsu bleu un peu débraillé. LES SOLDATS — une douzaine d'hommes en uniforme blanc et casque blanc, assommés. LE PRISME — un cristal noir translucide de la taille d'un poing, taillé en polyèdre à douze faces, parcouru de veines de lumière dorée qui tournent lentement à l'intérieur ; il flotte à un centimètre au-dessus d'un coussin de velours sombre, entouré de minuscules arcs d'éclairs dorés.
+Plan par plan :
+0-3 s : image de départ ; l'Amirale à genoux, tête baissée ; Riyad fait un pas vers elle, les fissures de lave de son bras pulsent.
+3-6 s : l'Amirale relève la tête vers lui, calme, un léger sourire.
+6-9 s : Riyad lève son bras droit ; la lave remonte jusqu'à son épaule, sa main se couvre de roche noire griffue ; derrière lui, la silhouette de son démon se dessine un instant dans la lumière des phares.
+9-12 s : plan large en contre-jour : deux silhouettes noires devant les phares ; le bras de Riyad s'abat ; un flash orange aveuglant masque l'impact.
+12-15 s : silence ; la garde du sabre brisé roule sur l'asphalte et s'arrête contre la chaussure de Riyad ; son bras redevient humain en fumant ; il ne se retourne pas.
+15-19 s : derrière lui, Chady arrive en marchant tranquillement et se tape les mains pour les épousseter ; derrière Chady, une douzaine de soldats en blanc assommés, empilés les uns sur les autres en un tas, casques éparpillés autour.
+19-22 s : Riyad regarde Chady par-dessus l'épaule, sans un mot, puis se tourne vers le camion de tête.
+22-26 s : Riyad attrape la porte blindée arrière du camion à une main et l'arrache dans un hurlement de métal ; il la jette sur le côté.
+26-30 s : à l'intérieur, des caisses et une mallette d'acier renforcée ; Chady l'ouvre ; une lumière dorée inonde leurs deux visages.
+30-35 s : gros plan sur le Prisme qui flotte au-dessus du velours, ses veines dorées tournent, de petits éclairs crépitent autour ; leurs deux visages se reflètent dans ses faces.
+35-39 s : Chady siffle et tend la main vers le Prisme ; Riyad lui saisit le poignet pour l'arrêter.
+39-43 s : Riyad referme la mallette d'un coup sec et la soulève.
+43-45 s : plan large : Riyad et Chady s'éloignent du convoi détruit, la mallette à la main, le tas de soldats et le camion qui fume derrière eux.
+Dialogue :
+3-6 s, L'AMIRALE (voix douce) : 「…ソレイマンに伝えろ。あいつは正しかった。」
+16-19 s, CHADY (détendu) : 「終わったか？こっちは片付いたぞ。」
+31-35 s, CHADY (souffle) : 「これ一つで何百万だぞ…しかも力までくれるらしい。」
+36-39 s, RIYAD : 「力なら、もうある。」
+39-43 s, RIYAD : 「闇市で売る。この国のガキどもが食えるようにな。」
+Aucun texte à l'écran.
+```
+Sous-titres : « …Dis à Soleiman… qu'il avait raison. » / « T'as fini ? De mon côté, c'est
+réglé. » / « Ce truc vaut des millions… et paraît qu'il donne des pouvoirs. » / « Des pouvoirs,
+j'en ai déjà. » / « On le vend au marché noir. Pour que les gosses de ce pays puissent manger. »
+**Si Kling refuse le plan 9-12 s :** garde seulement les silhouettes et le flash, sans montrer
+l'Amirale au moment de l'impact.
+
+---
+
+## Prompt 4 ter — Le prix (45 s) · action
+**Références :** Riyad, Naël, Elyes, Chady.
 **Musique (Suno) :** « epic dark anime orchestral, taiko drums, choir », puis silence brutal à 28 s.
 
 ```
 Durée : 45 s. Format 16:9. Style : animé japonais shōnen, combat spectaculaire qui tourne au tragique, nuit.
 Décor : route côtière la nuit, à côté d'un immeuble d'habitation de cinq étages aux fenêtres allumées.
-Personnages : L'AMIRALE — grande femme, cheveux argentés coupés court, uniforme blanc, long manteau blanc d'amiral à épaulettes dorées, sabre courbe. RIYAD — carrure massive, barbe noire, t-shirt blanc, veste bleu marine, yeux rouge braise, aura rouge orangé. NAËL — cheveux noirs très bouclés, petites lunettes rondes, barbe, torse nu couvert de bleus. ELYES — tenue blanche et verte, aura verte. CHADY — kimono de jiu-jitsu bleu.
+Personnages : RIYAD — carrure massive, barbe noire, t-shirt blanc, veste bleu marine, yeux rouge braise, aura rouge orangé. NAËL — cheveux noirs très bouclés, petites lunettes rondes, barbe, torse nu couvert de bleus. ELYES — tenue blanche et verte, aura verte. CHADY — kimono de jiu-jitsu bleu.
 Plan par plan :
-0-7 s : l'Amirale à genoux contre le camion de tête défoncé, la garde de son sabre brisé à la main ; Riyad, redevenu humain, haletant, de la vapeur s'échappant de sa peau, se retourne vers les autres camions.
+0-7 s : Riyad, la mallette d'acier à la main, et Chady s'éloignent du convoi ; derrière eux, les derniers camions démarrent en trombe pour fuir.
 7-11 s : les derniers camions font demi-tour pour fuir ; Naël retire ses lunettes, des éclairs jaunes crépitent autour de lui.
 11-17 s : explosion de lumière et de vapeur ; il devient une créature bestiale géante de 16 mètres, fourrure brun doré, veines dorées lumineuses, vapeur, il garde ses cheveux bouclés et sa barbe.
 17-22 s : la créature rattrape le dernier camion en deux enjambées et le soulève d'une main.
 22-28 s : en pivotant, son bras heurte la façade de l'immeuble ; la façade s'effondre en partie dans un énorme nuage de poussière.
 28-32 s : silence ; des habitants sortent en courant, couverts de poussière ; très gros plan sur les yeux de la créature qui s'écarquillent.
-32-36 s : Riyad crie vers elle ; derrière lui, l'Amirale, toujours à genoux, regarde la créature, livide.
+32-36 s : Riyad crie vers elle, la mallette serrée contre lui ; Chady reste figé.
 36-45 s : Naël, redevenu humain, à genoux dans la poussière, regarde ses mains ; derrière lui, Elyes soigne des habitants et Chady porte un enfant indemne.
 Dialogue :
 32-34 s, RIYAD : 「ナエル！」
@@ -528,12 +571,13 @@ Sous-titres : « C'est le chien d'Augustin ! Il a le même tic que Gita ! » / �
 | 2 quinquies | Naël tend la main aux deux garçons, noir (8 s) | histoire |
 | 3 | Le hangar avec les enfants, puis l'embuscade du convoi | histoire puis action |
 | 4 | Riyad contre l'Amirale : le démon, puis la forme hybride | action |
-| 4 bis | Le prix : le titan et l'immeuble | action |
+| 4 bis | La fin de l'Amirale et le Prisme | action puis histoire |
+| 4 ter | Le prix : le titan et l'immeuble | action |
 | 5 | Les voleurs justes : la distribution, le retour d'Ulas, 「面白い」 | histoire |
 | 6 | Soleiman et le SMS | action puis suspense |
 
-**Total :** 6 × 45 s + 30 s + 25 s (prompt 1 bis) + 25 s (prompt 1 ter) + 45 s (prompt 1 quater) + 30 s (prompt 1 quinquies) + 20 s (prompt 2 bis) + 8 s (prompt 2 ter) + 8 s (prompt 2 quater) + 8 s (prompt 2 quinquies) = 7 min 49, plus les clips 1 à 3 (28 s), la scène du pain déjà
-générée (12 s) et le carton titre (5 s) : **environ 8 min 34**.
+**Total :** 7 × 45 s + 30 s + 25 s (prompt 1 bis) + 25 s (prompt 1 ter) + 45 s (prompt 1 quater) + 30 s (prompt 1 quinquies) + 20 s (prompt 2 bis) + 8 s (prompt 2 ter) + 8 s (prompt 2 quater) + 8 s (prompt 2 quinquies) = 8 min 34, plus les clips 1 à 3 (28 s), la scène du pain déjà
+générée (12 s) et le carton titre (5 s) : **environ 9 min 19**.
 
 **Coupé par rapport à la version longue :** la scène du Double est réduite à 15 s, le dialogue
 Kudo-Elyes devient un regard, le montage de la misère et la distribution sont raccourcis.

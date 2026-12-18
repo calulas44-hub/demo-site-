@@ -4,9 +4,9 @@ English version of `saison2-episode1-prompts-45s.md`. Short version of the episo
 **Kling 4.5 in 45-second clips**. It picks up at **Soleiman's meal with the family**. Clips 1 to
 3 (Soleiman underwater, the ascent, the quay) stay as in `season2-episode1-prompts-en.md`.
 
-- **15 prompts: seven of 45 s, two of 30 s, two of 25 s, one of 20 s and three of 8 s** = 7 min 49 (prompt 1 is 30 s because the bread
+- **16 prompts: eight of 45 s, two of 30 s, two of 25 s, one of 20 s and three of 8 s** = 8 min 34 (prompt 1 is 30 s because the bread
   scene is already generated). With clips 1 to 3 (28 s), the bread scene (12 s) and the title
-  card (5 s): **about 8 min 34**.
+  card (5 s): **about 9 min 19**.
 - **Balance:** about 2 minutes of action (the ambush, the titan, Soleiman vs Chady) and
   3 minutes of story. Every season 2 twist is kept: the poverty, Gita's death, Kudo leaving,
   the Double, the martyr, the price of the fights, Ulas's catchphrase, the Reserve and the text.
@@ -423,22 +423,65 @@ Subtitles: "That demon is your weakness." / "No. He and I are one." /
 
 ---
 
-## Prompt 4b — The price (45 s) · action
-**References:** the Admiral, Riyad, Naël, Elyes, Chady.
+## Prompt 4b — The Admiral's end and the Prism (45 s) · action then story
+**Start frame (Kling, first image):** the Admiral on her knees in front of the crushed truck, Riyad
+standing over her, lava running along his arm.
+**Reference image:** the character sheet (Chady on the left, Riyad on the right).
+**Note:** the artifact is called **the Prism** (「プリズム」). Do not write "tesseract" in the prompt:
+it is the name of an object from another work, and Kling would copy its blue cube.
+
+```
+The attached images are only references for the characters' faces and appearance. They must not appear as they are in the video: do not reuse them as a shot, a background or a still frame. No background music: only dialogue, sound effects and ambient sound.
+Start frame: the Admiral on her knees in front of the crushed lead truck, Riyad standing facing her. Reference image: character sheet; CHADY is the character on the far left (blue jiu-jitsu gi), RIYAD the character on the far right (black beard, white t-shirt, black trousers).
+Duration: 45 s. Format 16:9. Style: cinematic shōnen Japanese anime, night, white truck headlights, contrast with the orange of the lava, heavy mood then hushed tension.
+Setting: coastal road at night, guardrail, sea below, convoy of stopped and dented white armored trucks, one truck lying on its side and smoking, headlights on.
+Characters: RIYAD — the character on the right of the sheet; torn t-shirt, orange lava fissures still running along his right arm. THE ADMIRAL — tall woman, chin-length silver hair, white uniform, long white admiral coat with gold epaulettes, torn coat, the hilt of her broken saber in her hand. CHADY — the character on the left of the sheet; slightly dishevelled blue jiu-jitsu gi. THE SOLDIERS — a dozen men in white uniforms and white helmets, knocked out. THE PRISM — a fist-sized translucent black crystal cut as a twelve-sided polyhedron, with veins of golden light slowly turning inside; it floats one centimetre above a dark velvet cushion, surrounded by tiny arcs of golden lightning.
+Shot by shot:
+0-3 s: start frame; the Admiral on her knees, head down; Riyad takes a step toward her, the lava fissures on his arm pulsing.
+3-6 s: the Admiral looks up at him, calm, with a slight smile.
+6-9 s: Riyad raises his right arm; the lava climbs to his shoulder, his hand becomes covered in black clawed rock; behind him, the silhouette of his demon appears for an instant in the headlights.
+9-12 s: wide backlit shot: two black silhouettes in front of the headlights; Riyad's arm comes down; a blinding orange flash hides the impact.
+12-15 s: silence; the hilt of the broken saber rolls across the asphalt and stops against Riyad's shoe; his arm turns human again, smoking; he does not turn around.
+15-19 s: behind him, Chady walks up calmly, slapping his hands together to dust them off; behind Chady, a dozen knocked-out soldiers in white piled on top of each other, helmets scattered around.
+19-22 s: Riyad glances at Chady over his shoulder without a word, then turns toward the lead truck.
+22-26 s: Riyad grabs the truck's armored rear door with one hand and rips it off with a scream of metal; he throws it aside.
+26-30 s: inside, crates and a reinforced steel case; Chady opens it; golden light floods both their faces.
+30-35 s: close-up on the Prism floating above the velvet, its golden veins turning, small lightning arcs crackling around it; both their faces reflected in its facets.
+35-39 s: Chady whistles and reaches for the Prism; Riyad grabs his wrist to stop him.
+39-43 s: Riyad snaps the case shut and lifts it.
+43-45 s: wide shot: Riyad and Chady walk away from the wrecked convoy, case in hand, the pile of soldiers and the smoking truck behind them.
+Dialogue:
+3-6 s, THE ADMIRAL (soft voice): 「…ソレイマンに伝えろ。あいつは正しかった。」
+16-19 s, CHADY (relaxed): 「終わったか？こっちは片付いたぞ。」
+31-35 s, CHADY (breathless): 「これ一つで何百万だぞ…しかも力までくれるらしい。」
+36-39 s, RIYAD: 「力なら、もうある。」
+39-43 s, RIYAD: 「闇市で売る。この国のガキどもが食えるようにな。」
+No on-screen text.
+```
+Subtitles: "…Tell Soleiman… he was right." / "You done? My side's handled." / "This thing's
+worth millions… and they say it gives you powers." / "I already have power." / "We sell it on the
+black market. So this country's kids can eat."
+**If Kling refuses the 9-12 s shot:** keep only the silhouettes and the flash, without showing the
+Admiral at the moment of impact.
+
+---
+
+## Prompt 4c — The price (45 s) · action
+**References:** Riyad, Naël, Elyes, Chady.
 **Music (Suno):** "epic dark anime orchestral, taiko drums, choir", then sudden silence at 28 s.
 
 ```
 Duration: 45 s. 16:9. Style: Japanese shōnen anime, spectacular fight turning tragic, night.
 Setting: coastal road at night, next to a five-storey apartment building with lit windows.
-Characters: THE ADMIRAL — tall woman, short silver hair, white uniform, long white admiral coat with gold epaulettes, curved saber. RIYAD — heavily built, black beard, white t-shirt, navy blue jacket, ember-red eyes, red-orange aura. NAËL — very curly black hair, small round glasses, beard, bare chest covered in bruises. ELYES — white and green outfit, green aura. CHADY — blue jiu-jitsu gi.
+Characters: RIYAD — heavily built, black beard, white t-shirt, navy blue jacket, ember-red eyes, red-orange aura. NAËL — very curly black hair, small round glasses, beard, bare chest covered in bruises. ELYES — white and green outfit, green aura. CHADY — blue jiu-jitsu gi.
 Shot by shot:
-0-7 s: the Admiral on her knees against the crushed lead truck, the hilt of her broken saber in her hand; Riyad, back to human form, panting, steam rising from his skin, turns toward the other trucks.
+0-7 s: Riyad, the steel case in hand, and Chady walk away from the convoy; behind them, the last trucks start up and speed off to flee.
 7-11 s: the last trucks turn around to flee; Naël takes off his glasses, yellow lightning crackles around him.
 11-17 s: burst of light and steam; he becomes a giant beast-like creature 16 meters tall, golden-brown fur, glowing golden veins, steam, keeping his curly hair and beard.
 17-22 s: the creature catches the last truck in two strides and lifts it with one hand.
 22-28 s: as it pivots, its arm hits the building's facade; the facade partly collapses in a huge cloud of dust.
 28-32 s: silence; residents run out covered in dust; extreme close-up on the creature's eyes widening.
-32-36 s: Riyad shouts up at it; behind him, the Admiral, still on her knees, stares at the creature, ashen.
+32-36 s: Riyad shouts up at it, the case held tight against him; Chady stands frozen.
 36-45 s: Naël, back in human form, on his knees in the dust, looks at his hands; behind him, Elyes heals residents and Chady carries an unharmed child.
 Dialogue:
 32-34 s, RIYAD: 「ナエル！」
@@ -524,12 +567,13 @@ don't have to believe me. But I know where the Reserve is."
 | 2e | Naël holds out his hand to the two boys, cut to black (8 s) | story |
 | 3 | The hangar with the children, then the convoy ambush | story then action |
 | 4 | Riyad vs the Admiral: the demon, then the hybrid form | action |
-| 4b | The price: the titan and the building | action |
+| 4b | The Admiral's end and the Prism | action then story |
+| 4c | The price: the titan and the building | action |
 | 5 | The righteous thieves: the distribution, Ulas returns, 「面白い」 | story |
 | 6 | Soleiman and the text message | action then suspense |
 
-**Total:** 6 × 45 s + 30 s + 25 s (prompt 1b) + 25 s (prompt 1c) + 45 s (prompt 1d) + 30 s (prompt 1e) + 20 s (prompt 2b) + 8 s (prompt 2c) + 8 s (prompt 2d) + 8 s (prompt 2e) = 7 min 49, plus clips 1 to 3 (28 s), the already-generated bread
-scene (12 s) and the title card (5 s): **about 8 min 34**.
+**Total:** 7 × 45 s + 30 s + 25 s (prompt 1b) + 25 s (prompt 1c) + 45 s (prompt 1d) + 30 s (prompt 1e) + 20 s (prompt 2b) + 8 s (prompt 2c) + 8 s (prompt 2d) + 8 s (prompt 2e) = 8 min 34, plus clips 1 to 3 (28 s), the already-generated bread
+scene (12 s) and the title card (5 s): **about 9 min 19**.
 
 **Cut from the long version:** the Double scene is down to 15 s, the Kudo-Elyes dialogue becomes
 a look, the poverty montage and the distribution are shorter. No twist is lost.
