@@ -4,9 +4,9 @@ English version of `saison2-episode1-prompts-45s.md`. Short version of the episo
 **Kling 4.5 in 45-second clips**. It picks up at **Soleiman's meal with the family**. Clips 1 to
 3 (Soleiman underwater, the ascent, the quay) stay as in `season2-episode1-prompts-en.md`.
 
-- **16 prompts: eight of 45 s, two of 30 s, two of 25 s, one of 20 s and three of 8 s** = 8 min 34 (prompt 1 is 30 s because the bread
+- **17 prompts: eight of 45 s, three of 30 s, two of 25 s, one of 20 s and three of 8 s** = 9 min 04 (prompt 1 is 30 s because the bread
   scene is already generated). With clips 1 to 3 (28 s), the bread scene (12 s) and the title
-  card (5 s): **about 9 min 19**.
+  card (5 s): **about 9 min 49**.
 - **Balance:** about 2 minutes of action (the ambush, the titan, Soleiman vs Chady) and
   3 minutes of story. Every season 2 twist is kept: the poverty, Gita's death, Kudo leaving,
   the Double, the martyr, the price of the fights, Ulas's catchphrase, the Reserve and the text.
@@ -466,7 +466,38 @@ Admiral at the moment of impact.
 
 ---
 
-## Prompt 4c — The price (45 s) · action
+## Prompt 4c — The horn, the Prism and the Doctor (30 s) · story
+**Start frame (Kling, first image):** Chady and Riyad in the open truck, the case between them,
+Riyad with his horn and red eye.
+**Reference image:** the character sheet (Chady on the left, Riyad on the right).
+
+```
+The attached images are only references for the characters' faces and appearance. They must not appear as they are in the video: do not reuse them as a shot, a background or a still frame. No background music: only dialogue, sound effects and ambient sound.
+Start frame: Chady and Riyad at the back of the open truck, the steel case between them. Reference image: character sheet; CHADY is the character on the far left, RIYAD the character on the far right.
+Duration: 30 s. Format 16:9. Style: cinematic shōnen Japanese anime, night, blue moonlight, then red and golden glows, muted tension.
+Setting: A) back of an open armored truck at night, wooden crates, metal floor, view of the coastal road and the sea; B) underground laboratory in half-light, metal tables, jars of green liquid, a lit screen.
+Characters: CHADY — the character on the left of the sheet; torn blue jiu-jitsu gi, sweat on his brow. RIYAD — the character on the right of the sheet; a curved black horn on the left side of his forehead, one glowing ember-red eye, a scar on his cheek, torn white t-shirt, navy-blue jacket in shreds. THE DOCTOR — thin elderly man in a white lab coat, face half in shadow, small round glasses reflecting the light, black gloves. THE PRISM — fist-sized translucent black crystal with twelve faces, veins of light inside, resting in the case.
+Shot by shot:
+0-4 s: start frame; Chady stares at Riyad without a word, worried; Riyad, hand resting on the case, catches his breath.
+4-8 s: Riyad notices his look, raises a hand to his forehead and touches the horn; he closes his eyes and clenches his teeth to make it disappear; the horn stays, his red eye pulses.
+8-12 s: Riyad jumps down from the truck and looks at the road, his back to Chady; behind him, Chady opens the case a crack.
+12-16 s: close-up on the Prism: its veins of light turn from gold to blood red and pulse in time with Riyad's eye; outside, Riyad's horn lights up, he puts a hand to his chest.
+16-18 s: Chady snaps the case shut, sweating; the red glow disappears.
+18-23 s: setting B, the Doctor in front of a screen showing a map of the coast; a red dot blinks on the road; he smiles, his glasses reflecting the red dot.
+23-27 s: setting A, a huge rumble shakes the truck, the crates slide; Riyad and Chady spin around.
+27-30 s: in the distance, behind the buildings, a gigantic silhouette rises in golden steam shot through with lightning.
+Dialogue:
+4-7 s, CHADY (low voice): 「…リヤド。お前、角が…」
+8-10 s, RIYAD (doubled, deep voice): 「…消えねえ。」
+20-23 s, THE DOCTOR (soft voice): 「面白い。」
+28-30 s, RIYAD: 「…ナエル？」
+No on-screen text.
+```
+Subtitles: "…Riyad. Your horn…" / "…It won't go away." / "Interesting." / "…Naël?"
+
+---
+
+## Prompt 4d — The price (45 s) · action
 **References:** Riyad, Naël, Elyes, Chady.
 **Music (Suno):** "epic dark anime orchestral, taiko drums, choir", then sudden silence at 28 s.
 
@@ -568,12 +599,13 @@ don't have to believe me. But I know where the Reserve is."
 | 3 | The hangar with the children, then the convoy ambush | story then action |
 | 4 | Riyad vs the Admiral: the demon, then the hybrid form | action |
 | 4b | The Admiral's end and the Prism | action then story |
-| 4c | The price: the titan and the building | action |
+| 4c | The horn, the Prism and the Doctor (30 s) | story |
+| 4d | The price: the titan and the building | action |
 | 5 | The righteous thieves: the distribution, Ulas returns, 「面白い」 | story |
 | 6 | Soleiman and the text message | action then suspense |
 
-**Total:** 7 × 45 s + 30 s + 25 s (prompt 1b) + 25 s (prompt 1c) + 45 s (prompt 1d) + 30 s (prompt 1e) + 20 s (prompt 2b) + 8 s (prompt 2c) + 8 s (prompt 2d) + 8 s (prompt 2e) = 8 min 34, plus clips 1 to 3 (28 s), the already-generated bread
-scene (12 s) and the title card (5 s): **about 9 min 19**.
+**Total:** 7 × 45 s + 30 s + 30 s (prompt 4c) + 25 s (prompt 1b) + 25 s (prompt 1c) + 45 s (prompt 1d) + 30 s (prompt 1e) + 20 s (prompt 2b) + 8 s (prompt 2c) + 8 s (prompt 2d) + 8 s (prompt 2e) = 9 min 04, plus clips 1 to 3 (28 s), the already-generated bread
+scene (12 s) and the title card (5 s): **about 9 min 49**.
 
 **Cut from the long version:** the Double scene is down to 15 s, the Kudo-Elyes dialogue becomes
 a look, the poverty montage and the distribution are shorter. No twist is lost.

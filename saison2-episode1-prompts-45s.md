@@ -4,9 +4,9 @@ Version courte de l'épisode, pour **Kling 4.5 en clips de 45 secondes**. Elle r
 du **repas de Soleiman chez la famille**. Les clips 1 à 3 (Soleiman sous l'eau, la remontée, le
 quai) restent ceux de `saison2-episode1-prompts.md`.
 
-- **16 prompts : huit de 45 s, deux de 30 s, deux de 25 s, un de 20 s et trois de 8 s** = 8 min 34 (le prompt 1 fait 30 s car la scène du
+- **17 prompts : huit de 45 s, trois de 30 s, deux de 25 s, un de 20 s et trois de 8 s** = 9 min 04 (le prompt 1 fait 30 s car la scène du
   pain est déjà générée). Avec les clips 1 à 3 (28 s), la scène du pain (12 s) et le carton
-  titre (5 s) : **environ 9 min 19**.
+  titre (5 s) : **environ 9 min 49**.
 - **Équilibre :** environ 2 minutes d'action (l'embuscade, le titan, Soleiman contre Chady)
   et 3 minutes d'histoire. Tous les rebondissements de la saison 2 sont gardés : la misère, la
   mort de Gita, le départ de Kudo, le Double, le martyr, le prix des combats, le tic d'Ulas, la
@@ -469,7 +469,38 @@ l'Amirale au moment de l'impact.
 
 ---
 
-## Prompt 4 ter — Le prix (45 s) · action
+## Prompt 4 ter — La corne, le Prisme et le Docteur (30 s) · histoire
+**Image de départ (Kling, première image) :** Chady et Riyad dans le camion ouvert, la mallette
+entre eux, Riyad avec sa corne et son œil rouge.
+**Image de référence :** la planche de personnages (Chady à gauche, Riyad à droite).
+
+```
+Les images jointes servent uniquement de référence pour le visage et l'apparence des personnages. Elles ne doivent pas apparaître telles quelles dans la vidéo : ne pas les reprendre comme plan, comme décor ou comme image fixe. Aucune musique de fond : uniquement les dialogues, les bruitages et le son d'ambiance.
+Image de départ : Chady et Riyad à l'arrière du camion ouvert, la mallette d'acier entre eux. Image de référence : planche de personnages ; CHADY est le personnage tout à gauche, RIYAD le personnage tout à droite.
+Durée : 30 s. Format 16:9. Style : animé japonais shōnen cinématographique, nuit, lumière bleue de la lune, puis lueurs rouges et dorées, tension sourde.
+Décor : A) arrière d'un camion blindé ouvert la nuit, caisses en bois, plancher en métal, vue sur la route côtière et la mer ; B) laboratoire souterrain dans la pénombre, tables métalliques, bocaux de liquide vert, un écran allumé.
+Personnages : CHADY — le personnage de gauche de la planche ; kimono de jiu-jitsu bleu déchiré, sueur sur le front. RIYAD — le personnage de droite de la planche ; une corne noire recourbée sur le côté gauche du front, un œil rouge braise lumineux, une cicatrice sur la joue, t-shirt blanc déchiré, veste bleu marine en lambeaux. LE DOCTEUR — homme mince et âgé en blouse blanche, visage à moitié dans l'ombre, petites lunettes rondes qui reflètent la lumière, gants noirs. LE PRISME — cristal noir translucide à douze faces, de la taille d'un poing, veines de lumière intérieures, posé dans la mallette.
+Plan par plan :
+0-4 s : image de départ ; Chady fixe Riyad sans rien dire, inquiet ; Riyad, la main posée sur la mallette, reprend son souffle.
+4-8 s : Riyad remarque son regard, porte la main à son front et touche la corne ; il ferme les yeux et serre les dents pour la faire disparaître ; la corne reste, son œil rouge pulse.
+8-12 s : Riyad saute du camion et regarde la route, dos à Chady ; derrière lui, Chady entrouvre la mallette.
+12-16 s : gros plan sur le Prisme : ses veines de lumière passent du doré au rouge sang et pulsent au même rythme que l'œil de Riyad ; dehors, la corne de Riyad s'illumine, il porte la main à sa poitrine.
+16-18 s : Chady referme la mallette d'un coup sec, en sueur ; la lueur rouge disparaît.
+18-23 s : décor B, le Docteur devant un écran qui affiche une carte de la côte ; un point rouge clignote sur la route ; il sourit, ses lunettes reflètent le point rouge.
+23-27 s : décor A, un grondement énorme fait trembler le camion, les caisses glissent ; Riyad et Chady se retournent d'un coup.
+27-30 s : au loin, derrière les immeubles, une silhouette gigantesque se dresse dans une vapeur dorée traversée d'éclairs.
+Dialogue :
+4-7 s, CHADY (voix basse) : 「…リヤド。お前、角が…」
+8-10 s, RIYAD (voix dédoublée, grave) : 「…消えねえ。」
+20-23 s, LE DOCTEUR (voix douce) : 「面白い。」
+28-30 s, RIYAD : 「…ナエル？」
+Aucun texte à l'écran.
+```
+Sous-titres : « …Riyad. Ta corne… » / « …Elle part pas. » / « Intéressant. » / « …Naël ? »
+
+---
+
+## Prompt 4 quater — Le prix (45 s) · action
 **Références :** Riyad, Naël, Elyes, Chady.
 **Musique (Suno) :** « epic dark anime orchestral, taiko drums, choir », puis silence brutal à 28 s.
 
@@ -572,12 +603,13 @@ Sous-titres : « C'est le chien d'Augustin ! Il a le même tic que Gita ! » / �
 | 3 | Le hangar avec les enfants, puis l'embuscade du convoi | histoire puis action |
 | 4 | Riyad contre l'Amirale : le démon, puis la forme hybride | action |
 | 4 bis | La fin de l'Amirale et le Prisme | action puis histoire |
-| 4 ter | Le prix : le titan et l'immeuble | action |
+| 4 ter | La corne, le Prisme et le Docteur (30 s) | histoire |
+| 4 quater | Le prix : le titan et l'immeuble | action |
 | 5 | Les voleurs justes : la distribution, le retour d'Ulas, 「面白い」 | histoire |
 | 6 | Soleiman et le SMS | action puis suspense |
 
-**Total :** 7 × 45 s + 30 s + 25 s (prompt 1 bis) + 25 s (prompt 1 ter) + 45 s (prompt 1 quater) + 30 s (prompt 1 quinquies) + 20 s (prompt 2 bis) + 8 s (prompt 2 ter) + 8 s (prompt 2 quater) + 8 s (prompt 2 quinquies) = 8 min 34, plus les clips 1 à 3 (28 s), la scène du pain déjà
-générée (12 s) et le carton titre (5 s) : **environ 9 min 19**.
+**Total :** 7 × 45 s + 30 s + 30 s (prompt 4 ter) + 25 s (prompt 1 bis) + 25 s (prompt 1 ter) + 45 s (prompt 1 quater) + 30 s (prompt 1 quinquies) + 20 s (prompt 2 bis) + 8 s (prompt 2 ter) + 8 s (prompt 2 quater) + 8 s (prompt 2 quinquies) = 9 min 04, plus les clips 1 à 3 (28 s), la scène du pain déjà
+générée (12 s) et le carton titre (5 s) : **environ 9 min 49**.
 
 **Coupé par rapport à la version longue :** la scène du Double est réduite à 15 s, le dialogue
 Kudo-Elyes devient un regard, le montage de la misère et la distribution sont raccourcis.
