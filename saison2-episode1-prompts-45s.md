@@ -4,7 +4,7 @@ Version courte de l'épisode, pour **Kling 4.5 en clips de 45 secondes**. Elle r
 du **repas de Soleiman chez la famille**. Les clips 1 à 3 (Soleiman sous l'eau, la remontée, le
 quai) restent ceux de `saison2-episode1-prompts.md`.
 
-- **14 prompts : six de 45 s, deux de 30 s, deux de 25 s, un de 20 s et trois de 8 s** = 7 min 04 (le prompt 1 fait 30 s car la scène du
+- **15 prompts : cinq de 45 s, trois de 30 s, deux de 25 s, un de 20 s, un de 15 s et trois de 8 s** = 7 min 04 (le prompt 1 fait 30 s car la scène du
   pain est déjà générée). Avec les clips 1 à 3 (28 s), la scène du pain (12 s) et le carton
   titre (5 s) : **environ 7 min 49**.
 - **Équilibre :** environ 2 minutes d'action (l'embuscade, le titan, Soleiman contre Chady)
@@ -337,32 +337,51 @@ Sous-titre : « …Venez. »
 
 ---
 
-## Prompt 3 — Le plan et l'embuscade (45 s) · histoire puis action
-**Références :** Naël, Riyad, Chady, l'Amirale.
-**Musique (Suno, ajoutée au montage dans CapCut) :** « melancholic oud, soft strings » jusqu'à 15 s, puis « epic dark anime orchestral, taiko drums, choir, fast tempo ».
+## Prompt 3 — Le retour au hangar (15 s) · histoire
+**Références :** Naël, Riyad, Chady, les deux garçons.
+**Son :** pas de musique ; lampe qui grésille, cuillère dans le bol, silence lourd.
 
 ```
-Durée : 45 s. Format 16:9. Style : animé japonais shōnen, nuit du début à la fin, réaliste et triste au début, puis action épique.
-Décor : A) cité populaire la nuit, hall d'immeuble éclairé par une seule bougie, rue dans le noir, pharmacie vide ; B) intérieur du hangar la nuit, une carte sur des caisses sous une lampe suspendue ; C) route côtière la nuit, falaises et mer, un pont au-dessus de la route, convoi de camions blindés blancs escortés par des soldats en uniforme blanc.
-Personnages : NAËL — cheveux noirs très bouclés, petites lunettes rondes, barbe, torse nu couvert de bleus. RIYAD — carrure massive, barbe noire, lunettes, t-shirt blanc, veste bleu marine. CHADY — cheveux noirs courts et bouclés, barbiche, kimono de jiu-jitsu bleu, ceinture noire. L'AMIRALE — grande femme, cheveux argentés coupés court, uniforme blanc, long manteau blanc d'amiral à épaulettes dorées, sabre courbe. Un démon géant : peau noire craquelée de lave orange, grandes cornes, ailes immenses.
+Durée : 15 s. Format 16:9. Style : animé japonais shōnen cinématographique, nuit, lumière chaude d'une lampe suspendue, ambiance grave.
+Décor : intérieur du hangar la nuit, caisses en bois, une carte dépliée sur des caisses sous une lampe suspendue, deux caisses vides à côté de la carte.
+Personnages : LES DEUX GARÇONS — environ 7 ans, cheveux noirs courts, sweats sombres, t-shirts clairs. NAËL — cheveux noirs très bouclés, barbe, petites lunettes rondes dont un verre est fêlé, t-shirt noir avec des taches sombres. CHADY — cheveux noirs courts et bouclés, barbiche, kimono de jiu-jitsu bleu, ceinture noire. RIYAD — carrure massive, barbe noire, lunettes, t-shirt blanc, veste bleu marine.
 Plan par plan :
-0-6 s : décor A, un petit garçon partage un bol presque vide avec sa petite sœur ; gros plan sur le poing de Naël qui se serre, des étincelles jaunes entre ses doigts.
-6-15 s : décor B, Riyad pose le doigt sur une route côtière de la carte ; autour de la carte, deux caisses vides là où s'asseyaient Kudo et Ulas ; Chady les regarde puis croise les bras ; Riyad relève la tête, sourire de défi.
-15-20 s : décor C, vue aérienne du convoi ; Riyad, seul au milieu de la route face aux phares, retire ses lunettes.
-20-24 s : très gros plan, ses iris virent au rouge braise, ses pupilles se fendent comme celles d'un fauve, une aura rouge orangé chargée de braises l'enveloppe.
-24-31 s : le démon géant se lève derrière lui, ailes déployées, la lave éclaire la route ; le premier camion freine en dérapant, les soldats mettent en joue.
-31-39 s : Chady saute du pont, fait tomber un soldat en l'attrapant par une jambe, en projette un deuxième par-dessus sa hanche et le désarme d'une clé de bras.
-39-45 s : l'Amirale descend du véhicule de tête et dégaine son sabre ; champ-contrechamp tendu avec Riyad.
+0-3 s : les deux garçons assis sur une caisse partagent un seul bol, cuillère après cuillère ; au fond, Naël adossé à un pilier, bras croisés, son bras droit tremble légèrement et dégage un fin filet de vapeur.
+3-6 s : Chady se lève d'un coup de sa caisse et désigne les enfants du menton, choqué.
+6-9 s : gros plan sur Naël, qui ne quitte pas les enfants des yeux.
+9-12 s : Riyad, assis devant la carte, lève les yeux vers le t-shirt taché de Naël, comprend, puis baisse les yeux vers la carte sans rien dire ; Chady se rassoit lentement.
+12-15 s : gros plan : Riyad pose le doigt sur une route côtière de la carte ; il relève la tête, regard déterminé.
 Dialogue :
-7-10 s, RIYAD : 「海軍の輸送隊だ。今夜、奪う。」
-10-12 s, CHADY : 「クドもウラスもいないのにか。」
-12-15 s, RIYAD : 「盗むんじゃない。取り返すだけだ。」
-40-43 s, L'AMIRALE : 「止まれ、テロリストども。」
-43-45 s, RIYAD : 「黙れ。」
+3-6 s, CHADY : 「ガキを連れてきたのか？」
+6-9 s, NAËL (voix basse) : 「こいつらの親父は、もう帰らない。」
+12-15 s, RIYAD : 「海軍の輸送隊だ。今夜、奪う。」
+Pas de musique de fond. Pas de texte à l'écran.
+```
+Sous-titres : « T'as ramené des gosses ? » / « Leur père reviendra pas. » /
+« Un convoi de la Marine. Ce soir, on le prend. »
+
+---
+
+## Prompt 3 bis — L'embuscade (30 s) · action
+**Références :** Riyad, Chady, l'Amirale.
+**Musique (Suno, ajoutée au montage dans CapCut) :** « epic dark anime orchestral, taiko drums, choir, fast tempo ».
+
+```
+Durée : 30 s. Format 16:9. Style : animé japonais shōnen, nuit, action épique.
+Décor : route côtière la nuit, falaises et mer, un pont au-dessus de la route, convoi de camions blindés blancs escortés par des soldats en uniforme blanc.
+Personnages : RIYAD — carrure massive, barbe noire, lunettes, t-shirt blanc, veste bleu marine. CHADY — cheveux noirs courts et bouclés, barbiche, kimono de jiu-jitsu bleu, ceinture noire. L'AMIRALE — grande femme, cheveux argentés coupés court, uniforme blanc, long manteau blanc d'amiral à épaulettes dorées, sabre courbe. Un démon géant : peau noire craquelée de lave orange, grandes cornes, ailes immenses.
+Plan par plan :
+0-5 s : vue aérienne du convoi ; Riyad, seul au milieu de la route face aux phares, retire ses lunettes.
+5-9 s : très gros plan, ses iris virent au rouge braise, ses pupilles se fendent comme celles d'un fauve, une aura rouge orangé chargée de braises l'enveloppe.
+9-16 s : le démon géant se lève derrière lui, ailes déployées, la lave éclaire la route ; le premier camion freine en dérapant, les soldats mettent en joue.
+16-24 s : Chady saute du pont, fait tomber un soldat en l'attrapant par une jambe, en projette un deuxième par-dessus sa hanche et le désarme d'une clé de bras.
+24-30 s : l'Amirale descend du véhicule de tête et dégaine son sabre ; champ-contrechamp tendu avec Riyad.
+Dialogue :
+25-28 s, L'AMIRALE : 「止まれ、テロリストども。」
+28-30 s, RIYAD : 「黙れ。」
 Aucune musique de fond : uniquement dialogues, bruitages et ambiance. Aucun sang. Aucun texte à l'écran.
 ```
-Sous-titres : « Un convoi de la Marine. Ce soir, on le prend. » / « Sans Kudo ni Ulas ? » /
-« On vole rien. On le reprend, c'est tout. » / « Halte, terroristes. » / « Ta gueule. »
+Sous-titres : « Halte, terroristes. » / « Ta gueule. »
 
 ---
 
@@ -467,12 +486,13 @@ Sous-titres : « C'est le chien d'Augustin ! Il a le même tic que Gita ! » / �
 | 2 ter | Adam Mokran, le père alcoolique, chasse Naël (8 s) | histoire |
 | 2 quater | Naël transperce Adam Mokran de son bras géant (8 s) | action |
 | 2 quinquies | Naël tend la main aux deux garçons, noir (8 s) | histoire |
-| 3 | Le plan et l'embuscade | histoire puis action |
+| 3 | Le retour au hangar avec les enfants (15 s) | histoire |
+| 3 bis | L'embuscade du convoi (30 s) | action |
 | 4 | Le prix : le titan et l'immeuble | action |
 | 5 | Les voleurs justes : la distribution, le retour d'Ulas, 「面白い」 | histoire |
 | 6 | Soleiman et le SMS | action puis suspense |
 
-**Total :** 5 × 45 s + 30 s + 25 s (prompt 1 bis) + 25 s (prompt 1 ter) + 45 s (prompt 1 quater) + 30 s (prompt 1 quinquies) + 20 s (prompt 2 bis) + 8 s (prompt 2 ter) + 8 s (prompt 2 quater) + 8 s (prompt 2 quinquies) = 7 min 04, plus les clips 1 à 3 (28 s), la scène du pain déjà
+**Total :** 4 × 45 s + 15 s (prompt 3) + 30 s (prompt 3 bis) + 30 s + 25 s (prompt 1 bis) + 25 s (prompt 1 ter) + 45 s (prompt 1 quater) + 30 s (prompt 1 quinquies) + 20 s (prompt 2 bis) + 8 s (prompt 2 ter) + 8 s (prompt 2 quater) + 8 s (prompt 2 quinquies) = 7 min 04, plus les clips 1 à 3 (28 s), la scène du pain déjà
 générée (12 s) et le carton titre (5 s) : **environ 7 min 49**.
 
 **Coupé par rapport à la version longue :** la scène du Double est réduite à 15 s, le dialogue
