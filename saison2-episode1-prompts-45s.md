@@ -643,28 +643,47 @@ donnés. » / « Comme promis, tu reverras ta sœur. »
 ```
 Les images jointes servent uniquement de référence pour le visage et l'apparence des personnages. Elles ne doivent pas apparaître telles quelles dans la vidéo : ne pas les reprendre comme plan, comme décor ou comme image fixe. Aucune musique de fond : uniquement les dialogues, les bruitages et le son d'ambiance.
 Image 1 : planche de personnages ; ELYES est le personnage tout à gauche (cheveux noirs bouclés, casquette noire, survêtement noir à bandes vert foncé, aura verte). Image 2 : SOLEIMAN (peau foncée, barbe et bouc, t-shirt noir, long manteau blanc d'amiral à épaulettes dorées, casquette à ancre).
-Durée : 45 s. Format 16:9. Style : animé japonais shōnen cinématographique, nuit, phares blancs des camions contre la lumière chaude du hangar, combat nerveux puis calme solennel.
-Décor : devant le hangar la nuit, grande porte métallique entrouverte d'où sort une lumière jaune, cour en béton, conteneurs empilés, deux camions blindés blancs qui arrivent phares allumés.
-Personnages : SOLEIMAN — le personnage de l'image 2 ; une lourde chaîne de navire enroulée autour de l'avant-bras droit. ELYES — le personnage tout à gauche de l'image 1 ; ses mains s'entourent d'une aura verte. LES SOLDATS DU GOUVERNEMENT — une quinzaine d'hommes en uniforme blanc, casques blancs, fusils et matraques.
+Durée : 45 s. Format 16:9. Style : animé japonais shōnen cinématographique, nuit, phares blancs des camions contre la lumière chaude du hangar, combat ultra rapide et chorégraphié, coups très lisibles, puis calme solennel.
+Décor : devant le hangar la nuit, grande porte métallique entrouverte d'où sort une lumière jaune, cour en béton, conteneurs empilés, trois camions blindés blancs qui arrivent phares allumés.
+Personnages : SOLEIMAN — le personnage de l'image 2 ; une lourde chaîne de navire enroulée autour de l'avant-bras droit. ELYES — le personnage tout à gauche de l'image 1 ; ses mains s'entourent d'une aura verte. LES SOLDATS DU GOUVERNEMENT — une quarantaine d'hommes en uniforme blanc, casques blancs à visière, fusils à baïonnette et matraques, dont un officier armé d'un pistolet.
 Plan par plan :
-0-4 s : deux camions blindés blancs freinent devant le hangar ; les soldats en blanc sautent à terre et avancent en ligne vers la porte, fusils levés.
-4-7 s : dans l'encadrement de la porte, Elyes se tient seul, les mains entourées d'une aura verte, prêt à défendre l'entrée.
-7-10 s : un bruit métallique : du haut d'une pile de conteneurs, une silhouette en long manteau blanc saute et atterrit entre les soldats et le hangar ; le manteau retombe lentement autour de lui.
-10-13 s : gros plan sur Soleiman qui relève la tête sous sa casquette à ancre ; il déroule la chaîne de navire enroulée sur son avant-bras.
-13-17 s : il fait tournoyer la chaîne et balaie la première ligne : quatre soldats sont fauchés aux jambes, les fusils volent.
-17-21 s : un soldat charge avec sa matraque ; Soleiman l'esquive, l'attrape par le col et le projette contre la portière d'un camion, qui se cabosse.
-21-25 s : trois soldats l'encerclent ; il enroule la chaîne autour de deux d'entre eux d'un seul geste et les cogne l'un contre l'autre ; le troisième recule, lâche son fusil et s'enfuit avec les autres vers les camions.
-25-29 s : les camions repartent en marche arrière dans un crissement de pneus ; Soleiman enroule calmement la chaîne autour de son bras, le souffle court.
-29-33 s : Elyes s'avance lentement vers lui, l'aura verte s'éteint autour de ses mains ; ils se font face sous la lumière jaune qui sort du hangar.
-33-37 s : Soleiman ôte sa casquette et la serre dans sa main ; il parle d'une voix grave.
-37-41 s : gros plan sur leurs mains : Soleiman tend la main, Elyes la serre fermement.
-41-45 s : plan large qui recule : les deux hommes côte à côte devant la porte du hangar, la ville éteinte derrière eux ; fondu au noir.
+0-3 s : trois camions blindés blancs freinent devant le hangar ; une quarantaine de soldats en blanc sautent à terre et se déploient en arc devant la porte, fusils et matraques levés.
+3-5 s : dans l'encadrement de la porte, Elyes se tient seul, les mains entourées d'une aura verte, prêt à défendre l'entrée.
+5-7 s : un bruit métallique : du haut d'une pile de conteneurs, une silhouette en long manteau blanc saute et atterrit entre les soldats et le hangar ; l'asphalte se fissure sous l'impact, le manteau retombe lentement.
+7-8 s : gros plan sur Soleiman qui relève la tête sous sa casquette à ancre ; il déroule d'un coup sec la chaîne enroulée sur son avant-bras.
+8-9 s : un premier soldat charge, baïonnette en avant ; Soleiman fait claquer la chaîne et lui arrache le fusil des mains.
+9-9,5 s : revers de chaîne sur le casque : le soldat tourne sur lui-même et s'effondre.
+9,5-10 s : coup de pied retourné dans la poitrine d'un deuxième soldat, projeté sur trois autres qui tombent comme des quilles.
+10-11 s : il fait tournoyer la chaîne au-dessus de sa tête ; un cercle de métal fauche cinq soldats aux jambes.
+11-11,5 s : rafale de tirs ; il plonge et roule derrière un conteneur, les balles font jaillir des étincelles sur le métal.
+11,5-12 s : la chaîne jaillit par-dessus le conteneur, s'enroule autour d'un fusil, l'arrache et renvoie la crosse en plein casque du tireur.
+12-13 s : il saute sur le capot d'un camion et court sur son toit.
+13-13,5 s : il bondit du toit, genou en avant, dans le casque d'un soldat.
+13,5-14 s : il atterrit au milieu d'un groupe de huit soldats.
+14-15 s : enchaînement éclair : coude, crochet, balayage ; trois soldats au sol en une seconde.
+15-15,5 s : un coup de matraque dans le dos ; il encaisse sans broncher et se retourne lentement.
+15,5-16 s : coup de tête : la visière du casque vole en éclats.
+16-17 s : il attrape deux soldats par le col et cogne leurs casques l'un contre l'autre.
+17-18 s : il lance la chaîne comme un harpon : elle s'enroule autour de la cheville d'un soldat posté sur le toit d'un camion ; il tire, le soldat tombe sur deux autres.
+18-19 s : un officier tire au pistolet ; la casquette de Soleiman s'envole, il la rattrape au vol sans quitter l'officier des yeux.
+19-20 s : il fonce sur l'officier, le soulève d'une main et le plaque sur le capot d'un camion, qui se cabosse.
+20-21 s : six soldats l'encerclent, baïonnettes pointées vers lui ; ralenti.
+21-22 s : il pivote sur lui-même, la chaîne tendue comme une lame : les six fusils se brisent en deux, les soldats sont projetés en cercle.
+22-23 s : il abat la chaîne sur l'asphalte : onde de choc, nuage de poussière, les derniers soldats reculent.
+23-24 s : un camion fonce sur lui pour l'écraser ; il plante les pieds dans le sol.
+24-25 s : il enroule la chaîne autour du pare-chocs et tire de tout son poids : le camion pivote et se couche sur le flanc dans une gerbe d'étincelles.
+25-26 s : silence ; les derniers soldats lâchent leurs armes et fuient vers le dernier camion, qui repart en marche arrière.
+26-29 s : Soleiman, le souffle court, remet sa casquette et enroule calmement la chaîne autour de son bras ; autour de lui, des dizaines de soldats assommés et de fusils brisés.
+29-31 s : Elyes s'avance lentement vers lui, l'aura verte s'éteint autour de ses mains.
+31-35 s : Soleiman ôte sa casquette et la serre dans sa main ; il parle d'une voix grave.
+35-41 s : gros plan sur leurs mains : Soleiman tend la main, Elyes la serre fermement.
+41-45 s : plan large qui recule : les deux hommes côte à côte devant la porte du hangar, le camion couché et les soldats à terre autour d'eux, la ville éteinte derrière ; fondu au noir.
 Dialogue :
-11-13 s, SOLEIMAN (voix grave) : 「…この子たちには、指一本触れさせない。」
-30-33 s, ELYES : 「…あんた、誰だ？」
-33-36 s, SOLEIMAN : 「元海軍提督だ。リヤドはどこにいる？」
-36-37 s, ELYES : 「…捕まった。」
-38-41 s, SOLEIMAN : 「なら、取り返す。今日から、俺もお前たちの側だ。」
+7-9 s, SOLEIMAN (voix grave) : 「…この子たちには、指一本触れさせない。」
+29-31 s, ELYES : 「…あんた、誰だ？」
+31-34 s, SOLEIMAN : 「元海軍提督だ。リヤドはどこにいる？」
+34-35 s, ELYES : 「…捕まった。」
+35-39 s, SOLEIMAN : 「なら、取り返す。今日から、俺もお前たちの側だ。」
 Aucun texte à l'écran.
 ```
 Sous-titres : « …Personne ne touchera ces enfants. » / « …T'es qui, toi ? » / « Ancien amiral de la

@@ -638,28 +638,47 @@ you will see your sister."
 ```
 The attached images are only references for the characters' faces and appearance. They must not appear as they are in the video: do not reuse them as a shot, a background or a still frame. No background music: only dialogue, sound effects and ambient sound.
 Image 1: character sheet; ELYES is the character on the far left (curly black hair, black cap, black tracksuit with dark green stripes, green aura). Image 2: SOLEIMAN (dark skin, beard and goatee, black t-shirt, long white admiral coat with gold epaulettes, cap with an anchor).
-Duration: 45 s. Format 16:9. Style: cinematic shōnen Japanese anime, night, white truck headlights against the hangar's warm light, sharp fight then solemn calm.
-Setting: in front of the hangar at night, a large half-open metal door letting out yellow light, a concrete yard, stacked containers, two white armored trucks arriving with their headlights on.
-Characters: SOLEIMAN — the character in image 2; a heavy ship's chain wrapped around his right forearm. ELYES — the character on the far left of image 1; his hands glow with a green aura. THE GOVERNMENT SOLDIERS — about fifteen men in white uniforms, white helmets, rifles and batons.
+Duration: 45 s. Format 16:9. Style: cinematic shōnen Japanese anime, night, white truck headlights against the hangar's warm light, ultra-fast choreographed fight with very readable blows, then solemn calm.
+Setting: in front of the hangar at night, a large half-open metal door letting out yellow light, a concrete yard, stacked containers, three white armored trucks arriving with their headlights on.
+Characters: SOLEIMAN — the character in image 2; a heavy ship's chain wrapped around his right forearm. ELYES — the character on the far left of image 1; his hands glow with a green aura. THE GOVERNMENT SOLDIERS — about forty men in white uniforms, white visored helmets, bayonet rifles and batons, including an officer armed with a pistol.
 Shot by shot:
-0-4 s: two white armored trucks brake in front of the hangar; the soldiers in white jump down and advance in a line toward the door, rifles raised.
-4-7 s: in the doorway, Elyes stands alone, hands wrapped in a green aura, ready to defend the entrance.
-7-10 s: a metallic clang: from the top of a stack of containers, a figure in a long white coat jumps and lands between the soldiers and the hangar; the coat slowly settles around him.
-10-13 s: close-up on Soleiman raising his head under his anchor cap; he unwinds the ship's chain from his forearm.
-13-17 s: he swings the chain and sweeps the first line: four soldiers are knocked off their feet, rifles go flying.
-17-21 s: a soldier charges with a baton; Soleiman dodges, grabs him by the collar and throws him against a truck door, which dents.
-21-25 s: three soldiers surround him; in one move he wraps the chain around two of them and knocks them into each other; the third backs away, drops his rifle and runs with the others toward the trucks.
-25-29 s: the trucks reverse away with screeching tyres; Soleiman calmly winds the chain back around his arm, out of breath.
-29-33 s: Elyes walks slowly toward him, the green aura fading around his hands; they face each other in the yellow light from the hangar.
-33-37 s: Soleiman takes off his cap and holds it in his hand; he speaks in a deep voice.
-37-41 s: close-up on their hands: Soleiman holds out his hand, Elyes shakes it firmly.
-41-45 s: wide shot pulling back: the two men side by side in front of the hangar door, the dark city behind them; fade to black.
+0-3 s: three white armored trucks brake in front of the hangar; about forty soldiers in white jump down and fan out in an arc in front of the door, rifles and batons raised.
+3-5 s: in the doorway, Elyes stands alone, hands wrapped in a green aura, ready to defend the entrance.
+5-7 s: a metallic clang: from the top of a stack of containers, a figure in a long white coat jumps and lands between the soldiers and the hangar; the asphalt cracks under the impact, the coat slowly settles.
+7-8 s: close-up on Soleiman raising his head under his anchor cap; with a sharp snap he unwinds the chain from his forearm.
+8-9 s: a first soldier charges, bayonet forward; Soleiman cracks the chain and rips the rifle out of his hands.
+9-9.5 s: backhand of the chain to the helmet: the soldier spins and collapses.
+9.5-10 s: spinning kick to a second soldier's chest, sent flying into three others who fall like bowling pins.
+10-11 s: he whirls the chain above his head; a circle of metal sweeps five soldiers off their feet.
+11-11.5 s: a burst of gunfire; he dives and rolls behind a container, bullets sparking off the metal.
+11.5-12 s: the chain shoots over the container, wraps around a rifle, rips it away and slams the stock into the shooter's helmet.
+12-13 s: he jumps onto a truck's bonnet and runs across its roof.
+13-13.5 s: he leaps off the roof, knee first, into a soldier's helmet.
+13.5-14 s: he lands in the middle of a group of eight soldiers.
+14-15 s: lightning combo: elbow, hook, sweep; three soldiers down in one second.
+15-15.5 s: a baton strike to his back; he takes it without flinching and slowly turns around.
+15.5-16 s: headbutt: the helmet visor shatters.
+16-17 s: he grabs two soldiers by the collar and smashes their helmets together.
+17-18 s: he throws the chain like a harpoon: it wraps around the ankle of a soldier posted on a truck roof; he pulls, the soldier falls onto two others.
+18-19 s: an officer fires a pistol; Soleiman's cap flies off, he catches it mid-air without taking his eyes off the officer.
+19-20 s: he charges the officer, lifts him with one hand and slams him onto a truck's bonnet, which dents.
+20-21 s: six soldiers surround him, bayonets pointed at him; slow motion.
+21-22 s: he spins, the chain pulled taut like a blade: the six rifles snap in two, the soldiers are thrown out in a circle.
+22-23 s: he brings the chain down on the asphalt: shockwave, cloud of dust, the last soldiers back away.
+23-24 s: a truck races at him to run him over; he plants his feet.
+24-25 s: he wraps the chain around the bumper and pulls with all his weight: the truck swings round and tips onto its side in a shower of sparks.
+25-26 s: silence; the last soldiers drop their weapons and run to the last truck, which reverses away.
+26-29 s: Soleiman, out of breath, puts his cap back on and calmly winds the chain around his arm; around him, dozens of knocked-out soldiers and broken rifles.
+29-31 s: Elyes walks slowly toward him, the green aura fading around his hands.
+31-35 s: Soleiman takes off his cap and holds it in his hand; he speaks in a deep voice.
+35-41 s: close-up on their hands: Soleiman holds out his hand, Elyes shakes it firmly.
+41-45 s: wide shot pulling back: the two men side by side in front of the hangar door, the overturned truck and the fallen soldiers around them, the dark city behind; fade to black.
 Dialogue:
-11-13 s, SOLEIMAN (deep voice): 「…この子たちには、指一本触れさせない。」
-30-33 s, ELYES: 「…あんた、誰だ？」
-33-36 s, SOLEIMAN: 「元海軍提督だ。リヤドはどこにいる？」
-36-37 s, ELYES: 「…捕まった。」
-38-41 s, SOLEIMAN: 「なら、取り返す。今日から、俺もお前たちの側だ。」
+7-9 s, SOLEIMAN (deep voice): 「…この子たちには、指一本触れさせない。」
+29-31 s, ELYES: 「…あんた、誰だ？」
+31-34 s, SOLEIMAN: 「元海軍提督だ。リヤドはどこにいる？」
+34-35 s, ELYES: 「…捕まった。」
+35-39 s, SOLEIMAN: 「なら、取り返す。今日から、俺もお前たちの側だ。」
 No on-screen text.
 ```
 Subtitles: "…No one lays a finger on these kids." / "…Who are you?" / "Former admiral of the Navy.
