@@ -512,7 +512,7 @@ Duration: 45 s. Format 16:9. Style: cinematic shōnen Japanese anime, night, bru
 Setting: A) coastal road at night, guardrail, moonlit sea, open armored truck, a hill behind a building; B) inside the hangar at night, concrete floor, crates, a hanging lamp.
 Characters: CHADY — the character on the left of the sheet; torn blue jiu-jitsu gi, a dark stain on his chest. RIYAD — the character on the right of the sheet; curved black horn on the left side of his forehead, ember-red eye, orange lava fissures on his right arm, torn white t-shirt. ULAS — athletic young man, short hair, white hooded jacket, glowing purple veins on his neck, violet eyes, aura of violet darkness. ULAS'S ARMY — hundreds of shirtless soldiers, black trousers, armed with sabres, machetes and spears, torches in hand. THE PRISM — black dodecahedron crystal, cracks of golden light, glowing silver edges, in the steel case.
 Shot by shot:
-0-3 s: start frame; Chady motionless; Riyad jumps down from the truck and kneels beside him, his red eye blazing.
+0-3 s: start frame; Chady motionless; Riyad, already on the road, runs into frame toward the truck, reaches Chady and lays a hand on his shoulder, his red eye blazing.
 3-6 s: on the hill, Ulas's army lets out a war cry and charges down the slope at full speed, hundreds of torches and raised blades.
 6-9 s: Riyad stands up and plants himself in front of the truck to protect Chady; the lava fissures light up on his arm, his horn glows red.
 9-14 s: the first wave crashes into him; he punches through the mass, five soldiers fly back from a single blow, his rock arm sweeps away a dozen men, blades break on his skin.
