@@ -4,13 +4,16 @@ English version of `saison2-episode1-prompts-45s.md`. Short version of the episo
 **Kling 4.5 in 45-second clips**. It picks up at **Soleiman's meal with the family**. Clips 1 to
 3 (Soleiman underwater, the ascent, the quay) stay as in `season2-episode1-prompts-en.md`.
 
-- **16 prompts: five of 45 s, two of 30 s, two of 25 s, one of 20 s, two of 15 s, one of 10 s and three of 8 s** = 6 min 59 (prompt 1 is 30 s because the bread
+- **14 prompts: six of 45 s, two of 30 s, two of 25 s, one of 20 s and three of 8 s** = 7 min 04 (prompt 1 is 30 s because the bread
   scene is already generated). With clips 1 to 3 (28 s), the bread scene (12 s) and the title
-  card (5 s): **about 7 min 44**.
+  card (5 s): **about 7 min 49**.
 - **Balance:** about 2 minutes of action (the ambush, the titan, Soleiman vs Chady) and
   3 minutes of story. Every season 2 twist is kept: the poverty, Gita's death, Kudo leaving,
   the Double, the martyr, the price of the fights, Ulas's catchphrase, the Reserve and the text.
 - **Reference images:** attach to each prompt the images of the characters under "References".
+  Kling only accepts two images: group the characters on one sheet and state their position
+  (left, centre, right) in the prompt.
+- **Required line at the top of every new prompt:** "The attached images are only references for the characters' faces and appearance. They must not appear as they are in the video: do not reuse them as a shot, a background or a still frame. No background music: only dialogue, sound effects and ambient sound."
 - **Dialogue:** the Japanese lines are timed. If Kling generates the voice, keep it; otherwise
   mute it and lay the ElevenLabs voices in CapCut.
 - **Text:** title, subtitles, graffiti, text message and cards are added in CapCut, never generated.
@@ -333,69 +336,43 @@ Subtitle: "…Come on."
 
 ---
 
-## Prompt 3 — Back at the hangar (15 s) · story
-**References:** Naël, Riyad, Chady, the two boys.
-**Sound:** no music; buzzing lamp, spoon in the bowl, heavy silence.
+## Prompt 3 — The hangar, then the ambush (45 s) · story then action
+**Image 1 (reference):** the character sheet, from left to right: Chady, Naël, Riyad.
+**Image 2 (reference):** a portrait of the Admiral, if you have one. Otherwise attach nothing: she
+is described in the text.
+**Music (Suno, added in the CapCut edit):** silence in the hangar, then "epic dark anime
+orchestral, taiko drums, choir, fast tempo" from 15 s.
 
 ```
-Duration: 15 s. Format 16:9. Style: cinematic shōnen Japanese anime, night, warm light from a hanging lamp, grave mood.
-Setting: inside the hangar at night, wooden crates, a map spread on crates under a hanging lamp, two empty crates next to the map.
-Characters: THE TWO BOYS — about 7 years old, short black hair, dark hoodies, light t-shirts. NAËL — very curly black hair, beard, small round glasses with one cracked lens, black t-shirt with dark stains. CHADY — short curly black hair, goatee, blue jiu-jitsu gi, black belt. RIYAD — massive build, black beard, glasses, white t-shirt, navy-blue jacket.
+The attached images are only references for the characters' faces and appearance. They must not appear as they are in the video: do not reuse them as a shot, a background or a still frame. No background music: only dialogue, sound effects and ambient sound.
+Image 1: character sheet, from left to right: 1) far left, CHADY (short curly black hair, goatee, smile, blue jiu-jitsu gi with a blue belt); 2) centre, NAËL (very curly black hair, small round glasses, beard, black tank top, dark navy trousers, boots); 3) far right, RIYAD (close-cropped hair, black beard, red-lensed glasses, white t-shirt, navy-blue jacket draped over his shoulders, black trousers). Image 2: THE ADMIRAL.
+Duration: 45 s. Format 16:9. Style: cinematic shōnen Japanese anime, night from start to finish; grave and intimate mood in the hangar, then epic action on the road.
+Setting: A) inside the hangar at night, wooden crates, a map spread on crates under a hanging lamp, two empty crates next to the map; B) coastal road at night, cliffs and sea, a bridge over the road, convoy of white armored trucks escorted by soldiers in white uniforms.
+Characters: CHADY — the character on the left of image 1. NAËL — the character in the centre of image 1; one lens of his glasses is cracked, dark stains on his tank top. RIYAD — the character on the right of image 1. THE ADMIRAL — tall woman, short silver hair, white uniform, long white admiral coat with gold epaulettes, curved saber. THE TWO BOYS — about 7 years old, short black hair, dark hoodies, light t-shirts. A giant demon: black skin cracked with orange lava, large horns, immense wings. Soldiers in white uniforms.
 Shot by shot:
-0-3 s: the two boys sitting on a crate share a single bowl, spoonful after spoonful; in the background, Naël leans against a pillar, arms crossed, his right arm trembling slightly and giving off a thin wisp of steam.
-3-6 s: Chady suddenly stands up from his crate and nods toward the children, shocked.
+0-3 s: setting A, the two boys sitting on a crate share a single bowl, spoonful after spoonful; in the background, Naël (character in the centre of image 1) leans against a pillar, arms crossed, his right arm trembling slightly and giving off a thin wisp of steam.
+3-6 s: Chady (character on the left of image 1) suddenly stands up from his crate and nods toward the children, shocked.
 6-9 s: close-up on Naël, who keeps his eyes on the children.
-9-12 s: Riyad, sitting at the map, looks up at Naël's stained t-shirt, understands, then looks down at the map without a word; Chady slowly sits back down.
+9-12 s: Riyad (character on the right of image 1), sitting at the map, looks up at Naël's stained tank top, understands, then looks down at the map without a word; Chady slowly sits back down.
 12-15 s: close-up: Riyad puts his finger on a coastal road on the map; he looks up, determined.
+15-19 s: setting B, aerial view of the convoy speeding along the coastal road; Riyad, alone in the middle of the road facing the headlights, takes off his glasses.
+19-22 s: extreme close-up on Riyad, his irises turn ember red, his pupils narrow into slits like a wild beast's, a red-orange aura full of embers surrounds him.
+22-27 s: the giant demon rises behind Riyad, wings spread, the lava lights up the whole road.
+27-30 s: the first truck skids to a stop in a shower of sparks; soldiers jump out of the vehicles and take aim.
+30-35 s: Chady jumps from the bridge, lands on a soldier by grabbing his leg and takes him to the ground, then throws a second soldier over his hip.
+35-38 s: Chady disarms that soldier with an arm lock; the rifle slides across the asphalt.
+38-45 s: the door of the lead vehicle opens; the Admiral steps out and slowly draws her curved saber; tense shot / reverse shot between her and Riyad.
 Dialogue:
 3-6 s, CHADY: 「ガキを連れてきたのか？」
 6-9 s, NAËL (low voice): 「こいつらの親父は、もう帰らない。」
 12-15 s, RIYAD: 「海軍の輸送隊だ。今夜、奪う。」
-No background music. No on-screen text.
+20-22 s, RIYAD (deep voice): 「…来い。」
+40-43 s, THE ADMIRAL: 「止まれ、テロリストども。」
+43-45 s, RIYAD: 「黙れ。」
+No on-screen text.
 ```
-Subtitles: "You brought kids here?" / "Their father's not coming back." /
-"A Navy convoy. Tonight, we take it."
-
----
-
-## Prompt 3b — Riyad faces the convoy (15 s) · action
-**References:** Riyad.
-**Music (Suno, added in the CapCut edit):** "epic dark anime orchestral, taiko drums, choir, fast tempo".
-
-```
-Duration: 15 s. Format 16:9. Style: Japanese shōnen anime, night, epic action.
-Setting: coastal road at night, cliffs and sea, a bridge over the road, convoy of white armored trucks escorted by soldiers in white uniforms.
-Characters: RIYAD — massive build, black beard, glasses, white t-shirt, navy-blue jacket. A giant demon: black skin cracked with orange lava, large horns, immense wings. Soldiers in white uniforms.
-Shot by shot:
-0-4 s: aerial view of the convoy speeding along the coastal road; Riyad, alone in the middle of the road facing the headlights, takes off his glasses.
-4-7 s: extreme close-up, his irises turn ember red, his pupils narrow into slits like a wild beast's, a red-orange aura full of embers surrounds him.
-7-12 s: the giant demon rises behind him, wings spread, the lava lights up the whole road.
-12-15 s: the first truck skids to a stop in a shower of sparks; soldiers jump out of the vehicles and take aim.
-Dialogue:
-5-7 s, RIYAD (deep voice): 「…来い。」
-No background music: only dialogue, sound effects and ambience. No on-screen text.
-```
-Subtitle: "…Come on."
-
----
-
-## Prompt 3c — Chady and the Admiral (10 s) · action
-**References:** Chady, Riyad, the Admiral.
-
-```
-Duration: 10 s. Format 16:9. Style: Japanese shōnen anime, night, fast and crisp action.
-Setting: coastal road at night, bridge over the road, stopped white armored trucks, headlights, orange glow of the demon.
-Characters: CHADY — short curly black hair, goatee, blue jiu-jitsu gi, black belt. RIYAD — massive build, black beard, white t-shirt, navy-blue jacket, ember-red eyes, red-orange aura. THE ADMIRAL — tall woman, short silver hair, white uniform, long white admiral coat with gold epaulettes, curved saber. Soldiers in white uniforms.
-Shot by shot:
-0-4 s: Chady jumps from the bridge, lands on a soldier by grabbing his leg and takes him to the ground, then throws a second soldier over his hip.
-4-6 s: he disarms that soldier with an arm lock; the rifle slides across the asphalt.
-6-10 s: the door of the lead vehicle opens; the Admiral steps out and slowly draws her curved saber; tense shot / reverse shot with Riyad.
-Dialogue:
-7-9 s, THE ADMIRAL: 「止まれ、テロリストども。」
-9-10 s, RIYAD: 「黙れ。」
-No background music: only dialogue, sound effects and ambience. No on-screen text.
-```
-Subtitles: "Halt, terrorists." / "Shut up."
+Subtitles: "You brought kids here?" / "Their father's not coming back." / "A Navy convoy. Tonight,
+we take it." / "…Come on." / "Halt, terrorists." / "Shut up."
 
 ---
 
@@ -499,15 +476,13 @@ don't have to believe me. But I know where the Reserve is."
 | 2c | Adam Mokran, the drunk father, chases Naël away (8 s) | story |
 | 2d | Naël runs Adam Mokran through with his giant arm (8 s) | action |
 | 2e | Naël holds out his hand to the two boys, cut to black (8 s) | story |
-| 3 | Back at the hangar with the children (15 s) | story |
-| 3b | Riyad faces the convoy (15 s) | action |
-| 3c | Chady and the Admiral (10 s) | action |
+| 3 | The hangar with the children, then the convoy ambush | story then action |
 | 4 | The price: the titan and the building | action |
 | 5 | The righteous thieves: the distribution, Ulas returns, 「面白い」 | story |
 | 6 | Soleiman and the text message | action then suspense |
 
-**Total:** 4 × 45 s + 15 s (prompt 3) + 15 s (prompt 3b) + 10 s (prompt 3c) + 30 s + 25 s (prompt 1b) + 25 s (prompt 1c) + 45 s (prompt 1d) + 30 s (prompt 1e) + 20 s (prompt 2b) + 8 s (prompt 2c) + 8 s (prompt 2d) + 8 s (prompt 2e) = 6 min 59, plus clips 1 to 3 (28 s), the already-generated bread
-scene (12 s) and the title card (5 s): **about 7 min 44**.
+**Total:** 5 × 45 s + 30 s + 25 s (prompt 1b) + 25 s (prompt 1c) + 45 s (prompt 1d) + 30 s (prompt 1e) + 20 s (prompt 2b) + 8 s (prompt 2c) + 8 s (prompt 2d) + 8 s (prompt 2e) = 7 min 04, plus clips 1 to 3 (28 s), the already-generated bread
+scene (12 s) and the title card (5 s): **about 7 min 49**.
 
 **Cut from the long version:** the Double scene is down to 15 s, the Kudo-Elyes dialogue becomes
 a look, the poverty montage and the distribution are shorter. No twist is lost.
