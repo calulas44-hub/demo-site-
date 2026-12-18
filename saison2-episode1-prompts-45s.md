@@ -289,7 +289,8 @@ Sous-titre : « Qu'est-ce que tu regardes ? Rentre chez toi. »
 ## Prompt 2 quater — Le bras de Naël (8 s) · action
 **Image de départ (Kling, première image) :** la dernière image du clip d'Adam Mokran (Naël de dos,
 Adam face à lui dans l'encadrement de la porte).
-**Références :** Naël, Adam Mokran.
+**Références :** Naël, Adam Mokran, et l'image de Naël en forme géante (muscles, fissures dorées,
+bracelets d'éclairs, vapeur) comme référence pour le bras.
 **Son :** pas de musique ; craquement de muscles, souffle de vapeur, impact sourd, puis silence.
 **Si Kling refuse :** remplace le plan 4-6 s par : « on ne voit que leurs ombres projetées sur le
 mur du couloir ; l'ombre du bras géant traverse celle d'Adam ; flash jaune ».
@@ -300,9 +301,9 @@ Décor : hall d'immeuble délabré la nuit, porte d'appartement ouverte, murs é
 Personnages : NAËL — de dos puis de profil, cheveux noirs très bouclés, petites lunettes rondes, barbe, t-shirt noir. ADAM MOKRAN — homme d'une cinquantaine d'années, corpulent, gros ventre, peau mate, cheveux noirs bouclés en bataille, bouc et moustache, débardeur blanc taché, gilet sans manches sombre.
 Plan par plan :
 0-2 s : image de départ ; Adam Mokran dans l'encadrement de la porte fait un pas vers Naël en grognant.
-2-4 s : le bras droit de Naël se transforme d'un coup : il gonfle et s'allonge jusqu'à trois fois sa taille, la peau laisse place à des muscles rouge sombre striés comme ceux d'un géant, une vapeur blanche brûlante s'en échappe, des étincelles jaunes crépitent autour.
+2-4 s : le bras droit de Naël se transforme d'un coup : il gonfle jusqu'à trois fois sa taille, peau mate tendue sur des muscles énormes et saillants, veines épaisses, vieilles cicatrices, des fissures de lumière dorée parcourent l'avant-bras comme des éclairs, un anneau d'éclairs dorés crépite autour du poignet, une vapeur blanche brûlante s'échappe des épaules et du bras ; le poing devient gigantesque.
 4-6 s : le poing géant file droit devant et traverse le ventre d'Adam Mokran ; un flash de lumière jaune et un nuage de vapeur masquent l'impact ; Adam est projeté contre le mur du fond, le regard figé.
-6-8 s : silence ; la vapeur se dissipe ; Naël retire lentement son bras, qui reprend sa taille normale en fumant ; gros plan sur son visage dans l'ombre, un verre de ses lunettes fêlé.
+6-8 s : silence ; la vapeur se dissipe ; Naël retire lentement son bras, les fissures dorées s'éteignent une à une et le bras reprend sa taille normale en fumant ; gros plan sur son visage dans l'ombre, un verre de ses lunettes fêlé.
 Dialogue :
 0-2 s, ADAM MOKRAN (voix pâteuse) : 「まだいるのか…」
 6-8 s, NAËL (murmure) : 「お前のせいで、もう誰も泣かない。」
