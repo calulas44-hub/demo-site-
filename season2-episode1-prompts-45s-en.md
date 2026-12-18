@@ -597,16 +597,17 @@ Subtitles: "Riyad… Ulas captured him…" / "…We're taking him back." / "We c
 
 ## Prompt 4d3b — The meeting: "it was a trap" (30 s) · story
 **Placement:** right after Riyad's cell (end of prompt 4d3).
-**Reference images:** none required; every character is described in the text.
-If you want to attach one, add Ulas's sheet (character on the right) and state his position.
+**Reference image:** the Council sheet (the Doctor on the left, Augustin in the centre, the Director on the right).
+Ulas is not on it: he is described in the text. You can attach his sheet as a second image.
 
 ```
 The attached images are only references for the characters' faces and appearance. They must not appear as they are in the video: do not reuse them as a shot, a background or a still frame. No background music: only dialogue, sound effects and ambient sound.
+Reference image: character sheet, from left to right: 1) far left, THE DOCTOR (thin bald old man, small round glasses, white lab coat over a black shirt, dark trousers); 2) centre, AUGUSTIN (bald heavyset man, thick white moustache, charcoal grey suit, blue tie, lapel pin); 3) far right, THE DIRECTOR (grey hair combed back, glasses, short grey beard, navy-blue three-piece suit, white pocket square). ULAS is not on the sheet: he is described below.
 Duration: 30 s. Format 16:9. Style: cinematic shōnen Japanese anime, dark and solemn mood, candlelight and cold screen glow, muted tension.
 Setting: immense dark stone hall, five tall seats in an arc, two of them in total shadow, a large window onto the city at night, a wall screen showing a map of the coast with glowing points.
-Characters: AUGUSTIN — very tall old man, long white hair, black robe, golden medallion, pipe. THE DIRECTOR — middle-aged man in a dark suit, tight-lipped. THE DOCTOR — thin elderly man in a white lab coat, face half in shadow, small round glasses reflecting the light, black gloves. ULAS — athletic young man, white-grey jacket, hood down, short beard, glowing violet eyes, violet glow at his neck, black cargo trousers, boots.
+Characters: AUGUSTIN — the character in the centre of the sheet; a pipe in his hand. THE DIRECTOR — the character on the right of the sheet; tight-lipped. THE DOCTOR — the character on the left of the sheet; his round glasses reflect the light. ULAS — athletic young man, white-grey jacket, hood down, short beard, glowing violet eyes, violet glow at his neck, black cargo trousers, boots.
 Shot by shot:
-0-4 s: wide shot of the hall; Augustin stands in front of the window, seen from behind, pipe smoke rising; on the wall screen, the convoy's red dot is out; the Director, Ulas and the Doctor wait in an arc.
+0-4 s: wide shot of the hall; Augustin (character in the centre of the sheet) stands in front of the window, seen from behind, pipe smoke rising; on the wall screen, the convoy's red dot is out; the Director (character on the right of the sheet), Ulas and the Doctor (character on the left of the sheet) wait in an arc.
 4-8 s: close-up on Augustin turning slowly; he speaks calmly.
 8-12 s: shot of the Director, ashen, clenching his jaw.
 12-16 s: back on Augustin drawing on his pipe, a faint smile.

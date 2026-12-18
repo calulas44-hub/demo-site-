@@ -602,16 +602,17 @@ pas. …Il faut appeler la Bête. » / « …T'es sérieux ? » / « …Enfin, t
 
 ## Prompt 4 quater ter bis — La réunion : « c'était un piège » (30 s) · histoire
 **Placement :** juste après la cellule de Riyad (fin du prompt 4 quater ter).
-**Images de référence :** aucune obligatoire ; tous les personnages sont décrits dans le texte.
-Si tu veux en joindre une, ajoute la planche d'Ulas (personnage de droite) et indique sa position.
+**Image de référence :** la planche du Conseil (le Docteur à gauche, Augustin au centre, le Directeur à droite).
+Ulas n'y est pas : il est décrit dans le texte. Tu peux joindre sa planche en deuxième image.
 
 ```
 Les images jointes servent uniquement de référence pour le visage et l'apparence des personnages. Elles ne doivent pas apparaître telles quelles dans la vidéo : ne pas les reprendre comme plan, comme décor ou comme image fixe. Aucune musique de fond : uniquement les dialogues, les bruitages et le son d'ambiance.
+Image de référence : planche de personnages, de gauche à droite : 1) tout à gauche, LE DOCTEUR (vieil homme chauve et maigre, petites lunettes rondes, blouse blanche sur une chemise noire, pantalon sombre) ; 2) au centre, AUGUSTIN (homme chauve et massif, grosse moustache blanche, costume gris anthracite, cravate bleue, insigne au revers) ; 3) tout à droite, LE DIRECTEUR (cheveux gris coiffés en arrière, lunettes, barbe grise courte, costume trois pièces bleu marine, pochette blanche). ULAS n'est pas sur la planche : il est décrit ci-dessous.
 Durée : 30 s. Format 16:9. Style : animé japonais shōnen cinématographique, ambiance sombre et solennelle, lumière de bougies et reflets froids de l'écran, tension sourde.
 Décor : immense salle de pierre sombre, cinq hauts sièges en arc de cercle dont deux dans l'ombre totale, une grande fenêtre sur la ville la nuit, un écran mural affichant une carte de la côte avec des points lumineux.
-Personnages : AUGUSTIN — vieillard très grand, longs cheveux blancs, toge noire, médaillon doré, pipe. LE DIRECTEUR — homme d'âge mûr en costume sombre, le visage fermé. LE DOCTEUR — homme mince et âgé en blouse blanche, visage à moitié dans l'ombre, petites lunettes rondes qui reflètent la lumière, gants noirs. ULAS — jeune homme athlétique, veste blanc-gris, capuche baissée, barbe courte, yeux violets lumineux, lueur violette au cou, pantalon cargo noir, bottes.
+Personnages : AUGUSTIN — le personnage du centre de la planche ; une pipe à la main. LE DIRECTEUR — le personnage de droite de la planche ; le visage fermé. LE DOCTEUR — le personnage de gauche de la planche ; ses lunettes rondes reflètent la lumière. ULAS — jeune homme athlétique, veste blanc-gris, capuche baissée, barbe courte, yeux violets lumineux, lueur violette au cou, pantalon cargo noir, bottes.
 Plan par plan :
-0-4 s : plan large de la salle ; Augustin, debout devant la fenêtre, de dos, la fumée de sa pipe monte ; sur l'écran mural, le point rouge du convoi est éteint ; le Directeur, Ulas et le Docteur attendent en arc de cercle.
+0-4 s : plan large de la salle ; Augustin (personnage du centre de la planche), debout devant la fenêtre, de dos, la fumée de sa pipe monte ; sur l'écran mural, le point rouge du convoi est éteint ; le Directeur (personnage de droite de la planche), Ulas et le Docteur (personnage de gauche de la planche) attendent en arc de cercle.
 4-8 s : gros plan sur Augustin qui se retourne lentement ; il parle calmement.
 8-12 s : plan sur le Directeur, livide, qui serre la mâchoire.
 12-16 s : retour sur Augustin qui tire sur sa pipe, un léger sourire.
