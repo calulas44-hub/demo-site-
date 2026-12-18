@@ -4,9 +4,9 @@ Version courte de l'épisode, pour **Kling 4.5 en clips de 45 secondes**. Elle r
 du **repas de Soleiman chez la famille**. Les clips 1 à 3 (Soleiman sous l'eau, la remontée, le
 quai) restent ceux de `saison2-episode1-prompts.md`.
 
-- **20 prompts : huit de 45 s, un de 27 s, un de 18 s, quatre de 30 s, deux de 25 s, un de 20 s et trois de 8 s** = 10 min 19 (le prompt 1 fait 30 s car la scène du
+- **20 prompts : huit de 45 s, un de 27 s, un de 18 s, trois de 30 s, un de 40 s, deux de 25 s, un de 20 s et trois de 8 s** = 10 min 29 (le prompt 1 fait 30 s car la scène du
   pain est déjà générée). Avec les clips 1 à 3 (28 s), la scène du pain (12 s) et le carton
-  titre (5 s) : **environ 11 min 04**.
+  titre (5 s) : **environ 11 min 14**.
 - **Équilibre :** environ 2 minutes d'action (l'embuscade, le titan, Soleiman contre Chady)
   et 3 minutes d'histoire. Tous les rebondissements de la saison 2 sont gardés : la misère, la
   mort de Gita, le départ de Kudo, le Double, le martyr, le prix des combats, le tic d'Ulas, la
@@ -561,33 +561,42 @@ Prisme et fuis ! » / « …Riyad… »
 
 ---
 
-## Prompt 4 quater ter — Le retour de Chady (30 s) · histoire
+## Prompt 4 quater ter — Le retour de Chady et la Bête (40 s) · histoire
 **Image de départ (Kling, première image) :** Chady recroquevillé sur le béton du hangar sous la
 lampe, la mallette serrée contre lui, une lueur dorée.
 **Image de référence :** la première planche (Chady à gauche, Naël au centre, Riyad à droite).
+**Légende (CapCut) :** « IMED » en bas de l'écran, de 26 à 30 s, même style que « ADAM MOKRAN ».
 
 ```
 Les images jointes servent uniquement de référence pour le visage et l'apparence des personnages. Elles ne doivent pas apparaître telles quelles dans la vidéo : ne pas les reprendre comme plan, comme décor ou comme image fixe. Aucune musique de fond : uniquement les dialogues, les bruitages et le son d'ambiance.
 Image de départ : Chady recroquevillé sur le sol du hangar sous une lampe suspendue, la mallette serrée contre lui. Image de référence : planche de personnages ; CHADY est le personnage tout à gauche, NAËL le personnage du centre, RIYAD le personnage tout à droite.
-Durée : 30 s. Format 16:9. Style : animé japonais shōnen cinématographique, nuit, lumière chaude d'une lampe suspendue, puis pénombre violette ; ambiance d'urgence puis de menace.
-Décor : A) intérieur du hangar la nuit, sol en béton, caisses en bois empilées, une lampe suspendue ; B) cellule souterraine sombre, murs de pierre humides, une porte métallique.
-Personnages : CHADY — le personnage de gauche de la planche ; kimono de jiu-jitsu bleu déchiré, sandales, une tache sombre dans le dos. NAËL — le personnage du centre de la planche ; un verre de ses lunettes fêlé. ELYES — jeune homme aux traits doux, cheveux châtains, tenue blanche et verte, aura verte. LES DEUX GARÇONS — environ 7 ans, cheveux noirs courts, sweats sombres. RIYAD — le personnage de droite de la planche ; corne noire recourbée sur le front, œil rouge braise, t-shirt blanc déchiré, visage tuméfié. LE DOCTEUR — homme mince et âgé en blouse blanche, visage à moitié dans l'ombre, petites lunettes rondes qui reflètent la lumière, gants noirs.
+Durée : 40 s. Format 16:9. Style : animé japonais shōnen cinématographique, nuit, lumière chaude d'une lampe suspendue, puis pluie froide et éclairs, puis pénombre violette ; ambiance d'urgence, puis d'apparition imposante, puis de menace.
+Décor : A) intérieur du hangar la nuit, sol en béton, caisses en bois empilées, une lampe suspendue ; B) quai de port désert la nuit sous la pluie, conteneurs empilés, flaques, un lampadaire ; C) cellule souterraine sombre, murs de pierre humides, une porte métallique.
+Personnages : CHADY — le personnage de gauche de la planche ; kimono de jiu-jitsu bleu déchiré, sandales, une tache sombre dans le dos. NAËL — le personnage du centre de la planche ; un verre de ses lunettes fêlé. ELYES — jeune homme aux traits doux, cheveux châtains, tenue blanche et verte, aura verte. LES DEUX GARÇONS — environ 7 ans, cheveux noirs courts, sweats sombres. IMED — colosse de deux mètres, carrure gigantesque, épaules aussi larges qu'une porte, bras énormes couverts de veines et de cicatrices, peau mate, crâne rasé, barbe noire épaisse, cicatrice sur l'arcade gauche, regard calme et lourd, débardeur gris trempé, pantalon de treillis noir, grosses bottes. RIYAD — le personnage de droite de la planche ; corne noire recourbée sur le front, œil rouge braise, t-shirt blanc déchiré, visage tuméfié. LE DOCTEUR — homme mince et âgé en blouse blanche, visage à moitié dans l'ombre, petites lunettes rondes qui reflètent la lumière, gants noirs.
 Plan par plan :
 0-3 s : image de départ ; Chady recroquevillé sous la lampe, haletant ; la dernière lueur dorée de la mallette s'éteint.
 3-6 s : bruits de pas précipités ; Naël et Elyes surgissent du fond du hangar en courant ; derrière une caisse, les deux garçons passent la tête, effrayés.
 6-10 s : Elyes s'agenouille et pose les deux mains sur le dos de Chady ; une aura verte douce l'enveloppe, la tache sombre cesse de s'étendre.
 10-14 s : Chady attrape le bras de Naël d'une main tremblante et lui parle à voix basse.
 14-18 s : gros plan sur Naël : sa mâchoire se serre, des fissures de lumière dorée crépitent le long de son avant-bras, une fine vapeur s'en échappe ; le reflet de la lampe tremble dans ses lunettes fêlées.
-18-22 s : Naël se relève et fixe la porte du hangar ; Elyes lève les yeux vers lui, inquiet.
-22-26 s : décor B, cellule souterraine : Riyad suspendu par des chaînes de ténèbres violettes, à genoux, tête basse, sa corne dans la pénombre ; la porte métallique s'ouvre en grinçant, la silhouette du Docteur se découpe dans la lumière.
-26-30 s : le Docteur se penche vers Riyad ; ses lunettes reflètent l'œil rouge de Riyad qui se rallume ; Riyad relève lentement la tête ; noir.
+18-21 s : Naël se relève, sort un vieux téléphone de sa poche et compose un numéro sans hésiter.
+21-24 s : Elyes lève les yeux vers lui, inquiet.
+24-27 s : décor B, sous la pluie, un téléphone vibre dans une main énorme qui le rend minuscule ; plan sur les bottes d'Imed dans une flaque.
+27-31 s : Imed se lève de la caisse sur laquelle il était assis ; la caméra remonte lentement le long de son corps immense ; un éclair illumine son visage ; il dépasse d'une tête la porte du conteneur derrière lui.
+31-35 s : décor C, cellule souterraine : Riyad suspendu par des chaînes de ténèbres violettes, à genoux, tête basse, sa corne dans la pénombre ; la porte métallique s'ouvre en grinçant, la silhouette du Docteur se découpe dans la lumière.
+35-40 s : le Docteur se penche vers Riyad ; ses lunettes reflètent l'œil rouge de Riyad qui se rallume ; Riyad relève lentement la tête ; noir.
 Dialogue :
 10-14 s, CHADY (souffle) : 「リヤドが…ウラスに捕まった…」
 15-18 s, NAËL (voix grave) : 「…取り返す。」
-27-29 s, LE DOCTEUR (voix douce) : 「面白い。」
+19-21 s, NAËL : 「俺たちだけじゃ無理だ。…獣を呼ぶ。」
+22-24 s, ELYES : 「…本気か？」
+28-31 s, IMED (voix très grave, calme) : 「…やっと呼んだか。」
+37-39 s, LE DOCTEUR (voix douce) : 「面白い。」
 Aucun texte à l'écran.
 ```
-Sous-titres : « Riyad… Ulas l'a capturé… » / « …On va le reprendre. » / « Intéressant. »
+Sous-titres : « Riyad… Ulas l'a capturé… » / « …On va le reprendre. » / « Seuls, on y arrivera
+pas. …Il faut appeler la Bête. » / « …T'es sérieux ? » / « …Enfin, tu m'appelles. » /
+« Intéressant. »
 
 ---
 
@@ -698,13 +707,13 @@ Sous-titres : « C'est le chien d'Augustin ! Il a le même tic que Gita ! » / �
 | 4 ter | La corne, le Prisme, le tir sur Chady et l'armée d'Ulas (30 s) | histoire puis action |
 | 4 quater | Riyad submergé par l'armée d'Ulas (18 s) | action |
 | 4 quater bis | La capture de Riyad, Chady téléporté par le Prisme (27 s) | action |
-| 4 quater ter | Le retour de Chady, Riyad face au Docteur (30 s) | histoire |
+| 4 quater ter | Le retour de Chady, l'appel à Imed « la Bête », Riyad face au Docteur (40 s) | histoire |
 | 4 quinquies | Le prix : le titan et l'immeuble (à revoir) | action |
 | 5 | Les voleurs justes : la distribution, le retour d'Ulas, 「面白い」 | histoire |
 | 6 | Soleiman et le SMS | action puis suspense |
 
-**Total :** 7 × 45 s + 18 s + 27 s (prompt 4 quater et 4 quater bis) + 30 s (prompt 4 quater ter) + 30 s + 30 s (prompt 4 ter) + 25 s (prompt 1 bis) + 25 s (prompt 1 ter) + 45 s (prompt 1 quater) + 30 s (prompt 1 quinquies) + 20 s (prompt 2 bis) + 8 s (prompt 2 ter) + 8 s (prompt 2 quater) + 8 s (prompt 2 quinquies) = 10 min 19, plus les clips 1 à 3 (28 s), la scène du pain déjà
-générée (12 s) et le carton titre (5 s) : **environ 11 min 04**.
+**Total :** 7 × 45 s + 18 s + 27 s (prompt 4 quater et 4 quater bis) + 40 s (prompt 4 quater ter) + 30 s + 30 s (prompt 4 ter) + 25 s (prompt 1 bis) + 25 s (prompt 1 ter) + 45 s (prompt 1 quater) + 30 s (prompt 1 quinquies) + 20 s (prompt 2 bis) + 8 s (prompt 2 ter) + 8 s (prompt 2 quater) + 8 s (prompt 2 quinquies) = 10 min 29, plus les clips 1 à 3 (28 s), la scène du pain déjà
+générée (12 s) et le carton titre (5 s) : **environ 11 min 14**.
 
 **Coupé par rapport à la version longue :** la scène du Double est réduite à 15 s, le dialogue
 Kudo-Elyes devient un regard, le montage de la misère et la distribution sont raccourcis.

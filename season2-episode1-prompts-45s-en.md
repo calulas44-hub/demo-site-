@@ -4,9 +4,9 @@ English version of `saison2-episode1-prompts-45s.md`. Short version of the episo
 **Kling 4.5 in 45-second clips**. It picks up at **Soleiman's meal with the family**. Clips 1 to
 3 (Soleiman underwater, the ascent, the quay) stay as in `season2-episode1-prompts-en.md`.
 
-- **20 prompts: eight of 45 s, one of 27 s, one of 18 s, four of 30 s, two of 25 s, one of 20 s and three of 8 s** = 10 min 19 (prompt 1 is 30 s because the bread
+- **20 prompts: eight of 45 s, one of 27 s, one of 18 s, three of 30 s, one of 40 s, two of 25 s, one of 20 s and three of 8 s** = 10 min 29 (prompt 1 is 30 s because the bread
   scene is already generated). With clips 1 to 3 (28 s), the bread scene (12 s) and the title
-  card (5 s): **about 11 min 04**.
+  card (5 s): **about 11 min 14**.
 - **Balance:** about 2 minutes of action (the ambush, the titan, Soleiman vs Chady) and
   3 minutes of story. Every season 2 twist is kept: the poverty, Gita's death, Kudo leaving,
   the Double, the martyr, the price of the fights, Ulas's catchphrase, the Reserve and the text.
@@ -557,33 +557,41 @@ single kick from Ulas, shot against the light.
 
 ---
 
-## Prompt 4d3 — Chady's return (30 s) · story
+## Prompt 4d3 — Chady's return and the Beast (40 s) · story
 **Start frame (Kling, first image):** Chady curled up on the hangar's concrete under the lamp, the
 case clutched to him, a golden glow.
 **Reference image:** the first sheet (Chady on the left, Naël in the centre, Riyad on the right).
+**Caption (CapCut):** "IMED" at the bottom of the screen, from 26 to 30 s, same style as "ADAM MOKRAN".
 
 ```
 The attached images are only references for the characters' faces and appearance. They must not appear as they are in the video: do not reuse them as a shot, a background or a still frame. No background music: only dialogue, sound effects and ambient sound.
 Start frame: Chady curled up on the hangar floor under a hanging lamp, the case clutched to him. Reference image: character sheet; CHADY is the character on the far left, NAËL the character in the centre, RIYAD the character on the far right.
-Duration: 30 s. Format 16:9. Style: cinematic shōnen Japanese anime, night, warm light from a hanging lamp, then violet half-light; urgency, then menace.
-Setting: A) inside the hangar at night, concrete floor, stacked wooden crates, a hanging lamp; B) dark underground cell, damp stone walls, a metal door.
-Characters: CHADY — the character on the left of the sheet; torn blue jiu-jitsu gi, sandals, a dark stain on his back. NAËL — the character in the centre of the sheet; one lens of his glasses cracked. ELYES — young man with gentle features, chestnut hair, white and green outfit, green aura. THE TWO BOYS — about 7 years old, short black hair, dark hoodies. RIYAD — the character on the right of the sheet; curved black horn on his forehead, ember-red eye, torn white t-shirt, bruised face. THE DOCTOR — thin elderly man in a white lab coat, face half in shadow, small round glasses reflecting the light, black gloves.
+Duration: 40 s. Format 16:9. Style: cinematic shōnen Japanese anime, night, warm light from a hanging lamp, then cold rain and lightning, then violet half-light; urgency, then an imposing entrance, then menace.
+Setting: A) inside the hangar at night, concrete floor, stacked wooden crates, a hanging lamp; B) deserted harbour quay at night in the rain, stacked containers, puddles, a street lamp; C) dark underground cell, damp stone walls, a metal door.
+Characters: CHADY — the character on the left of the sheet; torn blue jiu-jitsu gi, sandals, a dark stain on his back. NAËL — the character in the centre of the sheet; one lens of his glasses cracked. ELYES — young man with gentle features, chestnut hair, white and green outfit, green aura. THE TWO BOYS — about 7 years old, short black hair, dark hoodies. IMED — a two-metre colossus, gigantic build, shoulders as wide as a door, huge arms covered in veins and scars, olive skin, shaved head, thick black beard, a scar over his left eyebrow, calm heavy gaze, soaked grey tank top, black combat trousers, heavy boots. RIYAD — the character on the right of the sheet; curved black horn on his forehead, ember-red eye, torn white t-shirt, bruised face. THE DOCTOR — thin elderly man in a white lab coat, face half in shadow, small round glasses reflecting the light, black gloves.
 Shot by shot:
 0-3 s: start frame; Chady curled up under the lamp, gasping; the case's last golden glow fades.
 3-6 s: hurried footsteps; Naël and Elyes burst in running from the back of the hangar; behind a crate, the two boys peek out, frightened.
 6-10 s: Elyes kneels and lays both hands on Chady's back; a soft green aura surrounds him, the dark stain stops spreading.
 10-14 s: Chady grabs Naël's arm with a trembling hand and speaks to him in a low voice.
 14-18 s: close-up on Naël: his jaw clenches, cracks of golden light crackle along his forearm, a thin steam rises from it; the lamp's reflection trembles in his cracked glasses.
-18-22 s: Naël stands up and stares at the hangar door; Elyes looks up at him, worried.
-22-26 s: setting B, underground cell: Riyad held by chains of violet darkness, on his knees, head down, his horn in the shadows; the metal door creaks open, the Doctor's silhouette stands out against the light.
-26-30 s: the Doctor leans toward Riyad; his glasses reflect Riyad's red eye as it lights up again; Riyad slowly raises his head; cut to black.
+18-21 s: Naël stands up, takes an old phone out of his pocket and dials a number without hesitating.
+21-24 s: Elyes looks up at him, worried.
+24-27 s: setting B, in the rain, a phone vibrates in a huge hand that makes it look tiny; shot of Imed's boots in a puddle.
+27-31 s: Imed stands up from the crate he was sitting on; the camera slowly travels up his immense body; a flash of lightning lights up his face; he is a head taller than the container door behind him.
+31-35 s: setting C, underground cell: Riyad held by chains of violet darkness, on his knees, head down, his horn in the shadows; the metal door creaks open, the Doctor's silhouette stands out against the light.
+35-40 s: the Doctor leans toward Riyad; his glasses reflect Riyad's red eye as it lights up again; Riyad slowly raises his head; cut to black.
 Dialogue:
 10-14 s, CHADY (breathless): 「リヤドが…ウラスに捕まった…」
 15-18 s, NAËL (deep voice): 「…取り返す。」
-27-29 s, THE DOCTOR (soft voice): 「面白い。」
+19-21 s, NAËL: 「俺たちだけじゃ無理だ。…獣を呼ぶ。」
+22-24 s, ELYES: 「…本気か？」
+28-31 s, IMED (very deep, calm voice): 「…やっと呼んだか。」
+37-39 s, THE DOCTOR (soft voice): 「面白い。」
 No on-screen text.
 ```
-Subtitles: "Riyad… Ulas captured him…" / "…We're taking him back." / "Interesting."
+Subtitles: "Riyad… Ulas captured him…" / "…We're taking him back." / "We can't do this alone.
+…We have to call the Beast." / "…Are you serious?" / "…About time you called." / "Interesting."
 
 ---
 
@@ -693,13 +701,13 @@ don't have to believe me. But I know where the Reserve is."
 | 4c | The horn, the Prism, the shot at Chady and Ulas's army (30 s) | story then action |
 | 4d | Riyad overwhelmed by Ulas's army (18 s) | action |
 | 4d2 | Riyad's capture, Chady teleported by the Prism (27 s) | action |
-| 4d3 | Chady's return, Riyad faces the Doctor (30 s) | story |
+| 4d3 | Chady's return, the call to Imed "the Beast", Riyad faces the Doctor (40 s) | story |
 | 4e | The price: the titan and the building (to be reworked) | action |
 | 5 | The righteous thieves: the distribution, Ulas returns, 「面白い」 | story |
 | 6 | Soleiman and the text message | action then suspense |
 
-**Total:** 7 × 45 s + 18 s + 27 s (prompts 4d and 4d2) + 30 s (prompt 4d3) + 30 s + 30 s (prompt 4c) + 25 s (prompt 1b) + 25 s (prompt 1c) + 45 s (prompt 1d) + 30 s (prompt 1e) + 20 s (prompt 2b) + 8 s (prompt 2c) + 8 s (prompt 2d) + 8 s (prompt 2e) = 10 min 19, plus clips 1 to 3 (28 s), the already-generated bread
-scene (12 s) and the title card (5 s): **about 11 min 04**.
+**Total:** 7 × 45 s + 18 s + 27 s (prompts 4d and 4d2) + 40 s (prompt 4d3) + 30 s + 30 s (prompt 4c) + 25 s (prompt 1b) + 25 s (prompt 1c) + 45 s (prompt 1d) + 30 s (prompt 1e) + 20 s (prompt 2b) + 8 s (prompt 2c) + 8 s (prompt 2d) + 8 s (prompt 2e) = 10 min 29, plus clips 1 to 3 (28 s), the already-generated bread
+scene (12 s) and the title card (5 s): **about 11 min 14**.
 
 **Cut from the long version:** the Double scene is down to 15 s, the Kudo-Elyes dialogue becomes
 a look, the poverty montage and the distribution are shorter. No twist is lost.
