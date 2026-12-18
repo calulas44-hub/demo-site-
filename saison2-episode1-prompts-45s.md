@@ -4,9 +4,9 @@ Version courte de l'épisode, pour **Kling 4.5 en clips de 45 secondes**. Elle r
 du **repas de Soleiman chez la famille**. Les clips 1 à 3 (Soleiman sous l'eau, la remontée, le
 quai) restent ceux de `saison2-episode1-prompts.md`.
 
-- **14 prompts : six de 45 s, deux de 30 s, deux de 25 s, un de 20 s et trois de 8 s** = 7 min 04 (le prompt 1 fait 30 s car la scène du
+- **15 prompts : sept de 45 s, deux de 30 s, deux de 25 s, un de 20 s et trois de 8 s** = 7 min 49 (le prompt 1 fait 30 s car la scène du
   pain est déjà générée). Avec les clips 1 à 3 (28 s), la scène du pain (12 s) et le carton
-  titre (5 s) : **environ 7 min 49**.
+  titre (5 s) : **environ 8 min 34**.
 - **Équilibre :** environ 2 minutes d'action (l'embuscade, le titan, Soleiman contre Chady)
   et 3 minutes d'histoire. Tous les rebondissements de la saison 2 sont gardés : la misère, la
   mort de Gita, le départ de Kudo, le Double, le martyr, le prix des combats, le tic d'Ulas, la
@@ -379,30 +379,65 @@ Marine. Ce soir, on le prend. » / « …Approchez. » / « Halte, terroristes. 
 
 ---
 
-## Prompt 4 — Le prix (45 s) · action
+## Prompt 4 — Riyad contre l'Amirale (45 s) · action
+**Image de départ (Kling, première image) :** l'Amirale de dos au premier plan, Riyad face à elle,
+le démon dressé derrière lui devant les camions.
+**Image de référence :** la planche de personnages (Riyad tout à droite).
+**Musique (Suno, ajoutée au montage dans CapCut) :** « epic dark anime orchestral, taiko drums,
+choir, fast tempo », coupée net à 34 s pour l'impact du sabre qui se brise.
+
+```
+Les images jointes servent uniquement de référence pour le visage et l'apparence des personnages. Elles ne doivent pas apparaître telles quelles dans la vidéo : ne pas les reprendre comme plan, comme décor ou comme image fixe. Aucune musique de fond : uniquement les dialogues, les bruitages et le son d'ambiance.
+Image de départ : l'Amirale de dos, Riyad face à elle, le démon derrière lui. Image de référence : planche de personnages ; RIYAD est le personnage tout à droite (barbe noire, t-shirt blanc, veste bleu marine posée sur les épaules, pantalon noir).
+Durée : 45 s. Format 16:9. Style : animé japonais shōnen cinématographique, combat de très haute qualité, animation fluide et rapide, nuit, contraste entre la lumière blanche de l'Amirale et l'orange de la lave.
+Décor : route côtière la nuit, falaises et mer, convoi de camions blindés blancs arrêtés, phares allumés, asphalte qui se fissure au fil du combat.
+Personnages : RIYAD — le personnage de droite de la planche ; yeux rouge braise aux pupilles fendues, aura rouge orangé chargée de braises. L'AMIRALE — grande femme, cheveux argentés mi-longs au carré, uniforme blanc, long manteau blanc d'amiral à épaulettes dorées, sabre courbe ; ses coups de sabre projettent des lames d'énergie blanche ; elle se déplace si vite qu'elle laisse des images rémanentes blanches. LE DÉMON DE RIYAD — créature géante de 15 mètres, silhouette humanoïde massive aux épaules énormes et à la taille fine ; peau noire comme de la roche volcanique refroidie, craquelée de fissures de lave orange vif qui pulsent au rythme d'un cœur ; deux grandes cornes noires recourbées vers l'avant, aux pointes rougeoyantes ; visage sans nez ni bouche visibles, seulement deux yeux rouge braise aux pupilles fendues ; immenses ailes membraneuses noires, déchirées sur les bords, dont les nervures brillent de lave ; mains à quatre doigts griffus. RIYAD EN FORME HYBRIDE — même visage et même carrure, mais des fissures de lave orange lui parcourent la peau du cou jusqu'aux mains ; une corne noire recourbée pousse sur le côté gauche de son front ; son bras droit est recouvert de roche volcanique noire jusqu'à l'épaule, terminé par une main à quatre griffes ; deux petites ailes noires déchirées, veinées de lave, dans son dos ; sa veste a brûlé, son t-shirt blanc est déchiré.
+Chorégraphie plan par plan :
+0-3 s : image de départ ; l'Amirale, de dos, lève lentement son sabre ; le démon baisse la tête vers elle, la lave de ses fissures pulse plus fort.
+3-7 s : l'Amirale disparaît dans un éclair blanc et frappe Riyad en diagonale ; la main géante du démon s'abat devant lui et encaisse le coup ; gerbe d'étincelles blanches et de lave, l'asphalte se fend sous leurs pieds.
+7-11 s : Riyad charge, poing armé ; le démon fait exactement le même geste au même instant et son poing géant écrase la route là où se tenait l'Amirale ; elle a déjà bondi et court le long du bras du démon.
+11-15 s : arrivée à l'épaule du démon, elle tranche d'un coup : une longue entaille blanche s'ouvre, la lave jaillit ; grondement sourd ; au même instant, Riyad grimace et se tient l'épaule.
+15-19 s : elle retombe derrière Riyad, sabre vers sa nuque ; il se retourne et attrape la lame à mains nues, la lave grésille sur l'acier ; elle le repousse d'un coup de pied à la poitrine, il glisse sur dix mètres et pose un genou à terre.
+19-23 s : l'Amirale s'avance lentement, sabre baissé ; Riyad, un genou au sol, relève la tête et sourit.
+23-29 s : le démon s'effondre en un tourbillon de feu et de lave qui s'engouffre dans le dos de Riyad ; Riyad se relève dans une colonne de lumière orange ; il prend sa forme hybride : fissures de lave sur la peau, corne noire sur le front, bras droit de roche volcanique griffu, petites ailes de lave ; sa veste part en cendres.
+29-34 s : échange à très grande vitesse : sabre contre bras de roche, chaque choc libère une onde de choc qui fait exploser les vitres des camions ; étincelles blanches et orange en alternance ; la caméra tourne autour des deux combattants.
+34-38 s : silence brutal ; ralenti : le sabre frappe le bras de roche de face, se fissure, puis vole en éclats d'acier qui tournoient dans la lumière des phares.
+38-42 s : le poing griffu de Riyad frappe l'Amirale en plein ventre ; elle est projetée contre la calandre du camion de tête, qui se plie sous l'impact ; elle tombe à genoux, le manteau déchiré, la garde du sabre brisé à la main.
+42-45 s : Riyad se tient au-dessus d'elle, la vapeur s'échappe de ses fissures de lave, sa forme hybride vacille ; l'Amirale relève la tête vers lui et esquisse un sourire.
+Dialogue :
+19-22 s, L'AMIRALE (voix calme) : 「その悪魔は、お前の弱点だ。」
+27-29 s, RIYAD (voix grave, double voix) : 「違う。俺たちは一つだ。」
+43-45 s, L'AMIRALE (souffle court) : 「…ソレイマンの言った通りだ。」
+Aucun texte à l'écran.
+```
+Sous-titres : « Ce démon, c'est ta faiblesse. » / « Non. Lui et moi, on ne fait qu'un. » /
+« …C'est bien ce que disait Soleiman. »
+
+---
+
+## Prompt 4 bis — Le prix (45 s) · action
 **Références :** l'Amirale, Riyad, Naël, Elyes, Chady.
 **Musique (Suno) :** « epic dark anime orchestral, taiko drums, choir », puis silence brutal à 28 s.
 
 ```
 Durée : 45 s. Format 16:9. Style : animé japonais shōnen, combat spectaculaire qui tourne au tragique, nuit.
 Décor : route côtière la nuit, à côté d'un immeuble d'habitation de cinq étages aux fenêtres allumées.
-Personnages : L'AMIRALE — grande femme, cheveux argentés coupés court, uniforme blanc, long manteau blanc d'amiral à épaulettes dorées, sabre courbe. RIYAD — carrure massive, barbe noire, t-shirt blanc, veste bleu marine, yeux rouge braise, aura rouge orangé. Le démon géant à peau noire craquelée de lave orange, cornes, ailes. NAËL — cheveux noirs très bouclés, petites lunettes rondes, barbe, torse nu couvert de bleus. ELYES — tenue blanche et verte, aura verte. CHADY — kimono de jiu-jitsu bleu.
+Personnages : L'AMIRALE — grande femme, cheveux argentés coupés court, uniforme blanc, long manteau blanc d'amiral à épaulettes dorées, sabre courbe. RIYAD — carrure massive, barbe noire, t-shirt blanc, veste bleu marine, yeux rouge braise, aura rouge orangé. NAËL — cheveux noirs très bouclés, petites lunettes rondes, barbe, torse nu couvert de bleus. ELYES — tenue blanche et verte, aura verte. CHADY — kimono de jiu-jitsu bleu.
 Plan par plan :
-0-7 s : l'Amirale fend l'air, une vague d'énergie blanche file vers Riyad ; le bras du démon la bloque, explosion d'étincelles et de lave, l'asphalte se fissure, l'Amirale recule en glissant.
+0-7 s : l'Amirale à genoux contre le camion de tête défoncé, la garde de son sabre brisé à la main ; Riyad, redevenu humain, haletant, de la vapeur s'échappant de sa peau, se retourne vers les autres camions.
 7-11 s : les derniers camions font demi-tour pour fuir ; Naël retire ses lunettes, des éclairs jaunes crépitent autour de lui.
 11-17 s : explosion de lumière et de vapeur ; il devient une créature bestiale géante de 16 mètres, fourrure brun doré, veines dorées lumineuses, vapeur, il garde ses cheveux bouclés et sa barbe.
 17-22 s : la créature rattrape le dernier camion en deux enjambées et le soulève d'une main.
 22-28 s : en pivotant, son bras heurte la façade de l'immeuble ; la façade s'effondre en partie dans un énorme nuage de poussière.
 28-32 s : silence ; des habitants sortent en courant, couverts de poussière ; très gros plan sur les yeux de la créature qui s'écarquillent.
-32-36 s : Riyad crie vers elle ; l'Amirale disparaît dans la poussière en lançant un dernier regard.
+32-36 s : Riyad crie vers elle ; derrière lui, l'Amirale, toujours à genoux, regarde la créature, livide.
 36-45 s : Naël, redevenu humain, à genoux dans la poussière, regarde ses mains ; derrière lui, Elyes soigne des habitants et Chady porte un enfant indemne.
 Dialogue :
 32-34 s, RIYAD : 「ナエル！」
-34-36 s, L'AMIRALE : 「覚えておけ。」
 39-44 s, NAËL (voix brisée) : 「俺が…やったのか。」
 Aucun sang. Aucun texte à l'écran.
 ```
-Sous-titres : « Naël ! » / « Souvenez-vous de ça. » / « C'est… moi qui ai fait ça ? »
+Sous-titres : « Naël ! » / « C'est… moi qui ai fait ça ? »
 Si Kling refuse l'effondrement, retire le passage de 22 à 28 s et génère-le à part avec Wan2GP.
 
 ---
@@ -481,12 +516,13 @@ Sous-titres : « C'est le chien d'Augustin ! Il a le même tic que Gita ! » / �
 | 2 quater | Naël transperce Adam Mokran de son bras géant (8 s) | action |
 | 2 quinquies | Naël tend la main aux deux garçons, noir (8 s) | histoire |
 | 3 | Le hangar avec les enfants, puis l'embuscade du convoi | histoire puis action |
-| 4 | Le prix : le titan et l'immeuble | action |
+| 4 | Riyad contre l'Amirale : le démon, puis la forme hybride | action |
+| 4 bis | Le prix : le titan et l'immeuble | action |
 | 5 | Les voleurs justes : la distribution, le retour d'Ulas, 「面白い」 | histoire |
 | 6 | Soleiman et le SMS | action puis suspense |
 
-**Total :** 5 × 45 s + 30 s + 25 s (prompt 1 bis) + 25 s (prompt 1 ter) + 45 s (prompt 1 quater) + 30 s (prompt 1 quinquies) + 20 s (prompt 2 bis) + 8 s (prompt 2 ter) + 8 s (prompt 2 quater) + 8 s (prompt 2 quinquies) = 7 min 04, plus les clips 1 à 3 (28 s), la scène du pain déjà
-générée (12 s) et le carton titre (5 s) : **environ 7 min 49**.
+**Total :** 6 × 45 s + 30 s + 25 s (prompt 1 bis) + 25 s (prompt 1 ter) + 45 s (prompt 1 quater) + 30 s (prompt 1 quinquies) + 20 s (prompt 2 bis) + 8 s (prompt 2 ter) + 8 s (prompt 2 quater) + 8 s (prompt 2 quinquies) = 7 min 49, plus les clips 1 à 3 (28 s), la scène du pain déjà
+générée (12 s) et le carton titre (5 s) : **environ 8 min 34**.
 
 **Coupé par rapport à la version longue :** la scène du Double est réduite à 15 s, le dialogue
 Kudo-Elyes devient un regard, le montage de la misère et la distribution sont raccourcis.

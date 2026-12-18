@@ -4,9 +4,9 @@ English version of `saison2-episode1-prompts-45s.md`. Short version of the episo
 **Kling 4.5 in 45-second clips**. It picks up at **Soleiman's meal with the family**. Clips 1 to
 3 (Soleiman underwater, the ascent, the quay) stay as in `season2-episode1-prompts-en.md`.
 
-- **14 prompts: six of 45 s, two of 30 s, two of 25 s, one of 20 s and three of 8 s** = 7 min 04 (prompt 1 is 30 s because the bread
+- **15 prompts: seven of 45 s, two of 30 s, two of 25 s, one of 20 s and three of 8 s** = 7 min 49 (prompt 1 is 30 s because the bread
   scene is already generated). With clips 1 to 3 (28 s), the bread scene (12 s) and the title
-  card (5 s): **about 7 min 49**.
+  card (5 s): **about 8 min 34**.
 - **Balance:** about 2 minutes of action (the ambush, the titan, Soleiman vs Chady) and
   3 minutes of story. Every season 2 twist is kept: the poverty, Gita's death, Kudo leaving,
   the Double, the martyr, the price of the fights, Ulas's catchphrase, the Reserve and the text.
@@ -376,30 +376,65 @@ we take it." / "…Come on." / "Halt, terrorists." / "Shut up."
 
 ---
 
-## Prompt 4 — The price (45 s) · action
+## Prompt 4 — Riyad vs the Admiral (45 s) · action
+**Start frame (Kling, first image):** the Admiral from behind in the foreground, Riyad facing her,
+the demon towering behind him in front of the trucks.
+**Reference image:** the character sheet (Riyad far right).
+**Music (Suno, added in the CapCut edit):** "epic dark anime orchestral, taiko drums, choir, fast
+tempo", cut dead at 34 s for the impact of the breaking saber.
+
+```
+The attached images are only references for the characters' faces and appearance. They must not appear as they are in the video: do not reuse them as a shot, a background or a still frame. No background music: only dialogue, sound effects and ambient sound.
+Start frame: the Admiral from behind, Riyad facing her, the demon behind him. Reference image: character sheet; RIYAD is the character on the far right (black beard, white t-shirt, navy-blue jacket draped over his shoulders, black trousers).
+Duration: 45 s. Format 16:9. Style: cinematic shōnen Japanese anime, top-quality fight, fluid and fast animation, night, contrast between the Admiral's white light and the orange of the lava.
+Setting: coastal road at night, cliffs and sea, convoy of stopped white armored trucks, headlights on, asphalt cracking as the fight goes on.
+Characters: RIYAD — the character on the right of the sheet; ember-red eyes with slit pupils, red-orange aura full of embers. THE ADMIRAL — tall woman, chin-length silver bob, white uniform, long white admiral coat with gold epaulettes, curved saber; her saber strikes send out blades of white energy; she moves so fast she leaves white afterimages. RIYAD'S DEMON — a 15-metre giant creature, massive humanoid silhouette with huge shoulders and a narrow waist; skin black like cooled volcanic rock, cracked with bright orange lava fissures that pulse like a heartbeat; two large black horns curving forward, with glowing tips; a face with no visible nose or mouth, only two ember-red eyes with slit pupils; immense black membranous wings, torn at the edges, their veins glowing with lava; four-fingered clawed hands. RIYAD IN HYBRID FORM — same face and build, but orange lava fissures run across his skin from his neck to his hands; a curved black horn grows on the left side of his forehead; his right arm is covered in black volcanic rock up to the shoulder, ending in a four-clawed hand; two small torn black wings veined with lava on his back; his jacket has burned away, his white t-shirt is torn.
+Choreography shot by shot:
+0-3 s: start frame; the Admiral, from behind, slowly raises her saber; the demon lowers its head toward her, the lava in its fissures pulsing harder.
+3-7 s: the Admiral vanishes in a white flash and slashes diagonally at Riyad; the demon's giant hand slams down in front of him and takes the blow; a burst of white sparks and lava, the asphalt splits under their feet.
+7-11 s: Riyad charges, fist cocked; the demon makes exactly the same move at the same moment and its giant fist crushes the road where the Admiral stood; she has already leapt and is running along the demon's arm.
+11-15 s: reaching the demon's shoulder, she slashes once: a long white gash opens, lava gushes out; a deep rumble; at the same moment, Riyad winces and clutches his own shoulder.
+15-19 s: she lands behind Riyad, saber toward his neck; he spins and catches the blade bare-handed, lava sizzling on the steel; she kicks him away in the chest, he slides ten metres and drops to one knee.
+19-23 s: the Admiral walks forward slowly, saber lowered; Riyad, on one knee, looks up and smiles.
+23-29 s: the demon collapses into a whirlwind of fire and lava that pours into Riyad's back; Riyad stands up in a column of orange light; he takes his hybrid form: lava fissures on his skin, black horn on his forehead, clawed volcanic-rock right arm, small lava wings; his jacket burns to ash.
+29-34 s: very high-speed exchange: saber against rock arm, each clash releases a shockwave that blows out the trucks' windows; white and orange sparks alternate; the camera circles the two fighters.
+34-38 s: sudden silence; slow motion: the saber hits the rock arm head-on, cracks, then shatters into shards of steel spinning in the headlights.
+38-42 s: Riyad's clawed fist hits the Admiral square in the stomach; she is thrown against the grille of the lead truck, which buckles under the impact; she falls to her knees, coat torn, the hilt of her broken saber in her hand.
+42-45 s: Riyad stands over her, steam rising from his lava fissures, his hybrid form flickering; the Admiral looks up at him and gives a faint smile.
+Dialogue:
+19-22 s, THE ADMIRAL (calm voice): 「その悪魔は、お前の弱点だ。」
+27-29 s, RIYAD (deep voice, doubled): 「違う。俺たちは一つだ。」
+43-45 s, THE ADMIRAL (out of breath): 「…ソレイマンの言った通りだ。」
+No on-screen text.
+```
+Subtitles: "That demon is your weakness." / "No. He and I are one." /
+"…Just as Soleiman said."
+
+---
+
+## Prompt 4b — The price (45 s) · action
 **References:** the Admiral, Riyad, Naël, Elyes, Chady.
 **Music (Suno):** "epic dark anime orchestral, taiko drums, choir", then sudden silence at 28 s.
 
 ```
 Duration: 45 s. 16:9. Style: Japanese shōnen anime, spectacular fight turning tragic, night.
 Setting: coastal road at night, next to a five-storey apartment building with lit windows.
-Characters: THE ADMIRAL — tall woman, short silver hair, white uniform, long white admiral coat with gold epaulettes, curved saber. RIYAD — heavily built, black beard, white t-shirt, navy blue jacket, ember-red eyes, red-orange aura. The giant demon with black skin cracked with orange lava, horns, wings. NAËL — very curly black hair, small round glasses, beard, bare chest covered in bruises. ELYES — white and green outfit, green aura. CHADY — blue jiu-jitsu gi.
+Characters: THE ADMIRAL — tall woman, short silver hair, white uniform, long white admiral coat with gold epaulettes, curved saber. RIYAD — heavily built, black beard, white t-shirt, navy blue jacket, ember-red eyes, red-orange aura. NAËL — very curly black hair, small round glasses, beard, bare chest covered in bruises. ELYES — white and green outfit, green aura. CHADY — blue jiu-jitsu gi.
 Shot by shot:
-0-7 s: the Admiral slashes the air, a white energy wave flies toward Riyad; the demon's arm blocks it, explosion of sparks and lava, the asphalt cracks, the Admiral slides backward.
+0-7 s: the Admiral on her knees against the crushed lead truck, the hilt of her broken saber in her hand; Riyad, back to human form, panting, steam rising from his skin, turns toward the other trucks.
 7-11 s: the last trucks turn around to flee; Naël takes off his glasses, yellow lightning crackles around him.
 11-17 s: burst of light and steam; he becomes a giant beast-like creature 16 meters tall, golden-brown fur, glowing golden veins, steam, keeping his curly hair and beard.
 17-22 s: the creature catches the last truck in two strides and lifts it with one hand.
 22-28 s: as it pivots, its arm hits the building's facade; the facade partly collapses in a huge cloud of dust.
 28-32 s: silence; residents run out covered in dust; extreme close-up on the creature's eyes widening.
-32-36 s: Riyad shouts up at it; the Admiral disappears into the dust with one last look.
+32-36 s: Riyad shouts up at it; behind him, the Admiral, still on her knees, stares at the creature, ashen.
 36-45 s: Naël, back in human form, on his knees in the dust, looks at his hands; behind him, Elyes heals residents and Chady carries an unharmed child.
 Dialogue:
 32-34 s, RIYAD: 「ナエル！」
-34-36 s, THE ADMIRAL: 「覚えておけ。」
 39-44 s, NAËL (broken voice): 「俺が…やったのか。」
 No blood. No text on screen.
 ```
-Subtitles: "Naël!" / "Remember this." / "Did I… do this?"
+Subtitles: "Naël!" / "Did I… do this?"
 If Kling refuses the collapse, remove the 22-28 s shot and generate it separately with Wan2GP.
 
 ---
@@ -477,12 +512,13 @@ don't have to believe me. But I know where the Reserve is."
 | 2d | Naël runs Adam Mokran through with his giant arm (8 s) | action |
 | 2e | Naël holds out his hand to the two boys, cut to black (8 s) | story |
 | 3 | The hangar with the children, then the convoy ambush | story then action |
-| 4 | The price: the titan and the building | action |
+| 4 | Riyad vs the Admiral: the demon, then the hybrid form | action |
+| 4b | The price: the titan and the building | action |
 | 5 | The righteous thieves: the distribution, Ulas returns, 「面白い」 | story |
 | 6 | Soleiman and the text message | action then suspense |
 
-**Total:** 5 × 45 s + 30 s + 25 s (prompt 1b) + 25 s (prompt 1c) + 45 s (prompt 1d) + 30 s (prompt 1e) + 20 s (prompt 2b) + 8 s (prompt 2c) + 8 s (prompt 2d) + 8 s (prompt 2e) = 7 min 04, plus clips 1 to 3 (28 s), the already-generated bread
-scene (12 s) and the title card (5 s): **about 7 min 49**.
+**Total:** 6 × 45 s + 30 s + 25 s (prompt 1b) + 25 s (prompt 1c) + 45 s (prompt 1d) + 30 s (prompt 1e) + 20 s (prompt 2b) + 8 s (prompt 2c) + 8 s (prompt 2d) + 8 s (prompt 2e) = 7 min 49, plus clips 1 to 3 (28 s), the already-generated bread
+scene (12 s) and the title card (5 s): **about 8 min 34**.
 
 **Cut from the long version:** the Double scene is down to 15 s, the Kudo-Elyes dialogue becomes
 a look, the poverty montage and the distribution are shorter. No twist is lost.
