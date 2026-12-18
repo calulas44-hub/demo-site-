@@ -4,9 +4,9 @@ Version courte de l'épisode, pour **Kling 4.5 en clips de 45 secondes**. Elle r
 du **repas de Soleiman chez la famille**. Les clips 1 à 3 (Soleiman sous l'eau, la remontée, le
 quai) restent ceux de `saison2-episode1-prompts.md`.
 
-- **20 prompts : huit de 45 s, un de 27 s, un de 18 s, trois de 30 s, un de 40 s, deux de 25 s, un de 20 s et trois de 8 s** = 10 min 29 (le prompt 1 fait 30 s car la scène du
+- **20 prompts : huit de 45 s, un de 27 s, un de 18 s, quatre de 30 s, un de 40 s, deux de 25 s, un de 20 s et trois de 8 s** = 10 min 59 (le prompt 1 fait 30 s car la scène du
   pain est déjà générée). Avec les clips 1 à 3 (28 s), la scène du pain (12 s) et le carton
-  titre (5 s) : **environ 11 min 14**.
+  titre (5 s) : **environ 11 min 44**.
 - **Équilibre :** environ 2 minutes d'action (l'embuscade, le titan, Soleiman contre Chady)
   et 3 minutes d'histoire. Tous les rebondissements de la saison 2 sont gardés : la misère, la
   mort de Gita, le départ de Kudo, le Double, le martyr, le prix des combats, le tic d'Ulas, la
@@ -600,6 +600,39 @@ pas. …Il faut appeler la Bête. » / « …T'es sérieux ? » / « …Enfin, t
 
 ---
 
+## Prompt 4 quater ter bis — La réunion : « c'était un piège » (30 s) · histoire
+**Placement :** juste après la cellule de Riyad (fin du prompt 4 quater ter).
+**Images de référence :** aucune obligatoire ; tous les personnages sont décrits dans le texte.
+Si tu veux en joindre une, ajoute la planche d'Ulas (personnage de droite) et indique sa position.
+
+```
+Les images jointes servent uniquement de référence pour le visage et l'apparence des personnages. Elles ne doivent pas apparaître telles quelles dans la vidéo : ne pas les reprendre comme plan, comme décor ou comme image fixe. Aucune musique de fond : uniquement les dialogues, les bruitages et le son d'ambiance.
+Durée : 30 s. Format 16:9. Style : animé japonais shōnen cinématographique, ambiance sombre et solennelle, lumière de bougies et reflets froids de l'écran, tension sourde.
+Décor : immense salle de pierre sombre, cinq hauts sièges en arc de cercle dont deux dans l'ombre totale, une grande fenêtre sur la ville la nuit, un écran mural affichant une carte de la côte avec des points lumineux.
+Personnages : AUGUSTIN — vieillard très grand, longs cheveux blancs, toge noire, médaillon doré, pipe. LE DIRECTEUR — homme d'âge mûr en costume sombre, le visage fermé. LE DOCTEUR — homme mince et âgé en blouse blanche, visage à moitié dans l'ombre, petites lunettes rondes qui reflètent la lumière, gants noirs. ULAS — jeune homme athlétique, veste blanc-gris, capuche baissée, barbe courte, yeux violets lumineux, lueur violette au cou, pantalon cargo noir, bottes.
+Plan par plan :
+0-4 s : plan large de la salle ; Augustin, debout devant la fenêtre, de dos, la fumée de sa pipe monte ; sur l'écran mural, le point rouge du convoi est éteint ; le Directeur, Ulas et le Docteur attendent en arc de cercle.
+4-8 s : gros plan sur Augustin qui se retourne lentement ; il parle calmement.
+8-12 s : plan sur le Directeur, livide, qui serre la mâchoire.
+12-16 s : retour sur Augustin qui tire sur sa pipe, un léger sourire.
+16-21 s : le Docteur s'avance vers l'écran et le touche : un point doré se met à clignoter sur la carte, à l'emplacement du hangar ; ses lunettes reflètent le point.
+21-25 s : plan sur Ulas, immobile, mains dans le dos ; il prend la parole sans émotion.
+25-30 s : Augustin pose une main sur l'épaule d'Ulas ; Ulas baisse les yeux, son poing se serre derrière son dos ; sur la carte, le point doré continue de clignoter ; noir.
+Dialogue :
+4-8 s, AUGUSTIN (voix très grave) : 「あの輸送隊は餌だった。」
+9-12 s, LE DIRECTEUR : 「…提督は？」
+12-16 s, AUGUSTIN : 「殉教者だ。ギタと同じようにな。」
+17-21 s, LE DOCTEUR (voix douce) : 「プリズムは自分から彼らを巣へ導いた。」
+22-25 s, ULAS (voix froide) : 「日時も場所も、俺が伝えた。」
+26-29 s, AUGUSTIN : 「約束どおり、妹に会わせてやろう。」
+Aucun texte à l'écran.
+```
+Sous-titres : « Ce convoi n'était qu'un appât. » / « …Et l'Amirale ? » / « Une martyre. Comme Gita. »
+/ « Le Prisme les a menés lui-même jusqu'à leur repaire. » / « L'heure et le lieu, c'est moi qui les ai
+donnés. » / « Comme promis, tu reverras ta sœur. »
+
+---
+
 ## Prompt 4 quinquies — Le prix (45 s) · action
 **À revoir :** cette scène ne colle plus depuis la capture de Riyad (prompt 4 quater).
 **Références :** Riyad, Naël, Elyes, Chady.
@@ -708,11 +741,12 @@ Sous-titres : « C'est le chien d'Augustin ! Il a le même tic que Gita ! » / �
 | 4 quater | Riyad submergé par l'armée d'Ulas (18 s) | action |
 | 4 quater bis | La capture de Riyad, Chady téléporté par le Prisme (27 s) | action |
 | 4 quater ter | Le retour de Chady, l'appel à Imed « la Bête », Riyad face au Docteur (40 s) | histoire |
+| 4 quater ter bis | La réunion : « c'était un piège » (30 s) | histoire |
 | 4 quinquies | Le prix : le titan et l'immeuble (à revoir) | action |
 | 5 | Les voleurs justes : la distribution, le retour d'Ulas, 「面白い」 | histoire |
 | 6 | Soleiman et le SMS | action puis suspense |
 
-**Total :** 7 × 45 s + 18 s + 27 s (prompt 4 quater et 4 quater bis) + 40 s (prompt 4 quater ter) + 30 s + 30 s (prompt 4 ter) + 25 s (prompt 1 bis) + 25 s (prompt 1 ter) + 45 s (prompt 1 quater) + 30 s (prompt 1 quinquies) + 20 s (prompt 2 bis) + 8 s (prompt 2 ter) + 8 s (prompt 2 quater) + 8 s (prompt 2 quinquies) = 10 min 29, plus les clips 1 à 3 (28 s), la scène du pain déjà
+**Total :** 7 × 45 s + 18 s + 27 s (prompt 4 quater et 4 quater bis) + 40 s (prompt 4 quater ter) + 30 s (prompt 4 quater ter bis) + 30 s + 30 s (prompt 4 ter) + 25 s (prompt 1 bis) + 25 s (prompt 1 ter) + 45 s (prompt 1 quater) + 30 s (prompt 1 quinquies) + 20 s (prompt 2 bis) + 8 s (prompt 2 ter) + 8 s (prompt 2 quater) + 8 s (prompt 2 quinquies) = 10 min 29, plus les clips 1 à 3 (28 s), la scène du pain déjà
 générée (12 s) et le carton titre (5 s) : **environ 11 min 14**.
 
 **Coupé par rapport à la version longue :** la scène du Double est réduite à 15 s, le dialogue

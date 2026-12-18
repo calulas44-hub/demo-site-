@@ -4,9 +4,9 @@ English version of `saison2-episode1-prompts-45s.md`. Short version of the episo
 **Kling 4.5 in 45-second clips**. It picks up at **Soleiman's meal with the family**. Clips 1 to
 3 (Soleiman underwater, the ascent, the quay) stay as in `season2-episode1-prompts-en.md`.
 
-- **20 prompts: eight of 45 s, one of 27 s, one of 18 s, three of 30 s, one of 40 s, two of 25 s, one of 20 s and three of 8 s** = 10 min 29 (prompt 1 is 30 s because the bread
+- **20 prompts: eight of 45 s, one of 27 s, one of 18 s, four of 30 s, one of 40 s, two of 25 s, one of 20 s and three of 8 s** = 10 min 59 (prompt 1 is 30 s because the bread
   scene is already generated). With clips 1 to 3 (28 s), the bread scene (12 s) and the title
-  card (5 s): **about 11 min 14**.
+  card (5 s): **about 11 min 44**.
 - **Balance:** about 2 minutes of action (the ambush, the titan, Soleiman vs Chady) and
   3 minutes of story. Every season 2 twist is kept: the poverty, Gita's death, Kudo leaving,
   the Double, the martyr, the price of the fights, Ulas's catchphrase, the Reserve and the text.
@@ -595,6 +595,39 @@ Subtitles: "Riyad… Ulas captured him…" / "…We're taking him back." / "We c
 
 ---
 
+## Prompt 4d3b — The meeting: "it was a trap" (30 s) · story
+**Placement:** right after Riyad's cell (end of prompt 4d3).
+**Reference images:** none required; every character is described in the text.
+If you want to attach one, add Ulas's sheet (character on the right) and state his position.
+
+```
+The attached images are only references for the characters' faces and appearance. They must not appear as they are in the video: do not reuse them as a shot, a background or a still frame. No background music: only dialogue, sound effects and ambient sound.
+Duration: 30 s. Format 16:9. Style: cinematic shōnen Japanese anime, dark and solemn mood, candlelight and cold screen glow, muted tension.
+Setting: immense dark stone hall, five tall seats in an arc, two of them in total shadow, a large window onto the city at night, a wall screen showing a map of the coast with glowing points.
+Characters: AUGUSTIN — very tall old man, long white hair, black robe, golden medallion, pipe. THE DIRECTOR — middle-aged man in a dark suit, tight-lipped. THE DOCTOR — thin elderly man in a white lab coat, face half in shadow, small round glasses reflecting the light, black gloves. ULAS — athletic young man, white-grey jacket, hood down, short beard, glowing violet eyes, violet glow at his neck, black cargo trousers, boots.
+Shot by shot:
+0-4 s: wide shot of the hall; Augustin stands in front of the window, seen from behind, pipe smoke rising; on the wall screen, the convoy's red dot is out; the Director, Ulas and the Doctor wait in an arc.
+4-8 s: close-up on Augustin turning slowly; he speaks calmly.
+8-12 s: shot of the Director, ashen, clenching his jaw.
+12-16 s: back on Augustin drawing on his pipe, a faint smile.
+16-21 s: the Doctor steps up to the screen and touches it: a golden dot starts blinking on the map, at the hangar's location; his glasses reflect the dot.
+21-25 s: shot of Ulas, motionless, hands behind his back; he speaks without emotion.
+25-30 s: Augustin lays a hand on Ulas's shoulder; Ulas lowers his eyes, his fist clenches behind his back; on the map, the golden dot keeps blinking; cut to black.
+Dialogue:
+4-8 s, AUGUSTIN (very deep voice): 「あの輸送隊は餌だった。」
+9-12 s, THE DIRECTOR: 「…提督は？」
+12-16 s, AUGUSTIN: 「殉教者だ。ギタと同じようにな。」
+17-21 s, THE DOCTOR (soft voice): 「プリズムは自分から彼らを巣へ導いた。」
+22-25 s, ULAS (cold voice): 「日時も場所も、俺が伝えた。」
+26-29 s, AUGUSTIN: 「約束どおり、妹に会わせてやろう。」
+No on-screen text.
+```
+Subtitles: "That convoy was only bait." / "…And the Admiral?" / "A martyr. Like Gita." /
+"The Prism led them to their lair by itself." / "The time and the place, I gave them." / "As promised,
+you will see your sister."
+
+---
+
 ## Prompt 4e — The price (45 s) · action
 **To be reworked:** this scene no longer fits since Riyad's capture (prompt 4d).
 **References:** Riyad, Naël, Elyes, Chady.
@@ -702,11 +735,12 @@ don't have to believe me. But I know where the Reserve is."
 | 4d | Riyad overwhelmed by Ulas's army (18 s) | action |
 | 4d2 | Riyad's capture, Chady teleported by the Prism (27 s) | action |
 | 4d3 | Chady's return, the call to Imed "the Beast", Riyad faces the Doctor (40 s) | story |
+| 4d3b | The meeting: \"it was a trap\" (30 s) | story |
 | 4e | The price: the titan and the building (to be reworked) | action |
 | 5 | The righteous thieves: the distribution, Ulas returns, 「面白い」 | story |
 | 6 | Soleiman and the text message | action then suspense |
 
-**Total:** 7 × 45 s + 18 s + 27 s (prompts 4d and 4d2) + 40 s (prompt 4d3) + 30 s + 30 s (prompt 4c) + 25 s (prompt 1b) + 25 s (prompt 1c) + 45 s (prompt 1d) + 30 s (prompt 1e) + 20 s (prompt 2b) + 8 s (prompt 2c) + 8 s (prompt 2d) + 8 s (prompt 2e) = 10 min 29, plus clips 1 to 3 (28 s), the already-generated bread
+**Total:** 7 × 45 s + 18 s + 27 s (prompts 4d and 4d2) + 40 s (prompt 4d3) + 30 s (prompt 4d3b) + 30 s + 30 s (prompt 4c) + 25 s (prompt 1b) + 25 s (prompt 1c) + 45 s (prompt 1d) + 30 s (prompt 1e) + 20 s (prompt 2b) + 8 s (prompt 2c) + 8 s (prompt 2d) + 8 s (prompt 2e) = 10 min 29, plus clips 1 to 3 (28 s), the already-generated bread
 scene (12 s) and the title card (5 s): **about 11 min 14**.
 
 **Cut from the long version:** the Double scene is down to 15 s, the Kudo-Elyes dialogue becomes
