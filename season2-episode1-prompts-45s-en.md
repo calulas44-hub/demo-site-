@@ -486,7 +486,7 @@ Shot by shot:
 18-21 s: setting B, the Doctor in front of a screen showing a map of the coast; a red dot blinks on the road; he smiles, his glasses reflecting the red dot, and raises a phone to his ear.
 21-24 s: setting C, on the roof of the building, Ulas stands with his hood up, purple veins glowing on his neck; at his feet, the shirtless sniper aims through the scope; Ulas slowly lowers his hand to give the signal.
 24-26 s: muzzle flash; slow motion: the bullet streaks through the night leaving a violet trail.
-26-28 s: setting A, Chady, standing at the back of the truck holding the case, is shot clean through the chest; the impact throws him forward, the case falls to the floor, a dark stain spreads across his blue gi; he collapses.
+26-28 s: setting A, Chady, standing at the back of the truck with his back to the road, holding the case, is shot in the back; the impact throws him forward, the case falls to the floor, a dark stain spreads across the back of his blue gi; he collapses face down on the floor.
 28-30 s: Riyad spins around, his red eye blazing, and looks up at the roof of the building: a small figure in a white hood turns away; behind the building, on the crest of the hill, hundreds of shirtless soldiers armed with sabres, machetes and spears stand in tight ranks by torchlight, Ulas's army seen from afar.
 Dialogue:
 4-7 s, CHADY (low voice): 「…リヤド。お前、角が…」
@@ -507,14 +507,15 @@ beside him, the sea and the guardrail in the background.
 
 ```
 The attached images are only references for the characters' faces and appearance. They must not appear as they are in the video: do not reuse them as a shot, a background or a still frame. No background music: only dialogue, sound effects and ambient sound.
-Start frame: Chady collapsed face down on the floor at the edge of the open truck, the steel case beside him. Reference image: character sheet; CHADY is the character on the far left, RIYAD the character on the far right.
+Start frame: Chady lying face down on the floor at the edge of the open truck, shot in the back, the steel case beside him. Reference image: character sheet; CHADY is the character on the far left, RIYAD the character on the far right.
 Duration: 45 s. Format 16:9. Style: cinematic shōnen Japanese anime, night, brutal and chaotic mass brawl, orange glow of lava, violet of darkness and gold of the Prism.
 Setting: A) coastal road at night, guardrail, moonlit sea, open armored truck, a hill behind a building; B) inside the hangar at night, concrete floor, crates, a hanging lamp.
-Characters: CHADY — the character on the left of the sheet; torn blue jiu-jitsu gi, a dark stain on his chest. RIYAD — the character on the right of the sheet; curved black horn on the left side of his forehead, ember-red eye, orange lava fissures on his right arm, torn white t-shirt. ULAS — athletic young man, short hair, white hooded jacket, glowing purple veins on his neck, violet eyes, aura of violet darkness. ULAS'S ARMY — hundreds of shirtless soldiers, black trousers, armed with sabres, machetes and spears, torches in hand. THE PRISM — black dodecahedron crystal, cracks of golden light, glowing silver edges, in the steel case.
+Characters: CHADY — the character on the left of the sheet; torn blue jiu-jitsu gi, a dark stain spreading across his back. RIYAD — the character on the right of the sheet; curved black horn on the left side of his forehead, ember-red eye, orange lava fissures on his right arm, torn white t-shirt. ULAS — athletic young man, short hair, white hooded jacket, glowing purple veins on his neck, violet eyes, aura of violet darkness. ULAS'S ARMY — hundreds of shirtless soldiers, black trousers, armed with sabres, machetes and spears, torches in hand. THE PRISM — black dodecahedron crystal, cracks of golden light, glowing silver edges, in the steel case.
 Shot by shot:
-0-3 s: start frame; Chady motionless; Riyad, already on the road, runs into frame toward the truck, reaches Chady and lays a hand on his shoulder, his red eye blazing.
-3-6 s: on the hill, Ulas's army lets out a war cry and charges down the slope at full speed, hundreds of torches and raised blades.
-6-9 s: Riyad stands up and plants himself in front of the truck to protect Chady; the lava fissures light up on his arm, his horn glows red.
+0-3 s: start frame; Chady motionless, lying on the truck floor, the dark stain spreading across his back; Riyad, already on the road, runs into frame toward the truck.
+3-5 s: Riyad stops dead in front of the truck, sees Chady and screams his name, his red eye blazing.
+5-7 s: suddenly, hundreds of torches light up all around: Ulas's army is already there, surrounding the road on both sides, hundreds of shirtless soldiers, blades raised.
+7-9 s: war cry; they charge at Riyad from every side; Riyad turns his back to the truck to protect Chady, the lava fissures light up on his arm, his horn glows red.
 9-14 s: the first wave crashes into him; he punches through the mass, five soldiers fly back from a single blow, his rock arm sweeps away a dozen men, blades break on his skin.
 14-18 s: there are too many: soldiers jump on his back, his arms, his legs; a mountain of bodies crushes him; he stands up throwing them off, then a new wave pins him to the ground.
 18-21 s: Ulas lands in front of him from the roof of the building in a burst of violet darkness; chains of violet darkness wrap around Riyad's wrists and bind them behind his back like handcuffs; the soldiers force him to his knees.
@@ -525,13 +526,14 @@ Shot by shot:
 37-41 s: the Prism flares with a blinding golden light that wraps around Chady; Ulas turns and reaches out toward him, too late: Chady vanishes in a golden flash with the case.
 41-45 s: setting B, a golden flash lights up the empty hangar; Chady falls heavily onto the concrete, the case clutched to him, gasping; the hanging lamp swings above him.
 Dialogue:
+3-5 s, RIYAD (screaming): 「チャディ！」
 19-21 s, ULAS (cold voice): 「お前の負けだ、リヤド。」
 24-26 s, ULAS (between blows): 「全部…妹のためだ。」
 30-34 s, RIYAD (shouting): 「チャディ！プリズムを持って逃げろ！」
 35-37 s, CHADY (breathless): 「…リヤド…」
 No on-screen text.
 ```
-Subtitles: "You lost, Riyad." / "All of this… is for my sister." / "CHADY! Take the Prism and
+Subtitles: "CHADY!" / "You lost, Riyad." / "All of this… is for my sister." / "CHADY! Take the Prism and
 run!" / "…Riyad…"
 **If Kling refuses the beating:** keep the chains and Riyad on his knees, and replace 21-26 s with a
 single kick from Ulas, shot against the light.

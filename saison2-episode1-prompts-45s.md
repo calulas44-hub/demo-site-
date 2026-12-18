@@ -489,7 +489,7 @@ Plan par plan :
 18-21 s : décor B, le Docteur devant un écran qui affiche une carte de la côte ; un point rouge clignote sur la route ; il sourit, ses lunettes reflètent le point rouge, et il porte un téléphone à son oreille.
 21-24 s : décor C, sur le toit de l'immeuble, Ulas debout, capuche relevée, les veines violettes allumées dans le cou ; à ses pieds, le tireur torse nu vise dans la lunette ; Ulas abaisse lentement la main pour donner le signal.
 24-26 s : éclair à la bouche du canon ; ralenti : la balle file à travers la nuit en laissant une traînée violette.
-26-28 s : décor A, Chady, debout à l'arrière du camion, la mallette dans les bras, est transpercé de part en part à la poitrine ; le choc le projette en avant, la mallette tombe sur le plancher, une tache sombre s'étend sur son kimono bleu ; il s'effondre.
+26-28 s : décor A, Chady, debout à l'arrière du camion, dos à la route, la mallette dans les bras, est touché dans le dos ; le choc le projette en avant, la mallette tombe sur le plancher, une tache sombre s'étend dans le dos de son kimono bleu ; il s'effondre face contre le plancher.
 28-30 s : Riyad se retourne d'un coup, l'œil rouge flamboyant, et lève les yeux vers le toit de l'immeuble : une petite silhouette à capuche blanche se détourne ; derrière l'immeuble, sur la crête de la colline, des centaines de soldats torse nu armés de sabres, de machettes et de lances se dressent en rangs serrés à la lueur des torches, l'armée d'Ulas vue de loin.
 Dialogue :
 4-7 s, CHADY (voix basse) : 「…リヤド。お前、角が…」
@@ -511,14 +511,15 @@ Sous-titres : « …Riyad. Ta corne… » / « …Elle part pas. » / « Ulas. M
 
 ```
 Les images jointes servent uniquement de référence pour le visage et l'apparence des personnages. Elles ne doivent pas apparaître telles quelles dans la vidéo : ne pas les reprendre comme plan, comme décor ou comme image fixe. Aucune musique de fond : uniquement les dialogues, les bruitages et le son d'ambiance.
-Image de départ : Chady effondré, face contre le plancher, au bord de l'arrière du camion ouvert, la mallette d'acier à côté de lui. Image de référence : planche de personnages ; CHADY est le personnage tout à gauche, RIYAD le personnage tout à droite.
+Image de départ : Chady allongé face contre le plancher, au bord de l'arrière du camion ouvert, touché dans le dos, la mallette d'acier à côté de lui. Image de référence : planche de personnages ; CHADY est le personnage tout à gauche, RIYAD le personnage tout à droite.
 Durée : 45 s. Format 16:9. Style : animé japonais shōnen cinématographique, nuit, combat de masse brutal et chaotique, lueurs orange de la lave, violettes des ténèbres et dorées du Prisme.
 Décor : A) route côtière la nuit, glissière de sécurité, mer éclairée par la lune, camion blindé ouvert, colline derrière un immeuble ; B) intérieur du hangar la nuit, sol en béton, caisses, une lampe suspendue.
-Personnages : CHADY — le personnage de gauche de la planche ; kimono de jiu-jitsu bleu déchiré, une tache sombre sur la poitrine. RIYAD — le personnage de droite de la planche ; corne noire recourbée sur le côté gauche du front, œil rouge braise, fissures de lave orange sur le bras droit, t-shirt blanc déchiré. ULAS — jeune homme athlétique, cheveux courts, veste blanche à capuche, veines lumineuses violettes dans le cou, yeux violets, aura de ténèbres violettes. L'ARMÉE D'ULAS — des centaines de soldats torse nu, pantalons noirs, armés de sabres, de machettes et de lances, torches à la main. LE PRISME — cristal noir en forme de dodécaèdre, fissures de lumière dorée, arêtes argentées lumineuses, dans la mallette d'acier.
+Personnages : CHADY — le personnage de gauche de la planche ; kimono de jiu-jitsu bleu déchiré, une tache sombre qui s'étend dans son dos. RIYAD — le personnage de droite de la planche ; corne noire recourbée sur le côté gauche du front, œil rouge braise, fissures de lave orange sur le bras droit, t-shirt blanc déchiré. ULAS — jeune homme athlétique, cheveux courts, veste blanche à capuche, veines lumineuses violettes dans le cou, yeux violets, aura de ténèbres violettes. L'ARMÉE D'ULAS — des centaines de soldats torse nu, pantalons noirs, armés de sabres, de machettes et de lances, torches à la main. LE PRISME — cristal noir en forme de dodécaèdre, fissures de lumière dorée, arêtes argentées lumineuses, dans la mallette d'acier.
 Plan par plan :
-0-3 s : image de départ ; Chady immobile ; Riyad, déjà sur la route, entre dans le champ en courant vers le camion, rejoint Chady et pose une main sur son épaule, l'œil rouge flamboyant.
-3-6 s : sur la colline, l'armée d'Ulas pousse un cri de guerre et dévale la pente à toute vitesse, des centaines de torches et de lames levées.
-6-9 s : Riyad se relève et se place devant le camion pour protéger Chady ; les fissures de lave s'allument sur son bras, sa corne rougeoie.
+0-3 s : image de départ ; Chady immobile, allongé sur le plancher du camion, la tache sombre s'étend dans son dos ; Riyad, déjà sur la route, entre dans le champ en courant vers le camion.
+3-5 s : Riyad s'arrête net devant le camion, voit Chady et hurle son prénom, l'œil rouge flamboyant.
+5-7 s : d'un coup, des centaines de torches s'allument tout autour : l'armée d'Ulas est déjà là, elle encercle la route des deux côtés, des centaines de soldats torse nu, lames levées.
+7-9 s : cri de guerre ; ils foncent sur Riyad de tous les côtés ; Riyad se retourne dos au camion pour protéger Chady, les fissures de lave s'allument sur son bras, sa corne rougeoie.
 9-14 s : la première vague s'écrase sur lui ; il frappe à travers la masse, cinq soldats volent en arrière d'un seul coup, son bras de roche balaie une douzaine d'hommes, les lames se brisent sur sa peau.
 14-18 s : ils sont trop nombreux : des soldats sautent sur son dos, ses bras, ses jambes ; une montagne de corps l'écrase ; il se redresse en les projetant, puis une nouvelle vague le cloue au sol.
 18-21 s : Ulas atterrit devant lui depuis le toit de l'immeuble dans une gerbe de ténèbres violettes ; des chaînes de ténèbres violettes s'enroulent autour des poignets de Riyad et les lient dans son dos comme des menottes ; les soldats le forcent à genoux.
@@ -529,13 +530,14 @@ Plan par plan :
 37-41 s : le Prisme s'embrase d'une lumière dorée aveuglante qui enveloppe Chady ; Ulas se retourne et tend la main vers lui, trop tard : Chady disparaît dans un éclair doré avec la mallette.
 41-45 s : décor B, un éclair doré illumine le hangar vide ; Chady tombe lourdement sur le béton, la mallette serrée contre lui, haletant ; la lampe suspendue se balance au-dessus de lui.
 Dialogue :
+3-5 s, RIYAD (hurle) : 「チャディ！」
 19-21 s, ULAS (voix froide) : 「お前の負けだ、リヤド。」
 24-26 s, ULAS (entre deux coups) : 「全部…妹のためだ。」
 30-34 s, RIYAD (hurle) : 「チャディ！プリズムを持って逃げろ！」
 35-37 s, CHADY (souffle) : 「…リヤド…」
 Aucun texte à l'écran.
 ```
-Sous-titres : « T'as perdu, Riyad. » / « Tout ça… c'est pour ma sœur. » / « CHADY ! Prends le
+Sous-titres : « CHADY ! » / « T'as perdu, Riyad. » / « Tout ça… c'est pour ma sœur. » / « CHADY ! Prends le
 Prisme et fuis ! » / « …Riyad… »
 **Si Kling refuse le passage à tabac :** garde les chaînes et Riyad à genoux, et remplace
 21-26 s par un seul coup de pied d'Ulas, filmé en contre-jour.
