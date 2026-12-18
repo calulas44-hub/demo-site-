@@ -288,22 +288,22 @@ Adam facing him in the doorway).
 **References:** Naël, Adam Mokran, and the image of Naël in giant form (muscles, golden cracks,
 lightning bracelets, steam) as the reference for the arm.
 **Sound:** no music; cracking muscle, hiss of steam, a dull impact, then silence.
-**If Kling refuses:** replace the 4-6 s shot with: "we only see their shadows on the corridor wall;
+**If Kling refuses:** first remove the dark liquid; otherwise replace the 4-6 s shot with: "we only see their shadows on the corridor wall;
 the shadow of the giant arm goes through Adam's shadow; yellow flash".
 
 ```
-Duration: 8 s. Format 16:9. Style: cinematic shōnen Japanese anime, intense action, night, half-light, yellow sparks.
+Duration: 8 s. Format 16:9. Style: cinematic shōnen Japanese anime, intense action, night, half-light, golden lightning.
 Setting: run-down building entrance hall at night, open apartment door, peeling walls, dim light.
 Characters: NAËL — from behind then in profile, very curly black hair, small round glasses, beard, black t-shirt. ADAM MOKRAN — man in his fifties, heavyset, big belly, olive skin, messy curly black hair, goatee and moustache, stained white tank top, dark sleeveless vest.
 Shot by shot:
 0-2 s: start frame; Adam Mokran, in the doorway, takes a step toward Naël, growling.
 2-4 s: Naël's right arm suddenly transforms: it swells to three times its size, olive skin stretched over huge bulging muscles, thick veins, old scars, cracks of golden light run across the forearm like lightning, a ring of golden lightning crackles around the wrist, scalding white steam pours from the shoulders and arm; the fist becomes gigantic.
-4-6 s: the giant fist shoots straight ahead and goes through Adam Mokran's belly; a flash of yellow light and a cloud of steam hide the impact; Adam is thrown against the back wall, eyes frozen.
-6-8 s: silence; the steam clears; Naël slowly pulls his arm back, the golden cracks fade one by one and the arm shrinks back to normal size, smoking; close-up on his face in shadow, one lens of his glasses cracked.
+4-6 s: the giant fist shoots straight ahead and goes through Adam Mokran's belly; a flash of golden light on impact, a dark liquid gushes out and splashes the wall and the floor; Adam is thrown against the back wall, eyes frozen, a streak of dark liquid on the wall behind him.
+6-8 s: silence; the steam clears; Naël slowly pulls his arm back, covered in dark liquid, the golden cracks fade one by one and the arm shrinks back to normal size, smoking; close-up on his face in shadow, one lens of his glasses cracked.
 Dialogue:
 0-2 s, ADAM MOKRAN (slurred voice): 「まだいるのか…」
 6-8 s, NAËL (whisper): 「お前のせいで、もう誰も泣かない。」
-No background music. No blood. No children in frame. No on-screen text.
+No background music. No children in frame. No on-screen text.
 ```
 Subtitles: "You're still here…" / "No one will ever cry because of you again."
 

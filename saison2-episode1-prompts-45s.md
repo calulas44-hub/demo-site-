@@ -292,22 +292,22 @@ Adam face à lui dans l'encadrement de la porte).
 **Références :** Naël, Adam Mokran, et l'image de Naël en forme géante (muscles, fissures dorées,
 bracelets d'éclairs, vapeur) comme référence pour le bras.
 **Son :** pas de musique ; craquement de muscles, souffle de vapeur, impact sourd, puis silence.
-**Si Kling refuse :** remplace le plan 4-6 s par : « on ne voit que leurs ombres projetées sur le
+**Si Kling refuse :** retire d'abord le liquide sombre ; sinon remplace le plan 4-6 s par : « on ne voit que leurs ombres projetées sur le
 mur du couloir ; l'ombre du bras géant traverse celle d'Adam ; flash jaune ».
 
 ```
-Durée : 8 s. Format 16:9. Style : animé japonais shōnen cinématographique, action intense, nuit, pénombre, éclairs jaunes.
+Durée : 8 s. Format 16:9. Style : animé japonais shōnen cinématographique, action intense, nuit, pénombre, éclairs dorés.
 Décor : hall d'immeuble délabré la nuit, porte d'appartement ouverte, murs écaillés, faible lumière.
 Personnages : NAËL — de dos puis de profil, cheveux noirs très bouclés, petites lunettes rondes, barbe, t-shirt noir. ADAM MOKRAN — homme d'une cinquantaine d'années, corpulent, gros ventre, peau mate, cheveux noirs bouclés en bataille, bouc et moustache, débardeur blanc taché, gilet sans manches sombre.
 Plan par plan :
 0-2 s : image de départ ; Adam Mokran dans l'encadrement de la porte fait un pas vers Naël en grognant.
 2-4 s : le bras droit de Naël se transforme d'un coup : il gonfle jusqu'à trois fois sa taille, peau mate tendue sur des muscles énormes et saillants, veines épaisses, vieilles cicatrices, des fissures de lumière dorée parcourent l'avant-bras comme des éclairs, un anneau d'éclairs dorés crépite autour du poignet, une vapeur blanche brûlante s'échappe des épaules et du bras ; le poing devient gigantesque.
-4-6 s : le poing géant file droit devant et traverse le ventre d'Adam Mokran ; un flash de lumière jaune et un nuage de vapeur masquent l'impact ; Adam est projeté contre le mur du fond, le regard figé.
-6-8 s : silence ; la vapeur se dissipe ; Naël retire lentement son bras, les fissures dorées s'éteignent une à une et le bras reprend sa taille normale en fumant ; gros plan sur son visage dans l'ombre, un verre de ses lunettes fêlé.
+4-6 s : le poing géant file droit devant et traverse le ventre d'Adam Mokran ; un flash de lumière dorée à l'impact, un liquide sombre jaillit et éclabousse le mur et le sol ; Adam est projeté contre le mur du fond, le regard figé, une traînée de liquide sombre sur le mur derrière lui.
+6-8 s : silence ; la vapeur se dissipe ; Naël retire lentement son bras, couvert de liquide sombre, les fissures dorées s'éteignent une à une et le bras reprend sa taille normale en fumant ; gros plan sur son visage dans l'ombre, un verre de ses lunettes fêlé.
 Dialogue :
 0-2 s, ADAM MOKRAN (voix pâteuse) : 「まだいるのか…」
 6-8 s, NAËL (murmure) : 「お前のせいで、もう誰も泣かない。」
-Pas de musique de fond. Aucun sang. Pas d'enfant à l'image. Pas de texte à l'écran.
+Pas de musique de fond. Pas d'enfant à l'image. Pas de texte à l'écran.
 ```
 Sous-titres : « T'es encore là… » / « Plus personne ne pleurera à cause de toi. »
 
