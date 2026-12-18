@@ -560,18 +560,18 @@ single kick from Ulas, shot against the light.
 ## Prompt 4d3 — Chady's return and the Beast (40 s) · story
 **Start frame (Kling, first image):** Chady curled up on the hangar's concrete under the lamp, the
 case clutched to him, a golden glow.
-**Reference image:** the Elyes, two boys, Naël sheet (Elyes on the left, the boys in the centre, Naël on the right).
+**Reference image:** the Elyes, two boys, Naël, Riyad sheet (from left to right).
 **Caption (CapCut):** "IMED" at the bottom of the screen, from 26 to 30 s, same style as "ADAM MOKRAN".
 
 ```
 The attached images are only references for the characters' faces and appearance. They must not appear as they are in the video: do not reuse them as a shot, a background or a still frame. No background music: only dialogue, sound effects and ambient sound.
-Start frame: Chady curled up on the hangar floor under a hanging lamp, the case clutched to him. Reference image: character sheet, from left to right: 1) far left, ELYES (curly black hair, black cap, black tracksuit with dark green stripes, green aura); 2) centre, THE TWO BOYS (twins about 7 years old, short black hair, navy hoodies, beige t-shirts, black trousers); 3) far right, NAËL (very curly black hair, small round glasses, beard, black tank top, black trousers, boots). CHADY, RIYAD, IMED and THE DOCTOR are not on the sheet: they are described below.
+Start frame: Chady curled up on the hangar floor under a hanging lamp, the case clutched to him. Reference image: character sheet, from left to right: 1) far left, ELYES (curly black hair, black cap, black tracksuit with dark green stripes, green aura); 2) centre left, THE TWO BOYS (twins about 7 years old, short black hair, navy hoodies, beige t-shirts, black trousers); 3) centre right, NAËL (very curly black hair, small round glasses, beard, black tank top, black trousers, boots); 4) far right, RIYAD (massive build, curved black horn on his forehead, glowing red eyes, black beard, torn white t-shirt, shredded navy-blue jacket, black trousers). CHADY, IMED and THE DOCTOR are not on the sheet: they are described below.
 Duration: 40 s. Format 16:9. Style: cinematic shōnen Japanese anime, night, warm light from a hanging lamp, then cold rain and lightning, then violet half-light; urgency, then an imposing entrance, then menace.
 Setting: A) inside the hangar at night, concrete floor, stacked wooden crates, a hanging lamp; B) deserted harbour quay at night in the rain, stacked containers, puddles, a street lamp; C) dark underground cell, damp stone walls, a metal door.
-Characters: CHADY — short curly black hair, goatee, torn blue jiu-jitsu gi, black belt, sandals, a dark stain on his back. NAËL — the character on the right of the sheet; one lens of his glasses cracked. ELYES — the character on the left of the sheet; his hands glow with a green aura when he heals. THE TWO BOYS — the two characters in the centre of the sheet. IMED — a two-metre colossus, gigantic build, shoulders as wide as a door, huge arms covered in veins and scars, olive skin, shaved head, thick black beard, a scar over his left eyebrow, calm heavy gaze, soaked grey tank top, black combat trousers, heavy boots. RIYAD — massive build, black beard, curved black horn on the left side of his forehead, ember-red eye, torn white t-shirt, shredded navy-blue jacket, bruised face. THE DOCTOR — thin elderly man in a white lab coat, face half in shadow, small round glasses reflecting the light, black gloves.
+Characters: CHADY — short curly black hair, goatee, torn blue jiu-jitsu gi, black belt, sandals, a dark stain on his back. NAËL — the character centre right on the sheet; one lens of his glasses cracked. ELYES — the character far left on the sheet; his hands glow with a green aura when he heals. THE TWO BOYS — the two characters centre left on the sheet. IMED — a two-metre colossus, gigantic build, shoulders as wide as a door, huge arms covered in veins and scars, olive skin, shaved head, thick black beard, a scar over his left eyebrow, calm heavy gaze, soaked grey tank top, black combat trousers, heavy boots. RIYAD — the character far right on the sheet; bruised face. THE DOCTOR — thin elderly man in a white lab coat, face half in shadow, small round glasses reflecting the light, black gloves.
 Shot by shot:
 0-3 s: start frame; Chady curled up under the lamp, gasping; the case's last golden glow fades.
-3-6 s: hurried footsteps; Naël (character on the right of the sheet) and Elyes (character on the left of the sheet) burst in running from the back of the hangar; behind a crate, the two boys (characters in the centre of the sheet) peek out, frightened.
+3-6 s: hurried footsteps; Naël (character centre right on the sheet) and Elyes (character far left on the sheet) burst in running from the back of the hangar; behind a crate, the two boys (characters centre left on the sheet) peek out, frightened.
 6-10 s: Elyes kneels and lays both hands on Chady's back; a soft green aura surrounds him, the dark stain stops spreading.
 10-14 s: Chady grabs Naël's arm with a trembling hand and speaks to him in a low voice.
 14-18 s: close-up on Naël: his jaw clenches, cracks of golden light crackle along his forearm, a thin steam rises from it; the lamp's reflection trembles in his cracked glasses.
@@ -579,7 +579,7 @@ Shot by shot:
 21-24 s: Elyes looks up at him, worried.
 24-27 s: setting B, in the rain, a phone vibrates in a huge hand that makes it look tiny; shot of Imed's boots in a puddle.
 27-31 s: Imed stands up from the crate he was sitting on; the camera slowly travels up his immense body; a flash of lightning lights up his face; he is a head taller than the container door behind him.
-31-35 s: setting C, underground cell: Riyad held by chains of violet darkness, on his knees, head down, his horn in the shadows; the metal door creaks open, the Doctor's silhouette stands out against the light.
+31-35 s: setting C, underground cell: Riyad (character far right on the sheet) held by chains of violet darkness, on his knees, head down, his horn in the shadows; the metal door creaks open, the Doctor's silhouette stands out against the light.
 35-40 s: the Doctor leans toward Riyad; his glasses reflect Riyad's red eye as it lights up again; Riyad slowly raises his head; cut to black.
 Dialogue:
 10-14 s, CHADY (breathless): 「リヤドが…ウラスに捕まった…」
